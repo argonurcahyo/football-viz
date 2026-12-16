@@ -1,25 +1,27 @@
 # Source Workspace Guide
 
-Folder `src/` berisi notebook dan SQL, dibagi per tujuan agar lebih readable.
-
 ## Struktur
 
 - `notebooks/football-analysis/`
-	- notebook analisis football utama
-	- termasuk subfolder `soc/` dan `data-viz/`
+  - `soc/` — notebook analisis football (event/stat data)
+  - `data-viz/` — notebook visualisasi (heatmap, rolling xG, xG-xGA, lollipop)
+  - `statsbomb.ipynb` — eksplorasi StatsBomb API
 - `notebooks/scraping/`
-	- notebook scraping untuk football, comics, dan eksperimen lain
-- `notebooks/visualization-basics/`
-	- notebook dasar visualisasi (matplotlib/plotly)
-- `notebooks/learning/`
-	- notebook pembelajaran Python/data analysis
-- `notebooks/misc-experiments/`
-	- eksperimen campuran (geo, diffusion, dll)
-- `sql/`
-	- query SQL terpisah dari notebook
+  - scraper data football: fotmob (xG, shots, stat), whoscored, transfermarkt, WC, fcpy
 
-## Konvensi Penempatan
+## Konvensi Path
 
-- Notebook baru: simpan di kategori paling sesuai dalam `src/notebooks/`.
-- Query SQL: simpan di `src/sql/`.
-- Hindari menaruh file baru langsung di root `src/`.
+Semua path di notebook relatif terhadap folder notebook:
+- `notebooks/scraping/*.ipynb` → prefix `../../../`
+- `notebooks/football-analysis/*.ipynb` → prefix `../../../`
+- `notebooks/football-analysis/soc/*.ipynb` dan `data-viz/*.ipynb` → prefix `../../../../`
+
+Contoh:
+- style: `../../../../assets/stylesheets/soc_base.mplstyle`
+- data: `../../../../data/football/soc/<file>.csv`
+- figure: `../../../../figures/soc/<file>.png`
+
+## Penempatan
+
+- Notebook baru football → `football-analysis/` (analisis) atau `scraping/` (akuisisi).
+- Materi non-football tidak ditambahkan ke sini; gunakan `_to-relocate/`.
