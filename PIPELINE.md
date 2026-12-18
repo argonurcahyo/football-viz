@@ -64,7 +64,7 @@ Atau lewat Jupyter/VSCode: ubah cell **Parameters** bertag `parameters` di kedua
 
 | Bucket | Isi | Dipakai oleh viz |
 |---|---|---|
-| `match-xg/` | xG long-format per liga-season: EPL 2022/23–2025/26 (baru, lengkap) + dataset lama 2020/21–2022/23 untuk Serie A, Bundesliga, LaLiga, Ligue 1, Eredivisie, Liga Portugal | rolling-xg, xg-comparison |
+| `match-xg/` | xG long-format per liga-season: EPL 2022/23–2025/26 & LaLiga 2022/23–2025/26 (baru, lengkap; LaLiga 2023/24 379 match) + season berjalan EPL 2026/27 & LaLiga 2026/27 (snapshot) + dataset lama 2020/21–2022/23 untuk Serie A, Bundesliga, LaLiga, Ligue 1, Eredivisie, Liga Portugal | rolling-xg, xg-comparison |
 | `xg-comparison/` | pendukung viz xg-comparison: `epl_2021_2022_brier_score`, `expected_points_2022_2023`, `league_one_2022_2023_xg_xgot`, `league_two_2022_2023_xg` | xg-comparison |
 | `shots/` | shot-level per pemain/pertandingan: `epl_shots_2022_2023`, `serie-a_shots_2021_2022`, `serie-a_shots_2022_2023`, `ligue-1_shots_2022_2023_round1`, `liga-mx_shots`, `belgian_pro_league_shots`, `efl_championship_shots` | shot-maps, shot-timeline |
 | `events/` | event/touch/pass: `brighton_vs_leicester_2022_09_04.json`, `fa_cup_solar_2023_01_27`, `man_derby_touches`, `serie-a_touches_2021_2022`, `epl_long_balls` | heatmaps, pass-solar, xg-comparison |

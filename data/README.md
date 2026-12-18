@@ -13,7 +13,8 @@
 - `1-raw/`
   - `match-xg/` — xG match-level long format (`match_id,date,variable,value,venue,team_id,team_name,...`; 4 baris per match: `xG_for`/`xG_ag` venue `H`/`A`)
     - Baru (scraper `fotmob_xg_scraper`, 0 null): `epl_2020_2021.csv`, `epl_2021_2022.csv`, `epl_2022_2023.csv`, `epl_2023_2024.csv`, `epl_2024_2025.csv`, `epl_2025_2026.csv` (masing-masing lengkap 380 match); `epl_2026_2027.csv` — season berjalan, 150 match / matchweek 15 per 17 Dec 2026 (snapshot, bisa di-resume dengan scraper)
-    - Lama (scraper lama 2020–2023, sebagian season masih parsial): `serie-a_2020_2021.csv` … `serie-a_2022_2023.csv`, `bundesliga_2020_2021.csv` … `bundesliga_2022_2023.csv`, `laliga_2020_2021.csv` … `laliga_2022_2023.csv`, `ligue-1_2020_2021.csv` … `ligue-1_2022_2023.csv`, `eredivisie_2020_2021.csv` … `eredivisie_2022_2023.csv`, `liga-portugal_2022_2023.csv`
+    - Baru (scraper `fotmob_xg_scraper`, 0 null): `laliga_2022_2023.csv`, `laliga_2024_2025.csv`, `laliga_2025_2026.csv` (masing-masing lengkap 380 match), `laliga_2023_2024.csv` (379 match; 1 match tanpa stat xG dilewati); `laliga_2026_2027.csv` — season berjalan, 162 match per 18 Dec 2026 (snapshot, bisa di-resume dengan scraper)
+    - Lama (scraper lama 2020–2023, sebagian season masih parsial): `serie-a_2020_2021.csv` … `serie-a_2022_2023.csv`, `bundesliga_2020_2021.csv` … `bundesliga_2022_2023.csv`, `laliga_2020_2021.csv` … `laliga_2021_2022.csv`, `ligue-1_2020_2021.csv` … `ligue-1_2022_2023.csv`, `eredivisie_2020_2021.csv` … `eredivisie_2022_2023.csv`, `liga-portugal_2022_2023.csv`
     - Catatan kualitas data lama: `bundesliga_2020_2021.csv` sudah dibersihkan dari 9 match tanpa nilai xG (tersisa 297 match); `ligue-1_2021_2022.csv` dibersihkan dari 2 match non-Ligue 1 (Amiens/Auxerre/Bastia/Nimes, tersisa 378 match). File lama umumnya belum punya kolom `league_name`/`round`.
   - `xg-comparison/` — data pendukung notebook `2-processing/xg-comparison/`:
     - `epl_2021_2022_brier_score.csv` (probabilitas hasil vs skor aktual, EPL 2021/22)
@@ -25,7 +26,7 @@
   - `events/` — event/touch/pass
     - `brighton_vs_leicester_2022_09_04.json`, `fa_cup_solar_2023_01_27.csv`, `serie-a_touches_2021_2022.csv`, `epl_long_balls.csv`, `man_derby_touches.csv`
   - `teams/`
-    - `<slug>_<season>_teams.csv` — companion warna klub untuk 7 season EPL (`epl_2020_2021_teams.csv` … `epl_2026_2027_teams.csv`)
+    - `<slug>_<season>_teams.csv` — companion warna klub untuk 7 season EPL (`epl_2020_2021_teams.csv` … `epl_2026_2027_teams.csv`) dan 7 season LaLiga (`laliga_2020_2021_teams.csv` … `laliga_2026_2027_teams.csv`)
     - `epl_2021_2022_team_colors.csv` — mapping `team_name,color` untuk notebook `soc.epl.predict`
   - `tables/` — tabel FBref Real Madrid: `real-madrid_2020_2021.csv`, `real-madrid_2021_2022.csv` (yang 2021/22 belum direferensikan notebook)
   - `world-cup/` — `world_cup_editions.xlsx` (sheet `WC2006`…`WC2022`), `wc22_team.xlsx`, `wc22_squad.xlsx`, `wc22_club.xlsx`
