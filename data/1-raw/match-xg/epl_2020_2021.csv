@@ -1,0 +1,1521 @@
+,match_id,date,variable,value,venue,team_id,team_name,league_name,round
+0,3411351,2020-09-12,xG_ag,1.11,A,8466,Southampton,Premier League,1
+1,3411351,2020-09-12,xG_for,0.89,A,8466,Southampton,Premier League,1
+2,3411351,2020-09-12,xG_ag,0.89,H,9826,Crystal Palace,Premier League,1
+3,3411351,2020-09-12,xG_for,1.11,H,9826,Crystal Palace,Premier League,1
+4,3411352,2020-09-12,xG_ag,0.15,A,9825,Arsenal,Premier League,1
+5,3411352,2020-09-12,xG_for,1.97,A,9825,Arsenal,Premier League,1
+6,3411352,2020-09-12,xG_ag,1.97,H,9879,Fulham,Premier League,1
+7,3411352,2020-09-12,xG_for,0.15,H,9879,Fulham,Premier League,1
+8,3411353,2020-09-12,xG_ag,2.76,A,8463,Leeds United,Premier League,1
+9,3411353,2020-09-12,xG_for,0.32,A,8463,Leeds United,Premier League,1
+10,3411353,2020-09-12,xG_ag,0.32,H,8650,Liverpool,Premier League,1
+11,3411353,2020-09-12,xG_for,2.76,H,8650,Liverpool,Premier League,1
+12,3411356,2020-09-12,xG_ag,1.09,A,10261,Newcastle United,Premier League,1
+13,3411356,2020-09-12,xG_for,1.57,A,10261,Newcastle United,Premier League,1
+14,3411356,2020-09-12,xG_ag,1.57,H,8654,West Ham United,Premier League,1
+15,3411356,2020-09-12,xG_for,1.09,H,8654,West Ham United,Premier League,1
+16,3411354,2020-09-13,xG_ag,1.2,H,8586,Tottenham Hotspur,Premier League,1
+17,3411354,2020-09-13,xG_for,1.13,H,8586,Tottenham Hotspur,Premier League,1
+18,3411354,2020-09-13,xG_ag,1.13,A,8668,Everton,Premier League,1
+19,3411354,2020-09-13,xG_for,1.2,A,8668,Everton,Premier League,1
+20,3411355,2020-09-13,xG_ag,0.42,A,8197,Leicester City,Premier League,1
+21,3411355,2020-09-13,xG_for,2.83,A,8197,Leicester City,Premier League,1
+22,3411355,2020-09-13,xG_ag,2.83,H,8659,West Bromwich Albion,Premier League,1
+23,3411355,2020-09-13,xG_for,0.42,H,8659,West Bromwich Albion,Premier League,1
+24,3411357,2020-09-14,xG_ag,1.22,H,10204,Brighton & Hove Albion,Premier League,1
+25,3411357,2020-09-14,xG_for,1.05,H,10204,Brighton & Hove Albion,Premier League,1
+26,3411357,2020-09-14,xG_ag,1.05,A,8455,Chelsea,Premier League,1
+27,3411357,2020-09-14,xG_for,1.22,A,8455,Chelsea,Premier League,1
+28,3411358,2020-09-14,xG_ag,1.04,A,8602,Wolverhampton Wanderers,Premier League,1
+29,3411358,2020-09-14,xG_for,1.4,A,8602,Wolverhampton Wanderers,Premier League,1
+30,3411358,2020-09-14,xG_ag,1.4,H,8657,Sheffield United,Premier League,1
+31,3411358,2020-09-14,xG_for,1.04,H,8657,Sheffield United,Premier League,1
+32,3411359,2020-09-19,xG_ag,1.11,A,8654,West Ham United,Premier League,2
+33,3411359,2020-09-19,xG_for,2.08,A,8654,West Ham United,Premier League,2
+34,3411359,2020-09-19,xG_ag,2.08,H,9825,Arsenal,Premier League,2
+35,3411359,2020-09-19,xG_for,1.11,H,9825,Arsenal,Premier League,2
+36,3411362,2020-09-19,xG_ag,3.97,A,8659,West Bromwich Albion,Premier League,2
+37,3411362,2020-09-19,xG_for,0.34,A,8659,West Bromwich Albion,Premier League,2
+38,3411362,2020-09-19,xG_ag,0.34,H,8668,Everton,Premier League,2
+39,3411362,2020-09-19,xG_for,3.97,H,8668,Everton,Premier League,2
+40,3411363,2020-09-19,xG_ag,1.74,H,8463,Leeds United,Premier League,2
+41,3411363,2020-09-19,xG_for,1.37,H,8463,Leeds United,Premier League,2
+42,3411363,2020-09-19,xG_ag,1.37,A,9879,Fulham,Premier League,2
+43,3411363,2020-09-19,xG_for,1.74,A,9879,Fulham,Premier League,2
+44,3411365,2020-09-19,xG_ag,1.66,H,10260,Manchester United,Premier League,2
+45,3411365,2020-09-19,xG_for,1.23,H,10260,Manchester United,Premier League,2
+46,3411365,2020-09-19,xG_ag,1.23,A,9826,Crystal Palace,Premier League,2
+47,3411365,2020-09-19,xG_for,1.66,A,9826,Crystal Palace,Premier League,2
+48,3411361,2020-09-20,xG_ag,2.12,H,8455,Chelsea,Premier League,2
+49,3411361,2020-09-20,xG_for,0.93,H,8455,Chelsea,Premier League,2
+50,3411361,2020-09-20,xG_ag,0.93,A,8650,Liverpool,Premier League,2
+51,3411361,2020-09-20,xG_for,2.12,A,8650,Liverpool,Premier League,2
+52,3411364,2020-09-20,xG_ag,1.22,A,8191,Burnley,Premier League,2
+53,3411364,2020-09-20,xG_for,1.39,A,8191,Burnley,Premier League,2
+54,3411364,2020-09-20,xG_ag,1.39,H,8197,Leicester City,Premier League,2
+55,3411364,2020-09-20,xG_for,1.22,H,8197,Leicester City,Premier League,2
+56,3411366,2020-09-20,xG_ag,0.52,A,10204,Brighton & Hove Albion,Premier League,2
+57,3411366,2020-09-20,xG_for,1.78,A,10204,Brighton & Hove Albion,Premier League,2
+58,3411366,2020-09-20,xG_ag,1.78,H,10261,Newcastle United,Premier League,2
+59,3411366,2020-09-20,xG_for,0.52,H,10261,Newcastle United,Premier League,2
+60,3411367,2020-09-20,xG_ag,2.09,H,8466,Southampton,Premier League,2
+61,3411367,2020-09-20,xG_for,2.12,H,8466,Southampton,Premier League,2
+62,3411367,2020-09-20,xG_ag,2.12,A,8586,Tottenham Hotspur,Premier League,2
+63,3411367,2020-09-20,xG_for,2.09,A,8586,Tottenham Hotspur,Premier League,2
+64,3411360,2020-09-21,xG_ag,0.93,H,10252,Aston Villa,Premier League,2
+65,3411360,2020-09-21,xG_for,1.01,H,10252,Aston Villa,Premier League,2
+66,3411360,2020-09-21,xG_ag,1.01,A,8657,Sheffield United,Premier League,2
+67,3411360,2020-09-21,xG_for,0.93,A,8657,Sheffield United,Premier League,2
+68,3411368,2020-09-21,xG_ag,0.56,A,8456,Manchester City,Premier League,2
+69,3411368,2020-09-21,xG_for,1.9,A,8456,Manchester City,Premier League,2
+70,3411368,2020-09-21,xG_ag,1.9,H,8602,Wolverhampton Wanderers,Premier League,2
+71,3411368,2020-09-21,xG_for,0.56,H,8602,Wolverhampton Wanderers,Premier League,2
+72,3411369,2020-09-26,xG_ag,1.55,H,10204,Brighton & Hove Albion,Premier League,3
+73,3411369,2020-09-26,xG_for,2.55,H,10204,Brighton & Hove Albion,Premier League,3
+74,3411369,2020-09-26,xG_ag,2.55,A,10260,Manchester United,Premier League,3
+75,3411369,2020-09-26,xG_for,1.55,A,10260,Manchester United,Premier League,3
+76,3411370,2020-09-26,xG_ag,0.63,H,8191,Burnley,Premier League,3
+77,3411370,2020-09-26,xG_for,0.5,H,8191,Burnley,Premier League,3
+78,3411370,2020-09-26,xG_ag,0.5,A,8466,Southampton,Premier League,3
+79,3411370,2020-09-26,xG_for,0.63,A,8466,Southampton,Premier League,3
+80,3411371,2020-09-26,xG_ag,0.43,A,8668,Everton,Premier League,3
+81,3411371,2020-09-26,xG_for,1.94,A,8668,Everton,Premier League,3
+82,3411371,2020-09-26,xG_ag,1.94,H,9826,Crystal Palace,Premier League,3
+83,3411371,2020-09-26,xG_for,0.43,H,9826,Crystal Palace,Premier League,3
+84,3411377,2020-09-26,xG_ag,0.58,A,8455,Chelsea,Premier League,3
+85,3411377,2020-09-26,xG_for,2.04,A,8455,Chelsea,Premier League,3
+86,3411377,2020-09-26,xG_ag,2.04,H,8659,West Bromwich Albion,Premier League,3
+87,3411377,2020-09-26,xG_for,0.58,H,8659,West Bromwich Albion,Premier League,3
+88,3411374,2020-09-27,xG_ag,0.87,A,8197,Leicester City,Premier League,3
+89,3411374,2020-09-27,xG_for,2.85,A,8197,Leicester City,Premier League,3
+90,3411374,2020-09-27,xG_ag,2.85,H,8456,Manchester City,Premier League,3
+91,3411374,2020-09-27,xG_for,0.87,H,8456,Manchester City,Premier League,3
+92,3411375,2020-09-27,xG_ag,1.4,A,8463,Leeds United,Premier League,3
+93,3411375,2020-09-27,xG_for,1.17,A,8463,Leeds United,Premier League,3
+94,3411375,2020-09-27,xG_ag,1.17,H,8657,Sheffield United,Premier League,3
+95,3411375,2020-09-27,xG_for,1.4,H,8657,Sheffield United,Premier League,3
+96,3411376,2020-09-27,xG_ag,2.95,A,10261,Newcastle United,Premier League,3
+97,3411376,2020-09-27,xG_for,1.01,A,10261,Newcastle United,Premier League,3
+98,3411376,2020-09-27,xG_ag,1.01,H,8586,Tottenham Hotspur,Premier League,3
+99,3411376,2020-09-27,xG_for,2.95,H,8586,Tottenham Hotspur,Premier League,3
+100,3411378,2020-09-27,xG_ag,2.36,A,8602,Wolverhampton Wanderers,Premier League,3
+101,3411378,2020-09-27,xG_for,0.46,A,8602,Wolverhampton Wanderers,Premier League,3
+102,3411378,2020-09-27,xG_ag,0.46,H,8654,West Ham United,Premier League,3
+103,3411378,2020-09-27,xG_for,2.36,H,8654,West Ham United,Premier League,3
+104,3411372,2020-09-28,xG_ag,0.72,A,10252,Aston Villa,Premier League,3
+105,3411372,2020-09-28,xG_for,1.42,A,10252,Aston Villa,Premier League,3
+106,3411372,2020-09-28,xG_ag,1.42,H,9879,Fulham,Premier League,3
+107,3411372,2020-09-28,xG_for,0.72,H,9879,Fulham,Premier League,3
+108,3411373,2020-09-28,xG_ag,1.26,H,8650,Liverpool,Premier League,3
+109,3411373,2020-09-28,xG_for,2.71,H,8650,Liverpool,Premier League,3
+110,3411373,2020-09-28,xG_ag,2.71,A,9825,Arsenal,Premier League,3
+111,3411373,2020-09-28,xG_for,1.26,A,9825,Arsenal,Premier League,3
+112,3411381,2020-10-03,xG_ag,0.15,H,8455,Chelsea,Premier League,4
+113,3411381,2020-10-03,xG_for,2.68,H,8455,Chelsea,Premier League,4
+114,3411381,2020-10-03,xG_ag,2.68,A,9826,Crystal Palace,Premier League,4
+115,3411381,2020-10-03,xG_for,0.15,A,9826,Crystal Palace,Premier League,4
+116,3411382,2020-10-03,xG_ag,1.6,A,10204,Brighton & Hove Albion,Premier League,4
+117,3411382,2020-10-03,xG_for,1.35,A,10204,Brighton & Hove Albion,Premier League,4
+118,3411382,2020-10-03,xG_ag,1.35,H,8668,Everton,Premier League,4
+119,3411382,2020-10-03,xG_for,1.6,H,8668,Everton,Premier League,4
+120,3411383,2020-10-03,xG_ag,2.43,A,8456,Manchester City,Premier League,4
+121,3411383,2020-10-03,xG_for,1.21,A,8456,Manchester City,Premier League,4
+122,3411383,2020-10-03,xG_ag,1.21,H,8463,Leeds United,Premier League,4
+123,3411383,2020-10-03,xG_for,2.43,H,8463,Leeds United,Premier League,4
+124,3411386,2020-10-03,xG_ag,0.43,H,10261,Newcastle United,Premier League,4
+125,3411386,2020-10-03,xG_for,1.83,H,10261,Newcastle United,Premier League,4
+126,3411386,2020-10-03,xG_ag,1.83,A,8191,Burnley,Premier League,4
+127,3411386,2020-10-03,xG_for,0.43,A,8191,Burnley,Premier League,4
+128,3411379,2020-10-04,xG_ag,0.56,A,8657,Sheffield United,Premier League,4
+129,3411379,2020-10-04,xG_for,0.19,A,8657,Sheffield United,Premier League,4
+130,3411379,2020-10-04,xG_ag,0.19,H,9825,Arsenal,Premier League,4
+131,3411379,2020-10-04,xG_for,0.56,H,9825,Arsenal,Premier League,4
+132,3411380,2020-10-04,xG_ag,1.78,H,10252,Aston Villa,Premier League,4
+133,3411380,2020-10-04,xG_for,2.7,H,10252,Aston Villa,Premier League,4
+134,3411380,2020-10-04,xG_ag,2.7,A,8650,Liverpool,Premier League,4
+135,3411380,2020-10-04,xG_for,1.78,A,8650,Liverpool,Premier League,4
+136,3411384,2020-10-04,xG_ag,2.01,H,8197,Leicester City,Premier League,4
+137,3411384,2020-10-04,xG_for,0.57,H,8197,Leicester City,Premier League,4
+138,3411384,2020-10-04,xG_ag,0.57,A,8654,West Ham United,Premier League,4
+139,3411384,2020-10-04,xG_for,2.01,A,8654,West Ham United,Premier League,4
+140,3411385,2020-10-04,xG_ag,3.51,H,10260,Manchester United,Premier League,4
+141,3411385,2020-10-04,xG_for,0.95,H,10260,Manchester United,Premier League,4
+142,3411385,2020-10-04,xG_ag,0.95,A,8586,Tottenham Hotspur,Premier League,4
+143,3411385,2020-10-04,xG_for,3.51,A,8586,Tottenham Hotspur,Premier League,4
+144,3411387,2020-10-04,xG_ag,0.19,H,8466,Southampton,Premier League,4
+145,3411387,2020-10-04,xG_for,1.23,H,8466,Southampton,Premier League,4
+146,3411387,2020-10-04,xG_ag,1.23,A,8659,West Bromwich Albion,Premier League,4
+147,3411387,2020-10-04,xG_for,0.19,A,8659,West Bromwich Albion,Premier League,4
+148,3411388,2020-10-04,xG_ag,0.89,H,8602,Wolverhampton Wanderers,Premier League,4
+149,3411388,2020-10-04,xG_for,1.25,H,8602,Wolverhampton Wanderers,Premier League,4
+150,3411388,2020-10-04,xG_ag,1.25,A,9879,Fulham,Premier League,4
+151,3411388,2020-10-04,xG_for,0.89,A,9879,Fulham,Premier League,4
+152,3411389,2020-10-17,xG_ag,1.88,H,8455,Chelsea,Premier League,5
+153,3411389,2020-10-17,xG_for,1.76,H,8455,Chelsea,Premier League,5
+154,3411389,2020-10-17,xG_ag,1.76,A,8466,Southampton,Premier League,5
+155,3411389,2020-10-17,xG_for,1.88,A,8466,Southampton,Premier League,5
+156,3411391,2020-10-17,xG_ag,1.23,A,8650,Liverpool,Premier League,5
+157,3411391,2020-10-17,xG_for,2.65,A,8650,Liverpool,Premier League,5
+158,3411391,2020-10-17,xG_ag,2.65,H,8668,Everton,Premier League,5
+159,3411391,2020-10-17,xG_for,1.23,H,8668,Everton,Premier League,5
+160,3411394,2020-10-17,xG_ag,0.9,H,8456,Manchester City,Premier League,5
+161,3411394,2020-10-17,xG_for,1.3,H,8456,Manchester City,Premier League,5
+162,3411394,2020-10-17,xG_ag,1.3,A,9825,Arsenal,Premier League,5
+163,3411394,2020-10-17,xG_for,0.9,A,9825,Arsenal,Premier League,5
+164,3411395,2020-10-17,xG_ag,0.85,A,10260,Manchester United,Premier League,5
+165,3411395,2020-10-17,xG_for,2.29,A,10260,Manchester United,Premier League,5
+166,3411395,2020-10-17,xG_ag,2.29,H,10261,Newcastle United,Premier League,5
+167,3411395,2020-10-17,xG_for,0.85,H,10261,Newcastle United,Premier League,5
+168,3411390,2020-10-18,xG_ag,0.79,A,10204,Brighton & Hove Albion,Premier League,5
+169,3411390,2020-10-18,xG_for,1.75,A,10204,Brighton & Hove Albion,Premier League,5
+170,3411390,2020-10-18,xG_ag,1.75,H,9826,Crystal Palace,Premier League,5
+171,3411390,2020-10-18,xG_for,0.79,H,9826,Crystal Palace,Premier League,5
+172,3411393,2020-10-18,xG_ag,0.61,A,10252,Aston Villa,Premier League,5
+173,3411393,2020-10-18,xG_for,0.73,A,10252,Aston Villa,Premier League,5
+174,3411393,2020-10-18,xG_ag,0.73,H,8197,Leicester City,Premier League,5
+175,3411393,2020-10-18,xG_for,0.61,H,8197,Leicester City,Premier League,5
+176,3411396,2020-10-18,xG_ag,1.49,H,8657,Sheffield United,Premier League,5
+177,3411396,2020-10-18,xG_for,1.65,H,8657,Sheffield United,Premier League,5
+178,3411396,2020-10-18,xG_ag,1.65,A,9879,Fulham,Premier League,5
+179,3411396,2020-10-18,xG_for,1.49,A,9879,Fulham,Premier League,5
+180,3411397,2020-10-18,xG_ag,1.9,H,8586,Tottenham Hotspur,Premier League,5
+181,3411397,2020-10-18,xG_for,1.69,H,8586,Tottenham Hotspur,Premier League,5
+182,3411397,2020-10-18,xG_ag,1.69,A,8654,West Ham United,Premier League,5
+183,3411397,2020-10-18,xG_for,1.9,A,8654,West Ham United,Premier League,5
+184,3411392,2020-10-19,xG_ag,0.43,H,8463,Leeds United,Premier League,5
+185,3411392,2020-10-19,xG_for,1.06,H,8463,Leeds United,Premier League,5
+186,3411392,2020-10-19,xG_ag,1.06,A,8602,Wolverhampton Wanderers,Premier League,5
+187,3411392,2020-10-19,xG_for,0.43,A,8602,Wolverhampton Wanderers,Premier League,5
+188,3411398,2020-10-19,xG_ag,0.83,A,8191,Burnley,Premier League,5
+189,3411398,2020-10-19,xG_for,1.09,A,8191,Burnley,Premier League,5
+190,3411398,2020-10-19,xG_ag,1.09,H,8659,West Bromwich Albion,Premier League,5
+191,3411398,2020-10-19,xG_for,0.83,H,8659,West Bromwich Albion,Premier League,5
+192,3411400,2020-10-23,xG_ag,2.75,H,10252,Aston Villa,Premier League,6
+193,3411400,2020-10-23,xG_for,1.45,H,10252,Aston Villa,Premier League,6
+194,3411400,2020-10-23,xG_ag,1.45,A,8463,Leeds United,Premier League,6
+195,3411400,2020-10-23,xG_for,2.75,A,8463,Leeds United,Premier League,6
+196,3411403,2020-10-24,xG_ag,1.07,A,9826,Crystal Palace,Premier League,6
+197,3411403,2020-10-24,xG_for,2.56,A,9826,Crystal Palace,Premier League,6
+198,3411403,2020-10-24,xG_ag,2.56,H,9879,Fulham,Premier League,6
+199,3411403,2020-10-24,xG_for,1.07,H,9879,Fulham,Premier League,6
+200,3411404,2020-10-24,xG_ag,1.57,H,8650,Liverpool,Premier League,6
+201,3411404,2020-10-24,xG_for,2.29,H,8650,Liverpool,Premier League,6
+202,3411404,2020-10-24,xG_ag,2.29,A,8657,Sheffield United,Premier League,6
+203,3411404,2020-10-24,xG_for,1.57,A,8657,Sheffield United,Premier League,6
+204,3411405,2020-10-24,xG_ag,0.22,H,10260,Manchester United,Premier League,6
+205,3411405,2020-10-24,xG_for,0.66,H,10260,Manchester United,Premier League,6
+206,3411405,2020-10-24,xG_ag,0.66,A,8455,Chelsea,Premier League,6
+207,3411405,2020-10-24,xG_for,0.22,A,8455,Chelsea,Premier League,6
+208,3411407,2020-10-24,xG_ag,0.28,A,8456,Manchester City,Premier League,6
+209,3411407,2020-10-24,xG_for,0.98,A,8456,Manchester City,Premier League,6
+210,3411407,2020-10-24,xG_ag,0.98,H,8654,West Ham United,Premier League,6
+211,3411407,2020-10-24,xG_for,0.28,H,8654,West Ham United,Premier League,6
+212,3411399,2020-10-25,xG_ag,0.72,A,8197,Leicester City,Premier League,6
+213,3411399,2020-10-25,xG_for,0.71,A,8197,Leicester City,Premier League,6
+214,3411399,2020-10-25,xG_ag,0.71,H,9825,Arsenal,Premier League,6
+215,3411399,2020-10-25,xG_for,0.72,H,9825,Arsenal,Premier League,6
+216,3411406,2020-10-25,xG_ag,0.36,H,8466,Southampton,Premier League,6
+217,3411406,2020-10-25,xG_for,0.66,H,8466,Southampton,Premier League,6
+218,3411406,2020-10-25,xG_ag,0.66,A,8668,Everton,Premier League,6
+219,3411406,2020-10-25,xG_for,0.36,A,8668,Everton,Premier League,6
+220,3411408,2020-10-25,xG_ag,0.7,A,10261,Newcastle United,Premier League,6
+221,3411408,2020-10-25,xG_for,0.27,A,10261,Newcastle United,Premier League,6
+222,3411408,2020-10-25,xG_ag,0.27,H,8602,Wolverhampton Wanderers,Premier League,6
+223,3411408,2020-10-25,xG_for,0.7,H,8602,Wolverhampton Wanderers,Premier League,6
+224,3411401,2020-10-26,xG_ag,0.35,H,10204,Brighton & Hove Albion,Premier League,6
+225,3411401,2020-10-26,xG_for,0.5,H,10204,Brighton & Hove Albion,Premier League,6
+226,3411401,2020-10-26,xG_ag,0.5,A,8659,West Bromwich Albion,Premier League,6
+227,3411401,2020-10-26,xG_for,0.35,A,8659,West Bromwich Albion,Premier League,6
+228,3411402,2020-10-26,xG_ag,0.6,H,8191,Burnley,Premier League,6
+229,3411402,2020-10-26,xG_for,1.01,H,8191,Burnley,Premier League,6
+230,3411402,2020-10-26,xG_ag,1.01,A,8586,Tottenham Hotspur,Premier League,6
+231,3411402,2020-10-26,xG_for,0.6,A,8586,Tottenham Hotspur,Premier League,6
+232,3411418,2020-10-30,xG_ag,0.66,H,8602,Wolverhampton Wanderers,Premier League,7
+233,3411418,2020-10-30,xG_for,1.28,H,8602,Wolverhampton Wanderers,Premier League,7
+234,3411418,2020-10-30,xG_ag,1.28,A,9826,Crystal Palace,Premier League,7
+235,3411418,2020-10-30,xG_for,0.66,A,9826,Crystal Palace,Premier League,7
+236,3411410,2020-10-31,xG_ag,0.88,H,8191,Burnley,Premier League,7
+237,3411410,2020-10-31,xG_for,0.5,H,8191,Burnley,Premier League,7
+238,3411410,2020-10-31,xG_ag,0.5,A,8455,Chelsea,Premier League,7
+239,3411410,2020-10-31,xG_for,0.88,A,8455,Chelsea,Premier League,7
+240,3411413,2020-10-31,xG_ag,0.25,H,8650,Liverpool,Premier League,7
+241,3411413,2020-10-31,xG_for,1.65,H,8650,Liverpool,Premier League,7
+242,3411413,2020-10-31,xG_ag,1.65,A,8654,West Ham United,Premier League,7
+243,3411413,2020-10-31,xG_for,0.25,A,8654,West Ham United,Premier League,7
+244,3411416,2020-10-31,xG_ag,0.49,A,8456,Manchester City,Premier League,7
+245,3411416,2020-10-31,xG_for,1.64,A,8456,Manchester City,Premier League,7
+246,3411416,2020-10-31,xG_ag,1.64,H,8657,Sheffield United,Premier League,7
+247,3411416,2020-10-31,xG_for,0.49,H,8657,Sheffield United,Premier League,7
+248,3411409,2020-11-01,xG_ag,0.73,H,10252,Aston Villa,Premier League,7
+249,3411409,2020-11-01,xG_for,1.96,H,10252,Aston Villa,Premier League,7
+250,3411409,2020-11-01,xG_ag,1.96,A,8466,Southampton,Premier League,7
+251,3411409,2020-11-01,xG_for,0.73,A,8466,Southampton,Premier League,7
+252,3411414,2020-11-01,xG_ag,1.04,H,10260,Manchester United,Premier League,7
+253,3411414,2020-11-01,xG_for,0.4,H,10260,Manchester United,Premier League,7
+254,3411414,2020-11-01,xG_ag,0.4,A,9825,Arsenal,Premier League,7
+255,3411414,2020-11-01,xG_for,1.04,A,9825,Arsenal,Premier League,7
+256,3411415,2020-11-01,xG_ag,1.46,H,10261,Newcastle United,Premier League,7
+257,3411415,2020-11-01,xG_for,2.97,H,10261,Newcastle United,Premier League,7
+258,3411415,2020-11-01,xG_ag,2.97,A,8668,Everton,Premier League,7
+259,3411415,2020-11-01,xG_for,1.46,A,8668,Everton,Premier League,7
+260,3411417,2020-11-01,xG_ag,1.75,A,10204,Brighton & Hove Albion,Premier League,7
+261,3411417,2020-11-01,xG_for,0.3,A,10204,Brighton & Hove Albion,Premier League,7
+262,3411417,2020-11-01,xG_ag,0.3,H,8586,Tottenham Hotspur,Premier League,7
+263,3411417,2020-11-01,xG_for,1.75,H,8586,Tottenham Hotspur,Premier League,7
+264,3411411,2020-11-02,xG_ag,1.45,A,8659,West Bromwich Albion,Premier League,7
+265,3411411,2020-11-02,xG_for,0.49,A,8659,West Bromwich Albion,Premier League,7
+266,3411411,2020-11-02,xG_ag,0.49,H,9879,Fulham,Premier League,7
+267,3411411,2020-11-02,xG_for,1.45,H,9879,Fulham,Premier League,7
+268,3411412,2020-11-02,xG_ag,2.13,A,8197,Leicester City,Premier League,7
+269,3411412,2020-11-02,xG_for,2.86,A,8197,Leicester City,Premier League,7
+270,3411412,2020-11-02,xG_ag,2.86,H,8463,Leeds United,Premier League,7
+271,3411412,2020-11-02,xG_for,2.13,H,8463,Leeds United,Premier League,7
+272,3411420,2020-11-06,xG_ag,0.46,H,10204,Brighton & Hove Albion,Premier League,8
+273,3411420,2020-11-06,xG_for,1.47,H,10204,Brighton & Hove Albion,Premier League,8
+274,3411420,2020-11-06,xG_ag,1.47,A,8191,Burnley,Premier League,8
+275,3411420,2020-11-06,xG_for,0.46,A,8191,Burnley,Premier League,8
+276,3411426,2020-11-06,xG_ag,0.74,A,10261,Newcastle United,Premier League,8
+277,3411426,2020-11-06,xG_for,0.32,A,10261,Newcastle United,Premier League,8
+278,3411426,2020-11-06,xG_ag,0.32,H,8466,Southampton,Premier League,8
+279,3411426,2020-11-06,xG_for,0.74,H,8466,Southampton,Premier League,8
+280,3411421,2020-11-07,xG_ag,0.43,H,8455,Chelsea,Premier League,8
+281,3411421,2020-11-07,xG_for,2.22,H,8455,Chelsea,Premier League,8
+282,3411421,2020-11-07,xG_ag,2.22,A,8657,Sheffield United,Premier League,8
+283,3411421,2020-11-07,xG_for,0.43,A,8657,Sheffield United,Premier League,8
+284,3411422,2020-11-07,xG_ag,0.88,A,8463,Leeds United,Premier League,8
+285,3411422,2020-11-07,xG_for,0.85,A,8463,Leeds United,Premier League,8
+286,3411422,2020-11-07,xG_ag,0.85,H,9826,Crystal Palace,Premier League,8
+287,3411422,2020-11-07,xG_for,0.88,H,9826,Crystal Palace,Premier League,8
+288,3411423,2020-11-07,xG_ag,0.4,A,10260,Manchester United,Premier League,8
+289,3411423,2020-11-07,xG_for,1.54,A,10260,Manchester United,Premier League,8
+290,3411423,2020-11-07,xG_ag,1.54,H,8668,Everton,Premier League,8
+291,3411423,2020-11-07,xG_for,0.4,H,8668,Everton,Premier League,8
+292,3411428,2020-11-07,xG_ag,1.78,H,8654,West Ham United,Premier League,8
+293,3411428,2020-11-07,xG_for,1.31,H,8654,West Ham United,Premier League,8
+294,3411428,2020-11-07,xG_ag,1.31,A,9879,Fulham,Premier League,8
+295,3411428,2020-11-07,xG_for,1.78,A,9879,Fulham,Premier League,8
+296,3411419,2020-11-08,xG_ag,1.47,A,10252,Aston Villa,Premier League,8
+297,3411419,2020-11-08,xG_for,1.81,A,10252,Aston Villa,Premier League,8
+298,3411419,2020-11-08,xG_ag,1.81,H,9825,Arsenal,Premier League,8
+299,3411419,2020-11-08,xG_for,1.47,H,9825,Arsenal,Premier League,8
+300,3411424,2020-11-08,xG_ag,0.83,H,8197,Leicester City,Premier League,8
+301,3411424,2020-11-08,xG_for,1.96,H,8197,Leicester City,Premier League,8
+302,3411424,2020-11-08,xG_ag,1.96,A,8602,Wolverhampton Wanderers,Premier League,8
+303,3411424,2020-11-08,xG_for,0.83,A,8602,Wolverhampton Wanderers,Premier League,8
+304,3411425,2020-11-08,xG_ag,1.21,H,8456,Manchester City,Premier League,8
+305,3411425,2020-11-08,xG_for,1.42,H,8456,Manchester City,Premier League,8
+306,3411425,2020-11-08,xG_ag,1.42,A,8650,Liverpool,Premier League,8
+307,3411425,2020-11-08,xG_for,1.21,A,8650,Liverpool,Premier League,8
+308,3411427,2020-11-08,xG_ag,0.81,A,8586,Tottenham Hotspur,Premier League,8
+309,3411427,2020-11-08,xG_for,1.9,A,8586,Tottenham Hotspur,Premier League,8
+310,3411427,2020-11-08,xG_ag,1.9,H,8659,West Bromwich Albion,Premier League,8
+311,3411427,2020-11-08,xG_for,0.81,H,8659,West Bromwich Albion,Premier League,8
+312,3411429,2020-11-21,xG_ag,1.7,A,10204,Brighton & Hove Albion,Premier League,9
+313,3411429,2020-11-21,xG_for,1.43,A,10204,Brighton & Hove Albion,Premier League,9
+314,3411429,2020-11-21,xG_ag,1.43,H,10252,Aston Villa,Premier League,9
+315,3411429,2020-11-21,xG_for,1.7,H,10252,Aston Villa,Premier League,9
+316,3411434,2020-11-21,xG_ag,0.64,H,10260,Manchester United,Premier League,9
+317,3411434,2020-11-21,xG_for,2.39,H,10260,Manchester United,Premier League,9
+318,3411434,2020-11-21,xG_ag,2.39,A,8659,West Bromwich Albion,Premier League,9
+319,3411434,2020-11-21,xG_for,0.64,A,8659,West Bromwich Albion,Premier League,9
+320,3411435,2020-11-21,xG_ag,1.46,H,10261,Newcastle United,Premier League,9
+321,3411435,2020-11-21,xG_for,0.35,H,10261,Newcastle United,Premier League,9
+322,3411435,2020-11-21,xG_ag,0.35,A,8455,Chelsea,Premier League,9
+323,3411435,2020-11-21,xG_for,1.46,A,8455,Chelsea,Premier League,9
+324,3411437,2020-11-21,xG_ag,0.71,A,8456,Manchester City,Premier League,9
+325,3411437,2020-11-21,xG_for,1.47,A,8456,Manchester City,Premier League,9
+326,3411437,2020-11-21,xG_ag,1.47,H,8586,Tottenham Hotspur,Premier League,9
+327,3411437,2020-11-21,xG_for,0.71,H,8586,Tottenham Hotspur,Premier League,9
+328,3411431,2020-11-22,xG_ag,1.94,A,8668,Everton,Premier League,9
+329,3411431,2020-11-22,xG_for,2.02,A,8668,Everton,Premier League,9
+330,3411431,2020-11-22,xG_ag,2.02,H,9879,Fulham,Premier League,9
+331,3411431,2020-11-22,xG_for,1.94,H,9879,Fulham,Premier League,9
+332,3411432,2020-11-22,xG_ag,0.85,H,8463,Leeds United,Premier League,9
+333,3411432,2020-11-22,xG_for,1.82,H,8463,Leeds United,Premier League,9
+334,3411432,2020-11-22,xG_ag,1.82,A,9825,Arsenal,Premier League,9
+335,3411432,2020-11-22,xG_for,0.85,A,9825,Arsenal,Premier League,9
+336,3411433,2020-11-22,xG_ag,3.27,A,8197,Leicester City,Premier League,9
+337,3411433,2020-11-22,xG_for,1.57,A,8197,Leicester City,Premier League,9
+338,3411433,2020-11-22,xG_ag,1.57,H,8650,Liverpool,Premier League,9
+339,3411433,2020-11-22,xG_for,3.27,H,8650,Liverpool,Premier League,9
+340,3411436,2020-11-22,xG_ag,0.89,A,8654,West Ham United,Premier League,9
+341,3411436,2020-11-22,xG_for,2.16,A,8654,West Ham United,Premier League,9
+342,3411436,2020-11-22,xG_ag,2.16,H,8657,Sheffield United,Premier League,9
+343,3411436,2020-11-22,xG_for,0.89,H,8657,Sheffield United,Premier League,9
+344,3411430,2020-11-23,xG_ag,1.57,H,8191,Burnley,Premier League,9
+345,3411430,2020-11-23,xG_for,1.45,H,8191,Burnley,Premier League,9
+346,3411430,2020-11-23,xG_ag,1.45,A,9826,Crystal Palace,Premier League,9
+347,3411430,2020-11-23,xG_for,1.57,A,9826,Crystal Palace,Premier League,9
+348,3411438,2020-11-23,xG_ag,1.55,A,8466,Southampton,Premier League,9
+349,3411438,2020-11-23,xG_for,1.01,A,8466,Southampton,Premier League,9
+350,3411438,2020-11-23,xG_ag,1.01,H,8602,Wolverhampton Wanderers,Premier League,9
+351,3411438,2020-11-23,xG_for,1.55,H,8602,Wolverhampton Wanderers,Premier League,9
+352,3411442,2020-11-27,xG_ag,0.61,A,10261,Newcastle United,Premier League,10
+353,3411442,2020-11-27,xG_for,1.29,A,10261,Newcastle United,Premier League,10
+354,3411442,2020-11-27,xG_ag,1.29,H,9826,Crystal Palace,Premier League,10
+355,3411442,2020-11-27,xG_for,0.61,H,9826,Crystal Palace,Premier League,10
+356,3411440,2020-11-28,xG_ag,0.24,H,10204,Brighton & Hove Albion,Premier League,10
+357,3411440,2020-11-28,xG_for,2.28,H,10204,Brighton & Hove Albion,Premier League,10
+358,3411440,2020-11-28,xG_ag,2.28,A,8650,Liverpool,Premier League,10
+359,3411440,2020-11-28,xG_for,0.24,A,8650,Liverpool,Premier League,10
+360,3411443,2020-11-28,xG_ag,1.22,A,8463,Leeds United,Premier League,10
+361,3411443,2020-11-28,xG_for,3.21,A,8463,Leeds United,Premier League,10
+362,3411443,2020-11-28,xG_ag,3.21,H,8668,Everton,Premier League,10
+363,3411443,2020-11-28,xG_for,1.22,H,8668,Everton,Premier League,10
+364,3411445,2020-11-28,xG_ag,1.7,A,8191,Burnley,Premier League,10
+365,3411445,2020-11-28,xG_for,0.49,A,8191,Burnley,Premier League,10
+366,3411445,2020-11-28,xG_ag,0.49,H,8456,Manchester City,Premier League,10
+367,3411445,2020-11-28,xG_for,1.7,H,8456,Manchester City,Premier League,10
+368,3411447,2020-11-28,xG_ag,1.29,A,8657,Sheffield United,Premier League,10
+369,3411447,2020-11-28,xG_for,3.12,A,8657,Sheffield United,Premier League,10
+370,3411447,2020-11-28,xG_ag,3.12,H,8659,West Bromwich Albion,Premier League,10
+371,3411447,2020-11-28,xG_for,1.29,H,8659,West Bromwich Albion,Premier League,10
+372,3411439,2020-11-29,xG_ag,1.53,A,8602,Wolverhampton Wanderers,Premier League,10
+373,3411439,2020-11-29,xG_for,1.78,A,8602,Wolverhampton Wanderers,Premier League,10
+374,3411439,2020-11-29,xG_ag,1.78,H,9825,Arsenal,Premier League,10
+375,3411439,2020-11-29,xG_for,1.53,H,9825,Arsenal,Premier League,10
+376,3411441,2020-11-29,xG_ag,0.19,H,8455,Chelsea,Premier League,10
+377,3411441,2020-11-29,xG_for,0.83,H,8455,Chelsea,Premier League,10
+378,3411441,2020-11-29,xG_ag,0.83,A,8586,Tottenham Hotspur,Premier League,10
+379,3411441,2020-11-29,xG_for,0.19,A,8586,Tottenham Hotspur,Premier League,10
+380,3411446,2020-11-29,xG_ag,0.46,A,10260,Manchester United,Premier League,10
+381,3411446,2020-11-29,xG_for,2.11,A,10260,Manchester United,Premier League,10
+382,3411446,2020-11-29,xG_ag,2.11,H,8466,Southampton,Premier League,10
+383,3411446,2020-11-29,xG_for,0.46,H,8466,Southampton,Premier League,10
+384,3411444,2020-11-30,xG_ag,2.24,H,8197,Leicester City,Premier League,10
+385,3411444,2020-11-30,xG_for,1.18,H,8197,Leicester City,Premier League,10
+386,3411444,2020-11-30,xG_ag,1.18,A,9879,Fulham,Premier League,10
+387,3411444,2020-11-30,xG_for,2.24,A,9879,Fulham,Premier League,10
+388,3411448,2020-11-30,xG_ag,0.41,A,10252,Aston Villa,Premier League,10
+389,3411448,2020-11-30,xG_for,2.5,A,10252,Aston Villa,Premier League,10
+390,3411448,2020-11-30,xG_ag,2.5,H,8654,West Ham United,Premier League,10
+391,3411448,2020-11-30,xG_for,0.41,H,8654,West Ham United,Premier League,10
+392,3411451,2020-12-05,xG_ag,2.38,H,8191,Burnley,Premier League,11
+393,3411451,2020-12-05,xG_for,0.79,H,8191,Burnley,Premier League,11
+394,3411451,2020-12-05,xG_ag,0.79,A,8668,Everton,Premier League,11
+395,3411451,2020-12-05,xG_for,2.38,A,8668,Everton,Premier League,11
+396,3411452,2020-12-05,xG_ag,0.79,H,8455,Chelsea,Premier League,11
+397,3411452,2020-12-05,xG_for,4.21,H,8455,Chelsea,Premier League,11
+398,3411452,2020-12-05,xG_ag,4.21,A,8463,Leeds United,Premier League,11
+399,3411452,2020-12-05,xG_for,0.79,A,8463,Leeds United,Premier League,11
+400,3411454,2020-12-05,xG_ag,0.29,H,8456,Manchester City,Premier League,11
+401,3411454,2020-12-05,xG_for,2.86,H,8456,Manchester City,Premier League,11
+402,3411454,2020-12-05,xG_ag,2.86,A,9879,Fulham,Premier League,11
+403,3411454,2020-12-05,xG_for,0.29,A,9879,Fulham,Premier League,11
+404,3411458,2020-12-05,xG_ag,2.08,A,10260,Manchester United,Premier League,11
+405,3411458,2020-12-05,xG_for,1.67,A,10260,Manchester United,Premier League,11
+406,3411458,2020-12-05,xG_ag,1.67,H,8654,West Ham United,Premier League,11
+407,3411458,2020-12-05,xG_for,2.08,H,8654,West Ham United,Premier League,11
+408,3411453,2020-12-06,xG_ag,1.2,A,8602,Wolverhampton Wanderers,Premier League,11
+409,3411453,2020-12-06,xG_for,0.4,A,8602,Wolverhampton Wanderers,Premier League,11
+410,3411453,2020-12-06,xG_ag,0.4,H,8650,Liverpool,Premier League,11
+411,3411453,2020-12-06,xG_for,1.2,H,8650,Liverpool,Premier League,11
+412,3411455,2020-12-06,xG_ag,0.24,A,8197,Leicester City,Premier League,11
+413,3411455,2020-12-06,xG_for,1.42,A,8197,Leicester City,Premier League,11
+414,3411455,2020-12-06,xG_ag,1.42,H,8657,Sheffield United,Premier League,11
+415,3411455,2020-12-06,xG_for,0.24,H,8657,Sheffield United,Premier League,11
+416,3411456,2020-12-06,xG_ag,0.62,H,8586,Tottenham Hotspur,Premier League,11
+417,3411456,2020-12-06,xG_for,0.27,H,8586,Tottenham Hotspur,Premier League,11
+418,3411456,2020-12-06,xG_ag,0.27,A,9825,Arsenal,Premier League,11
+419,3411456,2020-12-06,xG_for,0.62,A,9825,Arsenal,Premier League,11
+420,3411457,2020-12-06,xG_ag,1.67,H,8659,West Bromwich Albion,Premier League,11
+421,3411457,2020-12-06,xG_for,0.66,H,8659,West Bromwich Albion,Premier League,11
+422,3411457,2020-12-06,xG_ag,0.66,A,9826,Crystal Palace,Premier League,11
+423,3411457,2020-12-06,xG_for,1.67,A,9826,Crystal Palace,Premier League,11
+424,3411450,2020-12-07,xG_ag,1.41,H,10204,Brighton & Hove Albion,Premier League,11
+425,3411450,2020-12-07,xG_for,1.94,H,10204,Brighton & Hove Albion,Premier League,11
+426,3411450,2020-12-07,xG_ag,1.94,A,8466,Southampton,Premier League,11
+427,3411450,2020-12-07,xG_for,1.41,A,8466,Southampton,Premier League,11
+428,3411463,2020-12-11,xG_ag,1.33,H,8463,Leeds United,Premier League,12
+429,3411463,2020-12-11,xG_for,1.56,H,8463,Leeds United,Premier League,12
+430,3411463,2020-12-11,xG_ag,1.56,A,8654,West Ham United,Premier League,12
+431,3411463,2020-12-11,xG_for,1.33,A,8654,West Ham United,Premier League,12
+432,3411461,2020-12-12,xG_ag,1.22,A,8455,Chelsea,Premier League,12
+433,3411461,2020-12-12,xG_for,0.66,A,8455,Chelsea,Premier League,12
+434,3411461,2020-12-12,xG_ag,0.66,H,8668,Everton,Premier League,12
+435,3411461,2020-12-12,xG_for,1.22,H,8668,Everton,Premier League,12
+436,3411465,2020-12-12,xG_ag,1.33,H,10260,Manchester United,Premier League,12
+437,3411465,2020-12-12,xG_for,0.64,H,10260,Manchester United,Premier League,12
+438,3411465,2020-12-12,xG_ag,0.64,A,8456,Manchester City,Premier League,12
+439,3411465,2020-12-12,xG_for,1.33,A,8456,Manchester City,Premier League,12
+440,3411466,2020-12-12,xG_ag,0.63,H,10261,Newcastle United,Premier League,12
+441,3411466,2020-12-12,xG_for,0.81,H,10261,Newcastle United,Premier League,12
+442,3411466,2020-12-12,xG_ag,0.81,A,8659,West Bromwich Albion,Premier League,12
+443,3411466,2020-12-12,xG_for,0.63,A,8659,West Bromwich Albion,Premier League,12
+444,3411468,2020-12-12,xG_ag,1.13,A,10252,Aston Villa,Premier League,12
+445,3411468,2020-12-12,xG_for,1.38,A,10252,Aston Villa,Premier League,12
+446,3411468,2020-12-12,xG_ag,1.38,H,8602,Wolverhampton Wanderers,Premier League,12
+447,3411468,2020-12-12,xG_for,1.13,H,8602,Wolverhampton Wanderers,Premier League,12
+448,3411459,2020-12-13,xG_ag,1.63,A,8191,Burnley,Premier League,12
+449,3411459,2020-12-13,xG_for,1.47,A,8191,Burnley,Premier League,12
+450,3411459,2020-12-13,xG_ag,1.47,H,9825,Arsenal,Premier League,12
+451,3411459,2020-12-13,xG_for,1.63,H,9825,Arsenal,Premier League,12
+452,3411460,2020-12-13,xG_ag,1.63,A,8586,Tottenham Hotspur,Premier League,12
+453,3411460,2020-12-13,xG_for,0.95,A,8586,Tottenham Hotspur,Premier League,12
+454,3411460,2020-12-13,xG_ag,0.95,H,9826,Crystal Palace,Premier League,12
+455,3411460,2020-12-13,xG_for,1.63,H,9826,Crystal Palace,Premier League,12
+456,3411462,2020-12-13,xG_ag,1.49,A,8650,Liverpool,Premier League,12
+457,3411462,2020-12-13,xG_for,1.82,A,8650,Liverpool,Premier League,12
+458,3411462,2020-12-13,xG_ag,1.82,H,9879,Fulham,Premier League,12
+459,3411462,2020-12-13,xG_for,1.49,H,9879,Fulham,Premier League,12
+460,3411464,2020-12-13,xG_ag,1.56,A,10204,Brighton & Hove Albion,Premier League,12
+461,3411464,2020-12-13,xG_for,0.89,A,10204,Brighton & Hove Albion,Premier League,12
+462,3411464,2020-12-13,xG_ag,0.89,H,8197,Leicester City,Premier League,12
+463,3411464,2020-12-13,xG_for,1.56,H,8197,Leicester City,Premier League,12
+464,3411467,2020-12-13,xG_ag,0.32,H,8466,Southampton,Premier League,12
+465,3411467,2020-12-13,xG_for,1.99,H,8466,Southampton,Premier League,12
+466,3411467,2020-12-13,xG_ag,1.99,A,8657,Sheffield United,Premier League,12
+467,3411467,2020-12-13,xG_for,0.32,A,8657,Sheffield United,Premier League,12
+468,3411476,2020-12-15,xG_ag,0.5,A,8455,Chelsea,Premier League,13
+469,3411476,2020-12-15,xG_for,1.05,A,8455,Chelsea,Premier League,13
+470,3411476,2020-12-15,xG_ag,1.05,H,8602,Wolverhampton Wanderers,Premier League,13
+471,3411476,2020-12-15,xG_for,0.5,H,8602,Wolverhampton Wanderers,Premier League,13
+472,3411478,2020-12-15,xG_ag,0.47,H,8456,Manchester City,Premier League,13
+473,3411478,2020-12-15,xG_for,2.22,H,8456,Manchester City,Premier League,13
+474,3411478,2020-12-15,xG_ag,2.22,A,8659,West Bromwich Albion,Premier League,13
+475,3411478,2020-12-15,xG_for,0.47,A,8659,West Bromwich Albion,Premier League,13
+476,3411469,2020-12-16,xG_ag,0.6,A,8466,Southampton,Premier League,13
+477,3411469,2020-12-16,xG_for,1.18,A,8466,Southampton,Premier League,13
+478,3411469,2020-12-16,xG_ag,1.18,H,9825,Arsenal,Premier League,13
+479,3411469,2020-12-16,xG_for,0.6,H,9825,Arsenal,Premier League,13
+480,3411471,2020-12-16,xG_ag,0.98,A,10204,Brighton & Hove Albion,Premier League,13
+481,3411471,2020-12-16,xG_for,0.48,A,10204,Brighton & Hove Albion,Premier League,13
+482,3411471,2020-12-16,xG_ag,0.48,H,9879,Fulham,Premier League,13
+483,3411471,2020-12-16,xG_for,0.98,H,9879,Fulham,Premier League,13
+484,3411472,2020-12-16,xG_ag,2.73,A,10261,Newcastle United,Premier League,13
+485,3411472,2020-12-16,xG_for,1.6,A,10261,Newcastle United,Premier League,13
+486,3411472,2020-12-16,xG_ag,1.6,H,8463,Leeds United,Premier League,13
+487,3411472,2020-12-16,xG_for,2.73,H,8463,Leeds United,Premier League,13
+488,3411473,2020-12-16,xG_ag,1.41,H,8197,Leicester City,Premier League,13
+489,3411473,2020-12-16,xG_for,0.85,H,8197,Leicester City,Premier League,13
+490,3411473,2020-12-16,xG_ag,0.85,A,8668,Everton,Premier League,13
+491,3411473,2020-12-16,xG_for,1.41,A,8668,Everton,Premier League,13
+492,3411475,2020-12-16,xG_ag,1.12,H,8654,West Ham United,Premier League,13
+493,3411475,2020-12-16,xG_for,0.44,H,8654,West Ham United,Premier League,13
+494,3411475,2020-12-16,xG_ag,0.44,A,9826,Crystal Palace,Premier League,13
+495,3411475,2020-12-16,xG_for,1.12,A,9826,Crystal Palace,Premier League,13
+496,3411477,2020-12-16,xG_ag,0.98,A,8586,Tottenham Hotspur,Premier League,13
+497,3411477,2020-12-16,xG_for,1.16,A,8586,Tottenham Hotspur,Premier League,13
+498,3411477,2020-12-16,xG_ag,1.16,H,8650,Liverpool,Premier League,13
+499,3411477,2020-12-16,xG_for,0.98,H,8650,Liverpool,Premier League,13
+500,3411470,2020-12-17,xG_ag,0.33,H,10252,Aston Villa,Premier League,13
+501,3411470,2020-12-17,xG_for,1.55,H,10252,Aston Villa,Premier League,13
+502,3411470,2020-12-17,xG_ag,1.55,A,8191,Burnley,Premier League,13
+503,3411470,2020-12-17,xG_for,0.33,A,8191,Burnley,Premier League,13
+504,3411474,2020-12-17,xG_ag,1.47,A,10260,Manchester United,Premier League,13
+505,3411474,2020-12-17,xG_for,1.93,A,10260,Manchester United,Premier League,13
+506,3411474,2020-12-17,xG_ag,1.93,H,8657,Sheffield United,Premier League,13
+507,3411474,2020-12-17,xG_for,1.47,H,8657,Sheffield United,Premier League,13
+508,3411482,2020-12-19,xG_ag,0.31,A,8650,Liverpool,Premier League,14
+509,3411482,2020-12-19,xG_for,2.56,A,8650,Liverpool,Premier League,14
+510,3411482,2020-12-19,xG_ag,2.56,H,9826,Crystal Palace,Premier League,14
+511,3411482,2020-12-19,xG_for,0.31,H,9826,Crystal Palace,Premier League,14
+512,3411483,2020-12-19,xG_ag,1.38,H,8668,Everton,Premier League,14
+513,3411483,2020-12-19,xG_for,0.64,H,8668,Everton,Premier League,14
+514,3411483,2020-12-19,xG_ag,0.64,A,9825,Arsenal,Premier League,14
+515,3411483,2020-12-19,xG_for,1.38,A,9825,Arsenal,Premier League,14
+516,3411485,2020-12-19,xG_ag,0.98,H,10261,Newcastle United,Premier League,14
+517,3411485,2020-12-19,xG_for,1.39,H,10261,Newcastle United,Premier League,14
+518,3411485,2020-12-19,xG_ag,1.39,A,9879,Fulham,Premier League,14
+519,3411485,2020-12-19,xG_for,0.98,A,9879,Fulham,Premier League,14
+520,3411486,2020-12-19,xG_ag,0.73,A,8456,Manchester City,Premier League,14
+521,3411486,2020-12-19,xG_for,0.87,A,8456,Manchester City,Premier League,14
+522,3411486,2020-12-19,xG_ag,0.87,H,8466,Southampton,Premier League,14
+523,3411486,2020-12-19,xG_for,0.73,H,8466,Southampton,Premier League,14
+524,3411479,2020-12-20,xG_ag,0.54,H,10204,Brighton & Hove Albion,Premier League,14
+525,3411479,2020-12-20,xG_for,2.88,H,10204,Brighton & Hove Albion,Premier League,14
+526,3411479,2020-12-20,xG_ag,2.88,A,8657,Sheffield United,Premier League,14
+527,3411479,2020-12-20,xG_for,0.54,A,8657,Sheffield United,Premier League,14
+528,3411484,2020-12-20,xG_ag,1.78,H,10260,Manchester United,Premier League,14
+529,3411484,2020-12-20,xG_for,3.65,H,10260,Manchester United,Premier League,14
+530,3411484,2020-12-20,xG_ag,3.65,A,8463,Leeds United,Premier League,14
+531,3411484,2020-12-20,xG_for,1.78,A,8463,Leeds United,Premier League,14
+532,3411487,2020-12-20,xG_ag,0.74,A,8197,Leicester City,Premier League,14
+533,3411487,2020-12-20,xG_for,1.71,A,8197,Leicester City,Premier League,14
+534,3411487,2020-12-20,xG_ag,1.71,H,8586,Tottenham Hotspur,Premier League,14
+535,3411487,2020-12-20,xG_for,0.74,H,8586,Tottenham Hotspur,Premier League,14
+536,3411488,2020-12-20,xG_ag,0.05,A,10252,Aston Villa,Premier League,14
+537,3411488,2020-12-20,xG_for,2.36,A,10252,Aston Villa,Premier League,14
+538,3411488,2020-12-20,xG_ag,2.36,H,8659,West Bromwich Albion,Premier League,14
+539,3411488,2020-12-20,xG_for,0.05,H,8659,West Bromwich Albion,Premier League,14
+540,3411480,2020-12-21,xG_ag,1.48,H,8191,Burnley,Premier League,14
+541,3411480,2020-12-21,xG_for,1.73,H,8191,Burnley,Premier League,14
+542,3411480,2020-12-21,xG_ag,1.73,A,8602,Wolverhampton Wanderers,Premier League,14
+543,3411480,2020-12-21,xG_for,1.48,A,8602,Wolverhampton Wanderers,Premier League,14
+544,3411481,2020-12-21,xG_ag,0.41,H,8455,Chelsea,Premier League,14
+545,3411481,2020-12-21,xG_for,2.07,H,8455,Chelsea,Premier League,14
+546,3411481,2020-12-21,xG_ag,2.07,A,8654,West Ham United,Premier League,14
+547,3411481,2020-12-21,xG_for,0.41,A,8654,West Ham United,Premier League,14
+548,3411489,2020-12-26,xG_ag,2.06,A,8455,Chelsea,Premier League,15
+549,3411489,2020-12-26,xG_for,2.6,A,8455,Chelsea,Premier League,15
+550,3411489,2020-12-26,xG_ag,2.6,H,9825,Arsenal,Premier League,15
+551,3411489,2020-12-26,xG_for,2.06,H,9825,Arsenal,Premier League,15
+552,3411490,2020-12-26,xG_ag,0.87,H,10252,Aston Villa,Premier League,15
+553,3411490,2020-12-26,xG_for,4.33,H,10252,Aston Villa,Premier League,15
+554,3411490,2020-12-26,xG_ag,4.33,A,9826,Crystal Palace,Premier League,15
+555,3411490,2020-12-26,xG_for,0.87,A,9826,Crystal Palace,Premier League,15
+556,3411491,2020-12-26,xG_ag,0.75,A,8466,Southampton,Premier League,15
+557,3411491,2020-12-26,xG_for,0.17,A,8466,Southampton,Premier League,15
+558,3411491,2020-12-26,xG_ag,0.17,H,9879,Fulham,Premier League,15
+559,3411491,2020-12-26,xG_for,0.75,H,9879,Fulham,Premier League,15
+560,3411493,2020-12-26,xG_ag,0.91,A,10260,Manchester United,Premier League,15
+561,3411493,2020-12-26,xG_for,1.71,A,10260,Manchester United,Premier League,15
+562,3411493,2020-12-26,xG_ag,1.71,H,8197,Leicester City,Premier League,15
+563,3411493,2020-12-26,xG_for,0.91,H,8197,Leicester City,Premier League,15
+564,3411495,2020-12-26,xG_ag,2.99,A,10261,Newcastle United,Premier League,15
+565,3411495,2020-12-26,xG_for,0.27,A,10261,Newcastle United,Premier League,15
+566,3411495,2020-12-26,xG_ag,0.27,H,8456,Manchester City,Premier League,15
+567,3411495,2020-12-26,xG_for,2.99,H,8456,Manchester City,Premier League,15
+568,3411496,2020-12-26,xG_ag,0.7,H,8657,Sheffield United,Premier League,15
+569,3411496,2020-12-26,xG_for,1.36,H,8657,Sheffield United,Premier League,15
+570,3411496,2020-12-26,xG_ag,1.36,A,8668,Everton,Premier League,15
+571,3411496,2020-12-26,xG_for,0.7,A,8668,Everton,Premier League,15
+572,3411492,2020-12-27,xG_ag,1.9,A,8191,Burnley,Premier League,15
+573,3411492,2020-12-27,xG_for,1.54,A,8191,Burnley,Premier League,15
+574,3411492,2020-12-27,xG_ag,1.54,H,8463,Leeds United,Premier League,15
+575,3411492,2020-12-27,xG_for,1.9,H,8463,Leeds United,Premier League,15
+576,3411494,2020-12-27,xG_ag,0.56,H,8650,Liverpool,Premier League,15
+577,3411494,2020-12-27,xG_for,1.54,H,8650,Liverpool,Premier League,15
+578,3411494,2020-12-27,xG_ag,1.54,A,8659,West Bromwich Albion,Premier League,15
+579,3411494,2020-12-27,xG_for,0.56,A,8659,West Bromwich Albion,Premier League,15
+580,3411497,2020-12-27,xG_ag,1.29,A,10204,Brighton & Hove Albion,Premier League,15
+581,3411497,2020-12-27,xG_for,1.16,A,10204,Brighton & Hove Albion,Premier League,15
+582,3411497,2020-12-27,xG_ag,1.16,H,8654,West Ham United,Premier League,15
+583,3411497,2020-12-27,xG_for,1.29,H,8654,West Ham United,Premier League,15
+584,3411498,2020-12-27,xG_ag,0.86,A,8586,Tottenham Hotspur,Premier League,15
+585,3411498,2020-12-27,xG_for,0.39,A,8586,Tottenham Hotspur,Premier League,15
+586,3411498,2020-12-27,xG_ag,0.39,H,8602,Wolverhampton Wanderers,Premier League,15
+587,3411498,2020-12-27,xG_for,0.86,H,8602,Wolverhampton Wanderers,Premier League,15
+588,3411501,2020-12-28,xG_ag,1.79,A,10252,Aston Villa,Premier League,16
+589,3411501,2020-12-28,xG_for,0.7,A,10252,Aston Villa,Premier League,16
+590,3411501,2020-12-28,xG_ag,0.7,H,8455,Chelsea,Premier League,16
+591,3411501,2020-12-28,xG_for,1.79,H,8455,Chelsea,Premier League,16
+592,3411502,2020-12-28,xG_ag,0.48,A,8197,Leicester City,Premier League,16
+593,3411502,2020-12-28,xG_for,1.94,A,8197,Leicester City,Premier League,16
+594,3411502,2020-12-28,xG_ag,1.94,H,9826,Crystal Palace,Premier League,16
+595,3411502,2020-12-28,xG_for,0.48,H,9826,Crystal Palace,Premier League,16
+596,3411499,2020-12-29,xG_ag,1.11,H,10204,Brighton & Hove Albion,Premier League,16
+597,3411499,2020-12-29,xG_for,0.89,H,10204,Brighton & Hove Albion,Premier League,16
+598,3411499,2020-12-29,xG_ag,0.89,A,9825,Arsenal,Premier League,16
+599,3411499,2020-12-29,xG_for,1.11,A,9825,Arsenal,Premier League,16
+600,3411500,2020-12-29,xG_ag,0.68,H,8191,Burnley,Premier League,16
+601,3411500,2020-12-29,xG_for,1.01,H,8191,Burnley,Premier League,16
+602,3411500,2020-12-29,xG_ag,1.01,A,8657,Sheffield United,Premier League,16
+603,3411500,2020-12-29,xG_for,0.68,A,8657,Sheffield United,Premier League,16
+604,3411504,2020-12-29,xG_ag,0.48,H,10260,Manchester United,Premier League,16
+605,3411504,2020-12-29,xG_for,1.51,H,10260,Manchester United,Premier League,16
+606,3411504,2020-12-29,xG_ag,1.51,A,8602,Wolverhampton Wanderers,Premier League,16
+607,3411504,2020-12-29,xG_for,0.48,A,8602,Wolverhampton Wanderers,Premier League,16
+608,3411506,2020-12-29,xG_ag,1.16,H,8466,Southampton,Premier League,16
+609,3411506,2020-12-29,xG_for,0.61,H,8466,Southampton,Premier League,16
+610,3411506,2020-12-29,xG_ag,0.61,A,8654,West Ham United,Premier League,16
+611,3411506,2020-12-29,xG_for,1.16,A,8654,West Ham United,Premier League,16
+612,3411508,2020-12-29,xG_ag,0.47,A,8463,Leeds United,Premier League,16
+613,3411508,2020-12-29,xG_for,1.23,A,8463,Leeds United,Premier League,16
+614,3411508,2020-12-29,xG_ag,1.23,H,8659,West Bromwich Albion,Premier League,16
+615,3411508,2020-12-29,xG_for,0.47,H,8659,West Bromwich Albion,Premier League,16
+616,3411505,2020-12-30,xG_ag,1.4,H,10261,Newcastle United,Premier League,16
+617,3411505,2020-12-30,xG_for,0.48,H,10261,Newcastle United,Premier League,16
+618,3411505,2020-12-30,xG_ag,0.48,A,8650,Liverpool,Premier League,16
+619,3411505,2020-12-30,xG_for,1.4,A,8650,Liverpool,Premier League,16
+620,3411513,2021-01-01,xG_ag,0.41,A,8654,West Ham United,Premier League,17
+621,3411513,2021-01-01,xG_for,1.38,A,8654,West Ham United,Premier League,17
+622,3411513,2021-01-01,xG_ag,1.38,H,8668,Everton,Premier League,17
+623,3411513,2021-01-01,xG_for,0.41,H,8668,Everton,Premier League,17
+624,3411514,2021-01-01,xG_ag,2.13,A,10252,Aston Villa,Premier League,17
+625,3411514,2021-01-01,xG_for,1.41,A,10252,Aston Villa,Premier League,17
+626,3411514,2021-01-01,xG_ag,1.41,H,10260,Manchester United,Premier League,17
+627,3411514,2021-01-01,xG_for,2.13,H,10260,Manchester United,Premier League,17
+628,3411509,2021-01-02,xG_ag,1.57,H,10204,Brighton & Hove Albion,Premier League,17
+629,3411509,2021-01-02,xG_for,2.2,H,10204,Brighton & Hove Albion,Premier League,17
+630,3411509,2021-01-02,xG_ag,2.2,A,8602,Wolverhampton Wanderers,Premier League,17
+631,3411509,2021-01-02,xG_for,1.57,A,8602,Wolverhampton Wanderers,Premier League,17
+632,3411512,2021-01-02,xG_ag,0.58,A,8657,Sheffield United,Premier League,17
+633,3411512,2021-01-02,xG_for,0.37,A,8657,Sheffield United,Premier League,17
+634,3411512,2021-01-02,xG_ag,0.37,H,9826,Crystal Palace,Premier League,17
+635,3411512,2021-01-02,xG_for,0.58,H,9826,Crystal Palace,Premier League,17
+636,3411517,2021-01-02,xG_ag,2.62,A,8463,Leeds United,Premier League,17
+637,3411517,2021-01-02,xG_for,1.14,A,8463,Leeds United,Premier League,17
+638,3411517,2021-01-02,xG_ag,1.14,H,8586,Tottenham Hotspur,Premier League,17
+639,3411517,2021-01-02,xG_for,2.62,H,8586,Tottenham Hotspur,Premier League,17
+640,3411518,2021-01-02,xG_ag,3.7,H,8659,West Bromwich Albion,Premier League,17
+641,3411518,2021-01-02,xG_for,0.95,H,8659,West Bromwich Albion,Premier League,17
+642,3411518,2021-01-02,xG_ag,0.95,A,9825,Arsenal,Premier League,17
+643,3411518,2021-01-02,xG_for,3.7,A,9825,Arsenal,Premier League,17
+644,3411511,2021-01-03,xG_ag,2.67,H,8455,Chelsea,Premier League,17
+645,3411511,2021-01-03,xG_for,0.84,H,8455,Chelsea,Premier League,17
+646,3411511,2021-01-03,xG_ag,0.84,A,8456,Manchester City,Premier League,17
+647,3411511,2021-01-03,xG_for,2.67,A,8456,Manchester City,Premier League,17
+648,3411515,2021-01-03,xG_ag,0.62,H,10261,Newcastle United,Premier League,17
+649,3411515,2021-01-03,xG_for,0.5,H,10261,Newcastle United,Premier League,17
+650,3411515,2021-01-03,xG_ag,0.5,A,8197,Leicester City,Premier League,17
+651,3411515,2021-01-03,xG_for,0.62,A,8197,Leicester City,Premier League,17
+652,3411516,2021-01-04,xG_ag,1.53,H,8466,Southampton,Premier League,17
+653,3411516,2021-01-04,xG_for,0.39,H,8466,Southampton,Premier League,17
+654,3411516,2021-01-04,xG_ag,0.39,A,8650,Liverpool,Premier League,17
+655,3411516,2021-01-04,xG_for,1.53,A,8650,Liverpool,Premier League,17
+656,3411340,2021-01-12,xG_ag,0.9,A,10260,Manchester United,Premier League,1
+657,3411340,2021-01-12,xG_for,1.16,A,10260,Manchester United,Premier League,1
+658,3411340,2021-01-12,xG_ag,1.16,H,8191,Burnley,Premier League,1
+659,3411340,2021-01-12,xG_for,0.9,H,8191,Burnley,Premier League,1
+660,3411524,2021-01-12,xG_ag,2.1,A,10261,Newcastle United,Premier League,18
+661,3411524,2021-01-12,xG_for,0.64,A,10261,Newcastle United,Premier League,18
+662,3411524,2021-01-12,xG_ag,0.64,H,8657,Sheffield United,Premier League,18
+663,3411524,2021-01-12,xG_for,2.1,H,8657,Sheffield United,Premier League,18
+664,3411526,2021-01-12,xG_ag,0.56,H,8602,Wolverhampton Wanderers,Premier League,18
+665,3411526,2021-01-12,xG_for,0.72,H,8602,Wolverhampton Wanderers,Premier League,18
+666,3411526,2021-01-12,xG_ag,0.72,A,8668,Everton,Premier League,18
+667,3411526,2021-01-12,xG_for,0.56,A,8668,Everton,Premier League,18
+668,3411507,2021-01-13,xG_ag,1.08,H,8586,Tottenham Hotspur,Premier League,16
+669,3411507,2021-01-13,xG_for,2.58,H,8586,Tottenham Hotspur,Premier League,16
+670,3411507,2021-01-13,xG_ag,2.58,A,9879,Fulham,Premier League,16
+671,3411507,2021-01-13,xG_for,1.08,A,9879,Fulham,Premier League,16
+672,3411528,2021-01-13,xG_ag,2.01,A,10204,Brighton & Hove Albion,Premier League,18
+673,3411528,2021-01-13,xG_for,0.19,A,10204,Brighton & Hove Albion,Premier League,18
+674,3411528,2021-01-13,xG_ag,0.19,H,8456,Manchester City,Premier League,18
+675,3411528,2021-01-13,xG_for,2.01,H,8456,Manchester City,Premier League,18
+676,3411519,2021-01-14,xG_ag,0.81,H,9825,Arsenal,Premier League,18
+677,3411519,2021-01-14,xG_for,0.45,H,9825,Arsenal,Premier League,18
+678,3411519,2021-01-14,xG_ag,0.45,A,9826,Crystal Palace,Premier League,18
+679,3411519,2021-01-14,xG_for,0.81,A,9826,Crystal Palace,Premier League,18
+680,3411531,2021-01-16,xG_ag,0.7,A,8455,Chelsea,Premier League,19
+681,3411531,2021-01-16,xG_for,1.62,A,8455,Chelsea,Premier League,19
+682,3411531,2021-01-16,xG_ag,1.62,H,9879,Fulham,Premier League,19
+683,3411531,2021-01-16,xG_for,0.7,H,9879,Fulham,Premier League,19
+684,3411532,2021-01-16,xG_ag,0.3,A,10204,Brighton & Hove Albion,Premier League,19
+685,3411532,2021-01-16,xG_for,1.37,A,10204,Brighton & Hove Albion,Premier League,19
+686,3411532,2021-01-16,xG_ag,1.37,H,8463,Leeds United,Premier League,19
+687,3411532,2021-01-16,xG_for,0.3,H,8463,Leeds United,Premier League,19
+688,3411533,2021-01-16,xG_ag,0.56,H,8197,Leicester City,Premier League,19
+689,3411533,2021-01-16,xG_for,2.17,H,8197,Leicester City,Premier League,19
+690,3411533,2021-01-16,xG_ag,2.17,A,8466,Southampton,Premier League,19
+691,3411533,2021-01-16,xG_for,0.56,A,8466,Southampton,Premier League,19
+692,3411537,2021-01-16,xG_ag,1.75,A,8191,Burnley,Premier League,19
+693,3411537,2021-01-16,xG_for,0.47,A,8191,Burnley,Premier League,19
+694,3411537,2021-01-16,xG_ag,0.47,H,8654,West Ham United,Premier League,19
+695,3411537,2021-01-16,xG_for,1.75,H,8654,West Ham United,Premier League,19
+696,3411538,2021-01-16,xG_ag,2.38,H,8602,Wolverhampton Wanderers,Premier League,19
+697,3411538,2021-01-16,xG_for,1.51,H,8602,Wolverhampton Wanderers,Premier League,19
+698,3411538,2021-01-16,xG_ag,1.51,A,8659,West Bromwich Albion,Premier League,19
+699,3411538,2021-01-16,xG_for,2.38,A,8659,West Bromwich Albion,Premier League,19
+700,3411534,2021-01-17,xG_ag,1.16,A,10260,Manchester United,Premier League,19
+701,3411534,2021-01-17,xG_for,1.13,A,10260,Manchester United,Premier League,19
+702,3411534,2021-01-17,xG_ag,1.13,H,8650,Liverpool,Premier League,19
+703,3411534,2021-01-17,xG_for,1.16,H,8650,Liverpool,Premier League,19
+704,3411535,2021-01-17,xG_ag,0.07,H,8456,Manchester City,Premier League,19
+705,3411535,2021-01-17,xG_for,0.69,H,8456,Manchester City,Premier League,19
+706,3411535,2021-01-17,xG_ag,0.69,A,9826,Crystal Palace,Premier League,19
+707,3411535,2021-01-17,xG_for,0.07,A,9826,Crystal Palace,Premier League,19
+708,3411536,2021-01-17,xG_ag,0.86,A,8586,Tottenham Hotspur,Premier League,19
+709,3411536,2021-01-17,xG_for,0.96,A,8586,Tottenham Hotspur,Premier League,19
+710,3411536,2021-01-17,xG_ag,0.96,H,8657,Sheffield United,Premier League,19
+711,3411536,2021-01-17,xG_for,0.86,H,8657,Sheffield United,Premier League,19
+712,3411529,2021-01-18,xG_ag,2.41,A,10261,Newcastle United,Premier League,19
+713,3411529,2021-01-18,xG_for,0.17,A,10261,Newcastle United,Premier League,19
+714,3411529,2021-01-18,xG_ag,0.17,H,9825,Arsenal,Premier League,19
+715,3411529,2021-01-18,xG_for,2.41,H,9825,Arsenal,Premier League,19
+716,3411523,2021-01-19,xG_ag,0.74,H,8197,Leicester City,Premier League,18
+717,3411523,2021-01-19,xG_for,1.38,H,8197,Leicester City,Premier League,18
+718,3411523,2021-01-19,xG_ag,1.38,A,8455,Chelsea,Premier League,18
+719,3411523,2021-01-19,xG_for,0.74,A,8455,Chelsea,Premier League,18
+720,3411525,2021-01-19,xG_ag,0.47,H,8654,West Ham United,Premier League,18
+721,3411525,2021-01-19,xG_for,2.05,H,8654,West Ham United,Premier League,18
+722,3411525,2021-01-19,xG_ag,2.05,A,8659,West Bromwich Albion,Premier League,18
+723,3411525,2021-01-19,xG_for,0.47,A,8659,West Bromwich Albion,Premier League,18
+724,3411341,2021-01-20,xG_ag,3.48,A,10252,Aston Villa,Premier League,1
+725,3411341,2021-01-20,xG_for,0.63,A,10252,Aston Villa,Premier League,1
+726,3411341,2021-01-20,xG_ag,0.63,H,8456,Manchester City,Premier League,1
+727,3411341,2021-01-20,xG_for,3.48,H,8456,Manchester City,Premier League,1
+728,3411521,2021-01-20,xG_ag,0.91,A,10260,Manchester United,Premier League,18
+729,3411521,2021-01-20,xG_for,1.7,A,10260,Manchester United,Premier League,18
+730,3411521,2021-01-20,xG_ag,1.7,H,9879,Fulham,Premier League,18
+731,3411521,2021-01-20,xG_for,0.91,H,9879,Fulham,Premier League,18
+732,3411527,2021-01-21,xG_ag,1.62,A,8191,Burnley,Premier League,18
+733,3411527,2021-01-21,xG_for,1.08,A,8191,Burnley,Premier League,18
+734,3411527,2021-01-21,xG_ag,1.08,H,8650,Liverpool,Premier League,18
+735,3411527,2021-01-21,xG_for,1.62,H,8650,Liverpool,Premier League,18
+736,3411449,2021-01-23,xG_ag,0.48,H,10252,Aston Villa,Premier League,11
+737,3411449,2021-01-23,xG_for,2.23,H,10252,Aston Villa,Premier League,11
+738,3411449,2021-01-23,xG_ag,2.23,A,10261,Newcastle United,Premier League,11
+739,3411449,2021-01-23,xG_for,0.48,A,10261,Newcastle United,Premier League,11
+740,3411543,2021-01-26,xG_ag,0.57,A,8456,Manchester City,Premier League,20
+741,3411543,2021-01-26,xG_for,1.87,A,8456,Manchester City,Premier League,20
+742,3411543,2021-01-26,xG_ag,1.87,H,8659,West Bromwich Albion,Premier League,20
+743,3411543,2021-01-26,xG_for,0.57,H,8659,West Bromwich Albion,Premier League,20
+744,3411545,2021-01-26,xG_ag,0.71,H,10261,Newcastle United,Premier League,20
+745,3411545,2021-01-26,xG_for,1.38,H,10261,Newcastle United,Premier League,20
+746,3411545,2021-01-26,xG_ag,1.38,A,8463,Leeds United,Premier League,20
+747,3411545,2021-01-26,xG_for,0.71,A,8463,Leeds United,Premier League,20
+748,3411546,2021-01-26,xG_ag,2.2,H,8466,Southampton,Premier League,20
+749,3411546,2021-01-26,xG_for,0.84,H,8466,Southampton,Premier League,20
+750,3411546,2021-01-26,xG_ag,0.84,A,9825,Arsenal,Premier League,20
+751,3411546,2021-01-26,xG_for,2.2,A,9825,Arsenal,Premier League,20
+752,3411548,2021-01-26,xG_ag,0.7,A,8654,West Ham United,Premier League,20
+753,3411548,2021-01-26,xG_for,2.9,A,8654,West Ham United,Premier League,20
+754,3411548,2021-01-26,xG_ag,2.9,H,9826,Crystal Palace,Premier League,20
+755,3411548,2021-01-26,xG_for,0.7,H,9826,Crystal Palace,Premier League,20
+756,3411539,2021-01-27,xG_ag,0.49,H,10204,Brighton & Hove Albion,Premier League,20
+757,3411539,2021-01-27,xG_for,1.99,H,10204,Brighton & Hove Albion,Premier League,20
+758,3411539,2021-01-27,xG_ag,1.99,A,9879,Fulham,Premier League,20
+759,3411539,2021-01-27,xG_for,0.49,A,9879,Fulham,Premier League,20
+760,3411540,2021-01-27,xG_ag,0.52,A,10252,Aston Villa,Premier League,20
+761,3411540,2021-01-27,xG_for,2.31,A,10252,Aston Villa,Premier League,20
+762,3411540,2021-01-27,xG_ag,2.31,H,8191,Burnley,Premier League,20
+763,3411540,2021-01-27,xG_for,0.52,H,8191,Burnley,Premier League,20
+764,3411541,2021-01-27,xG_ag,0.47,A,8197,Leicester City,Premier League,20
+765,3411541,2021-01-27,xG_for,1.18,A,8197,Leicester City,Premier League,20
+766,3411541,2021-01-27,xG_ag,1.18,H,8668,Everton,Premier League,20
+767,3411541,2021-01-27,xG_for,0.47,H,8668,Everton,Premier League,20
+768,3411542,2021-01-27,xG_ag,0.96,H,10260,Manchester United,Premier League,20
+769,3411542,2021-01-27,xG_for,1.09,H,10260,Manchester United,Premier League,20
+770,3411542,2021-01-27,xG_ag,1.09,A,8657,Sheffield United,Premier League,20
+771,3411542,2021-01-27,xG_for,0.96,A,8657,Sheffield United,Premier League,20
+772,3411544,2021-01-27,xG_ag,0.53,H,8455,Chelsea,Premier League,20
+773,3411544,2021-01-27,xG_for,0.68,H,8455,Chelsea,Premier League,20
+774,3411544,2021-01-27,xG_ag,0.68,A,8602,Wolverhampton Wanderers,Premier League,20
+775,3411544,2021-01-27,xG_for,0.53,A,8602,Wolverhampton Wanderers,Premier League,20
+776,3411547,2021-01-28,xG_ag,2.46,H,8586,Tottenham Hotspur,Premier League,20
+777,3411547,2021-01-28,xG_for,0.14,H,8586,Tottenham Hotspur,Premier League,20
+778,3411547,2021-01-28,xG_ag,0.14,A,8650,Liverpool,Premier League,20
+779,3411547,2021-01-28,xG_for,2.46,A,8650,Liverpool,Premier League,20
+780,3411549,2021-01-30,xG_ag,0.86,A,10260,Manchester United,Premier League,21
+781,3411549,2021-01-30,xG_for,1.69,A,10260,Manchester United,Premier League,21
+782,3411549,2021-01-30,xG_ag,1.69,H,9825,Arsenal,Premier League,21
+783,3411549,2021-01-30,xG_for,0.86,H,9825,Arsenal,Premier League,21
+784,3411552,2021-01-30,xG_ag,1.42,A,8602,Wolverhampton Wanderers,Premier League,21
+785,3411552,2021-01-30,xG_for,0.37,A,8602,Wolverhampton Wanderers,Premier League,21
+786,3411552,2021-01-30,xG_ag,0.37,H,9826,Crystal Palace,Premier League,21
+787,3411552,2021-01-30,xG_for,1.42,H,9826,Crystal Palace,Premier League,21
+788,3411553,2021-01-30,xG_ag,0.78,A,10261,Newcastle United,Premier League,21
+789,3411553,2021-01-30,xG_for,1.66,A,10261,Newcastle United,Premier League,21
+790,3411553,2021-01-30,xG_ag,1.66,H,8668,Everton,Premier League,21
+791,3411553,2021-01-30,xG_for,0.78,H,8668,Everton,Premier League,21
+792,3411555,2021-01-30,xG_ag,0.19,H,8456,Manchester City,Premier League,21
+793,3411555,2021-01-30,xG_for,1.57,H,8456,Manchester City,Premier League,21
+794,3411555,2021-01-30,xG_ag,1.57,A,8657,Sheffield United,Premier League,21
+795,3411555,2021-01-30,xG_for,0.19,A,8657,Sheffield United,Premier League,21
+796,3411556,2021-01-30,xG_ag,1.97,A,10252,Aston Villa,Premier League,21
+797,3411556,2021-01-30,xG_for,0.61,A,10252,Aston Villa,Premier League,21
+798,3411556,2021-01-30,xG_ag,0.61,H,8466,Southampton,Premier League,21
+799,3411556,2021-01-30,xG_for,1.97,H,8466,Southampton,Premier League,21
+800,3411557,2021-01-30,xG_ag,1.35,H,8659,West Bromwich Albion,Premier League,21
+801,3411557,2021-01-30,xG_for,0.98,H,8659,West Bromwich Albion,Premier League,21
+802,3411557,2021-01-30,xG_ag,0.98,A,9879,Fulham,Premier League,21
+803,3411557,2021-01-30,xG_for,1.35,A,9879,Fulham,Premier League,21
+804,3411550,2021-01-31,xG_ag,0.38,H,10204,Brighton & Hove Albion,Premier League,21
+805,3411550,2021-01-31,xG_for,1.61,H,10204,Brighton & Hove Albion,Premier League,21
+806,3411550,2021-01-31,xG_ag,1.61,A,8586,Tottenham Hotspur,Premier League,21
+807,3411550,2021-01-31,xG_for,0.38,A,8586,Tottenham Hotspur,Premier League,21
+808,3411551,2021-01-31,xG_ag,1.2,A,8191,Burnley,Premier League,21
+809,3411551,2021-01-31,xG_for,0.2,A,8191,Burnley,Premier League,21
+810,3411551,2021-01-31,xG_ag,0.2,H,8455,Chelsea,Premier League,21
+811,3411551,2021-01-31,xG_for,1.2,H,8455,Chelsea,Premier League,21
+812,3411554,2021-01-31,xG_ag,2.13,H,8197,Leicester City,Premier League,21
+813,3411554,2021-01-31,xG_for,1.82,H,8197,Leicester City,Premier League,21
+814,3411554,2021-01-31,xG_ag,1.82,A,8463,Leeds United,Premier League,21
+815,3411554,2021-01-31,xG_for,2.13,A,8463,Leeds United,Premier League,21
+816,3411558,2021-01-31,xG_ag,0.84,A,8650,Liverpool,Premier League,21
+817,3411558,2021-01-31,xG_for,1.97,A,8650,Liverpool,Premier League,21
+818,3411558,2021-01-31,xG_ag,1.97,H,8654,West Ham United,Premier League,21
+819,3411558,2021-01-31,xG_for,0.84,H,8654,West Ham United,Premier League,21
+820,3411563,2021-02-02,xG_ag,1.55,H,8657,Sheffield United,Premier League,22
+821,3411563,2021-02-02,xG_for,1.32,H,8657,Sheffield United,Premier League,22
+822,3411563,2021-02-02,xG_ag,1.32,A,8659,West Bromwich Albion,Premier League,22
+823,3411563,2021-02-02,xG_for,1.55,A,8659,West Bromwich Albion,Premier League,22
+824,3411564,2021-02-02,xG_ag,0.79,H,8602,Wolverhampton Wanderers,Premier League,22
+825,3411564,2021-02-02,xG_for,1.51,H,8602,Wolverhampton Wanderers,Premier League,22
+826,3411564,2021-02-02,xG_ag,1.51,A,9825,Arsenal,Premier League,22
+827,3411564,2021-02-02,xG_for,0.79,A,9825,Arsenal,Premier League,22
+828,3411565,2021-02-02,xG_ag,0.48,H,10260,Manchester United,Premier League,22
+829,3411565,2021-02-02,xG_for,4.67,H,10260,Manchester United,Premier League,22
+830,3411565,2021-02-02,xG_ag,4.67,A,8466,Southampton,Premier League,22
+831,3411565,2021-02-02,xG_for,0.48,A,8466,Southampton,Premier League,22
+832,3411566,2021-02-02,xG_ag,0.75,H,10261,Newcastle United,Premier League,22
+833,3411566,2021-02-02,xG_for,1.91,H,10261,Newcastle United,Premier League,22
+834,3411566,2021-02-02,xG_ag,1.91,A,9826,Crystal Palace,Premier League,22
+835,3411566,2021-02-02,xG_for,0.75,A,9826,Crystal Palace,Premier League,22
+836,3411559,2021-02-03,xG_ag,1.67,H,10252,Aston Villa,Premier League,22
+837,3411559,2021-02-03,xG_for,0.74,H,10252,Aston Villa,Premier League,22
+838,3411559,2021-02-03,xG_ag,0.74,A,8654,West Ham United,Premier League,22
+839,3411559,2021-02-03,xG_for,1.67,A,8654,West Ham United,Premier League,22
+840,3411560,2021-02-03,xG_ag,2.02,H,8191,Burnley,Premier League,22
+841,3411560,2021-02-03,xG_for,0.07,H,8191,Burnley,Premier League,22
+842,3411560,2021-02-03,xG_ag,0.07,A,8456,Manchester City,Premier League,22
+843,3411560,2021-02-03,xG_for,2.02,A,8456,Manchester City,Premier League,22
+844,3411561,2021-02-03,xG_ag,0.56,A,8197,Leicester City,Premier League,22
+845,3411561,2021-02-03,xG_for,1.44,A,8197,Leicester City,Premier League,22
+846,3411561,2021-02-03,xG_ag,1.44,H,9879,Fulham,Premier League,22
+847,3411561,2021-02-03,xG_for,0.56,H,9879,Fulham,Premier League,22
+848,3411562,2021-02-03,xG_ag,1.64,H,8463,Leeds United,Premier League,22
+849,3411562,2021-02-03,xG_for,1.28,H,8463,Leeds United,Premier League,22
+850,3411562,2021-02-03,xG_ag,1.28,A,8668,Everton,Premier League,22
+851,3411562,2021-02-03,xG_for,1.64,A,8668,Everton,Premier League,22
+852,3411568,2021-02-03,xG_ag,0.99,A,10204,Brighton & Hove Albion,Premier League,22
+853,3411568,2021-02-03,xG_for,1.29,A,10204,Brighton & Hove Albion,Premier League,22
+854,3411568,2021-02-03,xG_ag,1.29,H,8650,Liverpool,Premier League,22
+855,3411568,2021-02-03,xG_for,0.99,H,8650,Liverpool,Premier League,22
+856,3411567,2021-02-04,xG_ag,0.6,A,8455,Chelsea,Premier League,22
+857,3411567,2021-02-04,xG_for,1.57,A,8455,Chelsea,Premier League,22
+858,3411567,2021-02-04,xG_ag,1.57,H,8586,Tottenham Hotspur,Premier League,22
+859,3411567,2021-02-04,xG_for,0.6,H,8586,Tottenham Hotspur,Premier League,22
+860,3411569,2021-02-06,xG_ag,0.81,H,10252,Aston Villa,Premier League,23
+861,3411569,2021-02-06,xG_for,1.17,H,10252,Aston Villa,Premier League,23
+862,3411569,2021-02-06,xG_ag,1.17,A,9825,Arsenal,Premier League,23
+863,3411569,2021-02-06,xG_for,0.81,A,9825,Arsenal,Premier League,23
+864,3411570,2021-02-06,xG_ag,1.82,A,10204,Brighton & Hove Albion,Premier League,23
+865,3411570,2021-02-06,xG_for,0.52,A,10204,Brighton & Hove Albion,Premier League,23
+866,3411570,2021-02-06,xG_ag,0.52,H,8191,Burnley,Premier League,23
+867,3411570,2021-02-06,xG_for,1.82,H,8191,Burnley,Premier League,23
+868,3411571,2021-02-06,xG_ag,1.5,A,8654,West Ham United,Premier League,23
+869,3411571,2021-02-06,xG_for,1.04,A,8654,West Ham United,Premier League,23
+870,3411571,2021-02-06,xG_ag,1.04,H,9879,Fulham,Premier League,23
+871,3411571,2021-02-06,xG_for,1.5,H,9879,Fulham,Premier League,23
+872,3411574,2021-02-06,xG_ag,1.5,H,10260,Manchester United,Premier League,23
+873,3411574,2021-02-06,xG_for,1.8,H,10260,Manchester United,Premier League,23
+874,3411574,2021-02-06,xG_ag,1.8,A,8668,Everton,Premier League,23
+875,3411574,2021-02-06,xG_for,1.5,A,8668,Everton,Premier League,23
+876,3411575,2021-02-06,xG_ag,1.33,H,10261,Newcastle United,Premier League,23
+877,3411575,2021-02-06,xG_for,0.69,H,10261,Newcastle United,Premier League,23
+878,3411575,2021-02-06,xG_ag,0.69,A,8466,Southampton,Premier League,23
+879,3411575,2021-02-06,xG_for,1.33,A,8466,Southampton,Premier League,23
+880,3411573,2021-02-07,xG_ag,1.2,A,8456,Manchester City,Premier League,23
+881,3411573,2021-02-07,xG_for,3.47,A,8456,Manchester City,Premier League,23
+882,3411573,2021-02-07,xG_ag,3.47,H,8650,Liverpool,Premier League,23
+883,3411573,2021-02-07,xG_for,1.2,H,8650,Liverpool,Premier League,23
+884,3411576,2021-02-07,xG_ag,0.65,A,8455,Chelsea,Premier League,23
+885,3411576,2021-02-07,xG_for,1.6,A,8455,Chelsea,Premier League,23
+886,3411576,2021-02-07,xG_ag,1.6,H,8657,Sheffield United,Premier League,23
+887,3411576,2021-02-07,xG_for,0.65,H,8657,Sheffield United,Premier League,23
+888,3411577,2021-02-07,xG_ag,0.56,H,8586,Tottenham Hotspur,Premier League,23
+889,3411577,2021-02-07,xG_for,1.49,H,8586,Tottenham Hotspur,Premier League,23
+890,3411577,2021-02-07,xG_ag,1.49,A,8659,West Bromwich Albion,Premier League,23
+891,3411577,2021-02-07,xG_for,0.56,A,8659,West Bromwich Albion,Premier League,23
+892,3411578,2021-02-07,xG_ag,1.15,A,8197,Leicester City,Premier League,23
+893,3411578,2021-02-07,xG_for,0.77,A,8197,Leicester City,Premier League,23
+894,3411578,2021-02-07,xG_ag,0.77,H,8602,Wolverhampton Wanderers,Premier League,23
+895,3411578,2021-02-07,xG_for,1.15,H,8602,Wolverhampton Wanderers,Premier League,23
+896,3411572,2021-02-08,xG_ag,0.36,H,8463,Leeds United,Premier League,23
+897,3411572,2021-02-08,xG_for,1.92,H,8463,Leeds United,Premier League,23
+898,3411572,2021-02-08,xG_ag,1.92,A,9826,Crystal Palace,Premier League,23
+899,3411572,2021-02-08,xG_for,0.36,A,9826,Crystal Palace,Premier League,23
+900,3411580,2021-02-13,xG_ag,0.14,H,10204,Brighton & Hove Albion,Premier League,24
+901,3411580,2021-02-13,xG_for,2.23,H,10204,Brighton & Hove Albion,Premier League,24
+902,3411580,2021-02-13,xG_ag,2.23,A,10252,Aston Villa,Premier League,24
+903,3411580,2021-02-13,xG_for,0.14,A,10252,Aston Villa,Premier League,24
+904,3411582,2021-02-13,xG_ag,0.53,A,8191,Burnley,Premier League,24
+905,3411582,2021-02-13,xG_for,1.46,A,8191,Burnley,Premier League,24
+906,3411582,2021-02-13,xG_ag,1.46,H,9826,Crystal Palace,Premier League,24
+907,3411582,2021-02-13,xG_for,0.53,H,9826,Crystal Palace,Premier League,24
+908,3411584,2021-02-13,xG_ag,1.83,H,8197,Leicester City,Premier League,24
+909,3411584,2021-02-13,xG_for,1.83,H,8197,Leicester City,Premier League,24
+910,3411584,2021-02-13,xG_ag,1.83,A,8650,Liverpool,Premier League,24
+911,3411584,2021-02-13,xG_for,1.83,A,8650,Liverpool,Premier League,24
+912,3411585,2021-02-13,xG_ag,0.34,H,8456,Manchester City,Premier League,24
+913,3411585,2021-02-13,xG_for,2.25,H,8456,Manchester City,Premier League,24
+914,3411585,2021-02-13,xG_ag,2.25,A,8586,Tottenham Hotspur,Premier League,24
+915,3411585,2021-02-13,xG_for,0.34,A,8586,Tottenham Hotspur,Premier League,24
+916,3411579,2021-02-14,xG_ag,2.33,A,8463,Leeds United,Premier League,24
+917,3411579,2021-02-14,xG_for,0.94,A,8463,Leeds United,Premier League,24
+918,3411579,2021-02-14,xG_ag,0.94,H,9825,Arsenal,Premier League,24
+919,3411579,2021-02-14,xG_for,2.33,H,9825,Arsenal,Premier League,24
+920,3411583,2021-02-14,xG_ag,2.51,H,8668,Everton,Premier League,24
+921,3411583,2021-02-14,xG_for,0.33,H,8668,Everton,Premier League,24
+922,3411583,2021-02-14,xG_ag,0.33,A,9879,Fulham,Premier League,24
+923,3411583,2021-02-14,xG_for,2.51,A,9879,Fulham,Premier League,24
+924,3411586,2021-02-14,xG_ag,1.16,H,8466,Southampton,Premier League,24
+925,3411586,2021-02-14,xG_for,0.78,H,8466,Southampton,Premier League,24
+926,3411586,2021-02-14,xG_ag,0.78,A,8602,Wolverhampton Wanderers,Premier League,24
+927,3411586,2021-02-14,xG_for,1.16,A,8602,Wolverhampton Wanderers,Premier League,24
+928,3411587,2021-02-14,xG_ag,1.03,A,10260,Manchester United,Premier League,24
+929,3411587,2021-02-14,xG_for,0.47,A,10260,Manchester United,Premier League,24
+930,3411587,2021-02-14,xG_ag,0.47,H,8659,West Bromwich Albion,Premier League,24
+931,3411587,2021-02-14,xG_for,1.03,H,8659,West Bromwich Albion,Premier League,24
+932,3411581,2021-02-15,xG_ag,2.2,A,10261,Newcastle United,Premier League,24
+933,3411581,2021-02-15,xG_for,0.56,A,10261,Newcastle United,Premier League,24
+934,3411581,2021-02-15,xG_ag,0.56,H,8455,Chelsea,Premier League,24
+935,3411581,2021-02-15,xG_for,2.2,H,8455,Chelsea,Premier League,24
+936,3411588,2021-02-15,xG_ag,0.67,H,8654,West Ham United,Premier League,24
+937,3411588,2021-02-15,xG_for,1.94,H,8654,West Ham United,Premier League,24
+938,3411588,2021-02-15,xG_ag,1.94,A,8657,Sheffield United,Premier League,24
+939,3411588,2021-02-15,xG_for,0.67,A,8657,Sheffield United,Premier League,24
+940,3411503,2021-02-17,xG_ag,1.03,A,8456,Manchester City,Premier League,16
+941,3411503,2021-02-17,xG_for,1.01,A,8456,Manchester City,Premier League,16
+942,3411503,2021-02-17,xG_ag,1.01,H,8668,Everton,Premier League,16
+943,3411503,2021-02-17,xG_for,1.03,H,8668,Everton,Premier League,16
+944,3411510,2021-02-17,xG_ag,0.54,H,8191,Burnley,Premier League,17
+945,3411510,2021-02-17,xG_for,0.94,H,8191,Burnley,Premier League,17
+946,3411510,2021-02-17,xG_ag,0.94,A,9879,Fulham,Premier League,17
+947,3411510,2021-02-17,xG_for,0.54,A,9879,Fulham,Premier League,17
+948,3411598,2021-02-19,xG_ag,0.6,A,8463,Leeds United,Premier League,25
+949,3411598,2021-02-19,xG_for,1.74,A,8463,Leeds United,Premier League,25
+950,3411598,2021-02-19,xG_ag,1.74,H,8602,Wolverhampton Wanderers,Premier League,25
+951,3411598,2021-02-19,xG_for,0.6,H,8602,Wolverhampton Wanderers,Premier League,25
+952,3411592,2021-02-20,xG_ag,1.59,H,8191,Burnley,Premier League,25
+953,3411592,2021-02-20,xG_for,0.5,H,8191,Burnley,Premier League,25
+954,3411592,2021-02-20,xG_ag,0.5,A,8659,West Bromwich Albion,Premier League,25
+955,3411592,2021-02-20,xG_for,1.59,A,8659,West Bromwich Albion,Premier League,25
+956,3411593,2021-02-20,xG_ag,1.2,A,8657,Sheffield United,Premier League,25
+957,3411593,2021-02-20,xG_for,0.92,A,8657,Sheffield United,Premier League,25
+958,3411593,2021-02-20,xG_ag,0.92,H,9879,Fulham,Premier League,25
+959,3411593,2021-02-20,xG_for,1.2,H,9879,Fulham,Premier League,25
+960,3411594,2021-02-20,xG_ag,1.8,H,8650,Liverpool,Premier League,25
+961,3411594,2021-02-20,xG_for,1.37,H,8650,Liverpool,Premier League,25
+962,3411594,2021-02-20,xG_ag,1.37,A,8668,Everton,Premier League,25
+963,3411594,2021-02-20,xG_for,1.8,A,8668,Everton,Premier League,25
+964,3411596,2021-02-20,xG_ag,0.59,A,8455,Chelsea,Premier League,25
+965,3411596,2021-02-20,xG_for,1.21,A,8455,Chelsea,Premier League,25
+966,3411596,2021-02-20,xG_ag,1.21,H,8466,Southampton,Premier League,25
+967,3411596,2021-02-20,xG_for,0.59,H,8466,Southampton,Premier League,25
+968,3411589,2021-02-21,xG_ag,0.34,A,8456,Manchester City,Premier League,25
+969,3411589,2021-02-21,xG_for,1.79,A,8456,Manchester City,Premier League,25
+970,3411589,2021-02-21,xG_ag,1.79,H,9825,Arsenal,Premier League,25
+971,3411589,2021-02-21,xG_for,0.34,H,9825,Arsenal,Premier League,25
+972,3411590,2021-02-21,xG_ag,1.12,H,10252,Aston Villa,Premier League,25
+973,3411590,2021-02-21,xG_for,1.49,H,10252,Aston Villa,Premier League,25
+974,3411590,2021-02-21,xG_ag,1.49,A,8197,Leicester City,Premier League,25
+975,3411590,2021-02-21,xG_for,1.12,A,8197,Leicester City,Premier League,25
+976,3411595,2021-02-21,xG_ag,0.36,H,10260,Manchester United,Premier League,25
+977,3411595,2021-02-21,xG_for,1.75,H,10260,Manchester United,Premier League,25
+978,3411595,2021-02-21,xG_ag,1.75,A,10261,Newcastle United,Premier League,25
+979,3411595,2021-02-21,xG_for,0.36,A,10261,Newcastle United,Premier League,25
+980,3411597,2021-02-21,xG_ag,1.11,A,8586,Tottenham Hotspur,Premier League,25
+981,3411597,2021-02-21,xG_for,1.07,A,8586,Tottenham Hotspur,Premier League,25
+982,3411597,2021-02-21,xG_ag,1.07,H,8654,West Ham United,Premier League,25
+983,3411597,2021-02-21,xG_for,1.11,H,8654,West Ham United,Premier League,25
+984,3411591,2021-02-22,xG_ag,0.23,H,10204,Brighton & Hove Albion,Premier League,25
+985,3411591,2021-02-22,xG_for,2.51,H,10204,Brighton & Hove Albion,Premier League,25
+986,3411591,2021-02-22,xG_ag,2.51,A,9826,Crystal Palace,Premier League,25
+987,3411591,2021-02-22,xG_for,0.23,A,9826,Crystal Palace,Premier League,25
+988,3411522,2021-02-23,xG_ag,0.93,H,8463,Leeds United,Premier League,18
+989,3411522,2021-02-23,xG_for,1.3,H,8463,Leeds United,Premier League,18
+990,3411522,2021-02-23,xG_ag,1.3,A,8466,Southampton,Premier League,18
+991,3411522,2021-02-23,xG_for,0.93,A,8466,Southampton,Premier League,18
+992,3411602,2021-02-27,xG_ag,0.86,A,10252,Aston Villa,Premier League,26
+993,3411602,2021-02-27,xG_for,0.7,A,10252,Aston Villa,Premier League,26
+994,3411602,2021-02-27,xG_ag,0.7,H,8463,Leeds United,Premier League,26
+995,3411602,2021-02-27,xG_for,0.86,H,8463,Leeds United,Premier League,26
+996,3411604,2021-02-27,xG_ag,1.93,H,8456,Manchester City,Premier League,26
+997,3411604,2021-02-27,xG_for,0.46,H,8456,Manchester City,Premier League,26
+998,3411604,2021-02-27,xG_ag,0.46,A,8654,West Ham United,Premier League,26
+999,3411604,2021-02-27,xG_for,1.93,A,8654,West Ham United,Premier League,26
+1000,3411605,2021-02-27,xG_ag,1.14,H,10261,Newcastle United,Premier League,26
+1001,3411605,2021-02-27,xG_for,1.69,H,10261,Newcastle United,Premier League,26
+1002,3411605,2021-02-27,xG_ag,1.69,A,8602,Wolverhampton Wanderers,Premier League,26
+1003,3411605,2021-02-27,xG_for,1.14,A,8602,Wolverhampton Wanderers,Premier League,26
+1004,3411608,2021-02-27,xG_ag,0.8,A,10204,Brighton & Hove Albion,Premier League,26
+1005,3411608,2021-02-27,xG_for,2.95,A,10204,Brighton & Hove Albion,Premier League,26
+1006,3411608,2021-02-27,xG_ag,2.95,H,8659,West Bromwich Albion,Premier League,26
+1007,3411608,2021-02-27,xG_for,0.8,H,8659,West Bromwich Albion,Premier League,26
+1008,3411599,2021-02-28,xG_ag,1.09,A,10260,Manchester United,Premier League,26
+1009,3411599,2021-02-28,xG_for,0.4,A,10260,Manchester United,Premier League,26
+1010,3411599,2021-02-28,xG_ag,0.4,H,8455,Chelsea,Premier League,26
+1011,3411599,2021-02-28,xG_for,1.09,H,8455,Chelsea,Premier League,26
+1012,3411600,2021-02-28,xG_ag,1.35,H,9826,Crystal Palace,Premier League,26
+1013,3411600,2021-02-28,xG_for,0.13,H,9826,Crystal Palace,Premier League,26
+1014,3411600,2021-02-28,xG_ag,0.13,A,9879,Fulham,Premier League,26
+1015,3411600,2021-02-28,xG_for,1.35,A,9879,Fulham,Premier League,26
+1016,3411603,2021-02-28,xG_ag,2.38,H,8197,Leicester City,Premier League,26
+1017,3411603,2021-02-28,xG_for,0.37,H,8197,Leicester City,Premier League,26
+1018,3411603,2021-02-28,xG_ag,0.37,A,9825,Arsenal,Premier League,26
+1019,3411603,2021-02-28,xG_for,2.38,A,9825,Arsenal,Premier League,26
+1020,3411606,2021-02-28,xG_ag,0.74,A,8650,Liverpool,Premier League,26
+1021,3411606,2021-02-28,xG_for,2.67,A,8650,Liverpool,Premier League,26
+1022,3411606,2021-02-28,xG_ag,2.67,H,8657,Sheffield United,Premier League,26
+1023,3411606,2021-02-28,xG_for,0.74,H,8657,Sheffield United,Premier League,26
+1024,3411607,2021-02-28,xG_ag,2.11,A,8191,Burnley,Premier League,26
+1025,3411607,2021-02-28,xG_for,0.66,A,8191,Burnley,Premier League,26
+1026,3411607,2021-02-28,xG_ag,0.66,H,8586,Tottenham Hotspur,Premier League,26
+1027,3411607,2021-02-28,xG_for,2.11,H,8586,Tottenham Hotspur,Premier League,26
+1028,3411601,2021-03-01,xG_ag,1.17,A,8466,Southampton,Premier League,26
+1029,3411601,2021-03-01,xG_for,0.56,A,8466,Southampton,Premier League,26
+1030,3411601,2021-03-01,xG_ag,0.56,H,8668,Everton,Premier League,26
+1031,3411601,2021-03-01,xG_for,1.17,H,8668,Everton,Premier League,26
+1032,3411634,2021-03-02,xG_ag,0.33,H,8456,Manchester City,Premier League,29
+1033,3411634,2021-03-02,xG_for,3.35,H,8456,Manchester City,Premier League,29
+1034,3411634,2021-03-02,xG_ag,3.35,A,8602,Wolverhampton Wanderers,Premier League,29
+1035,3411634,2021-03-02,xG_for,0.33,A,8602,Wolverhampton Wanderers,Premier League,29
+1036,3411630,2021-03-03,xG_ag,1.2,H,8191,Burnley,Premier League,29
+1037,3411630,2021-03-03,xG_for,1.76,H,8191,Burnley,Premier League,29
+1038,3411630,2021-03-03,xG_ag,1.76,A,8197,Leicester City,Premier League,29
+1039,3411630,2021-03-03,xG_for,1.2,A,8197,Leicester City,Premier League,29
+1040,3411631,2021-03-03,xG_ag,0.88,A,10260,Manchester United,Premier League,29
+1041,3411631,2021-03-03,xG_for,0.93,A,10260,Manchester United,Premier League,29
+1042,3411631,2021-03-03,xG_ag,0.93,H,9826,Crystal Palace,Premier League,29
+1043,3411631,2021-03-03,xG_for,0.88,H,9826,Crystal Palace,Premier League,29
+1044,3411635,2021-03-03,xG_ag,0.88,A,10252,Aston Villa,Premier League,29
+1045,3411635,2021-03-03,xG_for,2.32,A,10252,Aston Villa,Premier League,29
+1046,3411635,2021-03-03,xG_ag,2.32,H,8657,Sheffield United,Premier League,29
+1047,3411635,2021-03-03,xG_for,0.88,H,8657,Sheffield United,Premier League,29
+1048,3411633,2021-03-04,xG_ag,0.28,A,8455,Chelsea,Premier League,29
+1049,3411633,2021-03-04,xG_for,0.96,A,8455,Chelsea,Premier League,29
+1050,3411633,2021-03-04,xG_ag,0.96,H,8650,Liverpool,Premier League,29
+1051,3411633,2021-03-04,xG_for,0.28,H,8650,Liverpool,Premier League,29
+1052,3411637,2021-03-04,xG_ag,1.03,H,8659,West Bromwich Albion,Premier League,29
+1053,3411637,2021-03-04,xG_for,1.03,H,8659,West Bromwich Albion,Premier League,29
+1054,3411637,2021-03-04,xG_ag,1.03,A,8668,Everton,Premier League,29
+1055,3411637,2021-03-04,xG_for,1.03,A,8668,Everton,Premier League,29
+1056,3411671,2021-03-04,xG_ag,0.67,A,8586,Tottenham Hotspur,Premier League,33
+1057,3411671,2021-03-04,xG_for,1.61,A,8586,Tottenham Hotspur,Premier League,33
+1058,3411671,2021-03-04,xG_ag,1.61,H,9879,Fulham,Premier League,33
+1059,3411671,2021-03-04,xG_for,0.67,H,9879,Fulham,Premier League,33
+1060,3411609,2021-03-06,xG_ag,1.67,H,10252,Aston Villa,Premier League,27
+1061,3411609,2021-03-06,xG_for,0.59,H,10252,Aston Villa,Premier League,27
+1062,3411609,2021-03-06,xG_ag,0.59,A,8602,Wolverhampton Wanderers,Premier League,27
+1063,3411609,2021-03-06,xG_for,1.67,A,8602,Wolverhampton Wanderers,Premier League,27
+1064,3411610,2021-03-06,xG_ag,0.87,H,10204,Brighton & Hove Albion,Premier League,27
+1065,3411610,2021-03-06,xG_for,0.79,H,10204,Brighton & Hove Albion,Premier League,27
+1066,3411610,2021-03-06,xG_ag,0.79,A,8197,Leicester City,Premier League,27
+1067,3411610,2021-03-06,xG_for,0.87,A,8197,Leicester City,Premier League,27
+1068,3411611,2021-03-06,xG_ag,2.52,H,8191,Burnley,Premier League,27
+1069,3411611,2021-03-06,xG_for,1.11,H,8191,Burnley,Premier League,27
+1070,3411611,2021-03-06,xG_ag,1.11,A,9825,Arsenal,Premier League,27
+1071,3411611,2021-03-06,xG_for,2.52,A,9825,Arsenal,Premier League,27
+1072,3411615,2021-03-06,xG_ag,0.73,A,8466,Southampton,Premier League,27
+1073,3411615,2021-03-06,xG_for,1.91,A,8466,Southampton,Premier League,27
+1074,3411615,2021-03-06,xG_ag,1.91,H,8657,Sheffield United,Premier League,27
+1075,3411615,2021-03-06,xG_for,0.73,H,8657,Sheffield United,Premier League,27
+1076,3411613,2021-03-07,xG_ag,1.38,H,8650,Liverpool,Premier League,27
+1077,3411613,2021-03-07,xG_for,0.86,H,8650,Liverpool,Premier League,27
+1078,3411613,2021-03-07,xG_ag,0.86,A,9879,Fulham,Premier League,27
+1079,3411613,2021-03-07,xG_for,1.38,A,9879,Fulham,Premier League,27
+1080,3411614,2021-03-07,xG_ag,1.29,A,10260,Manchester United,Premier League,27
+1081,3411614,2021-03-07,xG_for,1.75,A,10260,Manchester United,Premier League,27
+1082,3411614,2021-03-07,xG_ag,1.75,H,8456,Manchester City,Premier League,27
+1083,3411614,2021-03-07,xG_for,1.29,H,8456,Manchester City,Premier League,27
+1084,3411616,2021-03-07,xG_ag,0.53,H,8586,Tottenham Hotspur,Premier League,27
+1085,3411616,2021-03-07,xG_for,2.68,H,8586,Tottenham Hotspur,Premier League,27
+1086,3411616,2021-03-07,xG_ag,2.68,A,9826,Crystal Palace,Premier League,27
+1087,3411616,2021-03-07,xG_for,0.53,A,9826,Crystal Palace,Premier League,27
+1088,3411617,2021-03-07,xG_ag,1.98,A,10261,Newcastle United,Premier League,27
+1089,3411617,2021-03-07,xG_for,0.47,A,10261,Newcastle United,Premier League,27
+1090,3411617,2021-03-07,xG_ag,0.47,H,8659,West Bromwich Albion,Premier League,27
+1091,3411617,2021-03-07,xG_for,1.98,H,8659,West Bromwich Albion,Premier League,27
+1092,3411612,2021-03-08,xG_ag,0.34,H,8455,Chelsea,Premier League,27
+1093,3411612,2021-03-08,xG_for,2.41,H,8455,Chelsea,Premier League,27
+1094,3411612,2021-03-08,xG_ag,2.41,A,8668,Everton,Premier League,27
+1095,3411612,2021-03-08,xG_for,0.34,A,8668,Everton,Premier League,27
+1096,3411618,2021-03-08,xG_ag,1.83,A,8463,Leeds United,Premier League,27
+1097,3411618,2021-03-08,xG_for,1.43,A,8463,Leeds United,Premier League,27
+1098,3411618,2021-03-08,xG_ag,1.43,H,8654,West Ham United,Premier League,27
+1099,3411618,2021-03-08,xG_for,1.83,H,8654,West Ham United,Premier League,27
+1100,3411675,2021-03-10,xG_ag,1.73,H,8456,Manchester City,Premier League,33
+1101,3411675,2021-03-10,xG_for,2.61,H,8456,Manchester City,Premier League,33
+1102,3411675,2021-03-10,xG_ag,2.61,A,8466,Southampton,Premier League,33
+1103,3411675,2021-03-10,xG_for,1.73,A,8466,Southampton,Premier League,33
+1104,3411626,2021-03-12,xG_ag,1.5,A,10252,Aston Villa,Premier League,28
+1105,3411626,2021-03-12,xG_for,0.89,A,10252,Aston Villa,Premier League,28
+1106,3411626,2021-03-12,xG_ag,0.89,H,10261,Newcastle United,Premier League,28
+1107,3411626,2021-03-12,xG_for,1.5,H,10261,Newcastle United,Premier League,28
+1108,3411620,2021-03-13,xG_ag,1.19,A,8659,West Bromwich Albion,Premier League,28
+1109,3411620,2021-03-13,xG_for,0.81,A,8659,West Bromwich Albion,Premier League,28
+1110,3411620,2021-03-13,xG_ag,0.81,H,9826,Crystal Palace,Premier League,28
+1111,3411620,2021-03-13,xG_for,1.19,H,9826,Crystal Palace,Premier League,28
+1112,3411621,2021-03-13,xG_ag,1.52,A,8191,Burnley,Premier League,28
+1113,3411621,2021-03-13,xG_for,0.82,A,8191,Burnley,Premier League,28
+1114,3411621,2021-03-13,xG_ag,0.82,H,8668,Everton,Premier League,28
+1115,3411621,2021-03-13,xG_for,1.52,H,8668,Everton,Premier League,28
+1116,3411622,2021-03-13,xG_ag,0.26,A,8456,Manchester City,Premier League,28
+1117,3411622,2021-03-13,xG_for,2.21,A,8456,Manchester City,Premier League,28
+1118,3411622,2021-03-13,xG_ag,2.21,H,9879,Fulham,Premier League,28
+1119,3411622,2021-03-13,xG_for,0.26,H,9879,Fulham,Premier League,28
+1120,3411623,2021-03-13,xG_ag,0.39,A,8455,Chelsea,Premier League,28
+1121,3411623,2021-03-13,xG_for,0.95,A,8455,Chelsea,Premier League,28
+1122,3411623,2021-03-13,xG_ag,0.95,H,8463,Leeds United,Premier League,28
+1123,3411623,2021-03-13,xG_for,0.39,H,8463,Leeds United,Premier League,28
+1124,3411619,2021-03-14,xG_ag,1.75,A,8586,Tottenham Hotspur,Premier League,28
+1125,3411619,2021-03-14,xG_for,0.38,A,8586,Tottenham Hotspur,Premier League,28
+1126,3411619,2021-03-14,xG_ag,0.38,H,9825,Arsenal,Premier League,28
+1127,3411619,2021-03-14,xG_for,1.75,H,9825,Arsenal,Premier League,28
+1128,3411624,2021-03-14,xG_ag,0.1,H,8197,Leicester City,Premier League,28
+1129,3411624,2021-03-14,xG_for,3.98,H,8197,Leicester City,Premier League,28
+1130,3411624,2021-03-14,xG_ag,3.98,A,8657,Sheffield United,Premier League,28
+1131,3411624,2021-03-14,xG_for,0.1,A,8657,Sheffield United,Premier League,28
+1132,3411625,2021-03-14,xG_ag,0.58,H,10260,Manchester United,Premier League,28
+1133,3411625,2021-03-14,xG_for,1.54,H,10260,Manchester United,Premier League,28
+1134,3411625,2021-03-14,xG_ag,1.54,A,8654,West Ham United,Premier League,28
+1135,3411625,2021-03-14,xG_for,0.58,A,8654,West Ham United,Premier League,28
+1136,3411627,2021-03-14,xG_ag,0.57,A,10204,Brighton & Hove Albion,Premier League,28
+1137,3411627,2021-03-14,xG_for,0.78,A,10204,Brighton & Hove Albion,Premier League,28
+1138,3411627,2021-03-14,xG_ag,0.78,H,8466,Southampton,Premier League,28
+1139,3411627,2021-03-14,xG_for,0.57,H,8466,Southampton,Premier League,28
+1140,3411628,2021-03-15,xG_ag,0.86,H,8602,Wolverhampton Wanderers,Premier League,28
+1141,3411628,2021-03-15,xG_for,1.07,H,8602,Wolverhampton Wanderers,Premier League,28
+1142,3411628,2021-03-15,xG_ag,1.07,A,8650,Liverpool,Premier League,28
+1143,3411628,2021-03-15,xG_for,0.86,A,8650,Liverpool,Premier League,28
+1144,3411632,2021-03-19,xG_ag,1.63,A,8463,Leeds United,Premier League,29
+1145,3411632,2021-03-19,xG_for,1.29,A,8463,Leeds United,Premier League,29
+1146,3411632,2021-03-19,xG_ag,1.29,H,9879,Fulham,Premier League,29
+1147,3411632,2021-03-19,xG_for,1.63,H,9879,Fulham,Premier League,29
+1148,3411629,2021-03-20,xG_ag,0.1,H,10204,Brighton & Hove Albion,Premier League,29
+1149,3411629,2021-03-20,xG_for,0.91,H,10204,Brighton & Hove Albion,Premier League,29
+1150,3411629,2021-03-20,xG_ag,0.91,A,10261,Newcastle United,Premier League,29
+1151,3411629,2021-03-20,xG_for,0.1,A,10261,Newcastle United,Premier League,29
+1152,3411520,2021-03-21,xG_ag,1.79,H,10252,Aston Villa,Premier League,18
+1153,3411520,2021-03-21,xG_for,0.41,H,10252,Aston Villa,Premier League,18
+1154,3411520,2021-03-21,xG_ag,0.41,A,8586,Tottenham Hotspur,Premier League,18
+1155,3411520,2021-03-21,xG_for,1.79,A,8586,Tottenham Hotspur,Premier League,18
+1156,3411638,2021-03-21,xG_ag,1.36,H,8654,West Ham United,Premier League,29
+1157,3411638,2021-03-21,xG_for,2.43,H,8654,West Ham United,Premier League,29
+1158,3411638,2021-03-21,xG_ag,2.43,A,9825,Arsenal,Premier League,29
+1159,3411638,2021-03-21,xG_for,1.36,A,9825,Arsenal,Premier League,29
+1160,3411639,2021-04-03,xG_ag,0.12,A,8650,Liverpool,Premier League,30
+1161,3411639,2021-04-03,xG_for,2.38,A,8650,Liverpool,Premier League,30
+1162,3411639,2021-04-03,xG_ag,2.38,H,9825,Arsenal,Premier League,30
+1163,3411639,2021-04-03,xG_for,0.12,H,9825,Arsenal,Premier League,30
+1164,3411641,2021-04-03,xG_ag,1.63,H,8455,Chelsea,Premier League,30
+1165,3411641,2021-04-03,xG_for,2.1,H,8455,Chelsea,Premier League,30
+1166,3411641,2021-04-03,xG_ag,2.1,A,8659,West Bromwich Albion,Premier League,30
+1167,3411641,2021-04-03,xG_for,1.63,A,8659,West Bromwich Albion,Premier League,30
+1168,3411643,2021-04-03,xG_ag,1.11,H,8463,Leeds United,Premier League,30
+1169,3411643,2021-04-03,xG_for,2.42,H,8463,Leeds United,Premier League,30
+1170,3411643,2021-04-03,xG_ag,2.42,A,8657,Sheffield United,Premier League,30
+1171,3411643,2021-04-03,xG_for,1.11,A,8657,Sheffield United,Premier League,30
+1172,3411644,2021-04-03,xG_ag,1.45,H,8197,Leicester City,Premier League,30
+1173,3411644,2021-04-03,xG_for,0.29,H,8197,Leicester City,Premier League,30
+1174,3411644,2021-04-03,xG_ag,0.29,A,8456,Manchester City,Premier League,30
+1175,3411644,2021-04-03,xG_for,1.45,A,8456,Manchester City,Premier League,30
+1176,3411640,2021-04-04,xG_ag,0.96,H,10252,Aston Villa,Premier League,30
+1177,3411640,2021-04-04,xG_for,1.46,H,10252,Aston Villa,Premier League,30
+1178,3411640,2021-04-04,xG_ag,1.46,A,9879,Fulham,Premier League,30
+1179,3411640,2021-04-04,xG_for,0.96,A,9879,Fulham,Premier League,30
+1180,3411645,2021-04-04,xG_ag,1.48,A,10204,Brighton & Hove Albion,Premier League,30
+1181,3411645,2021-04-04,xG_for,1.17,A,10204,Brighton & Hove Albion,Premier League,30
+1182,3411645,2021-04-04,xG_ag,1.17,H,10260,Manchester United,Premier League,30
+1183,3411645,2021-04-04,xG_for,1.48,H,10260,Manchester United,Premier League,30
+1184,3411646,2021-04-04,xG_ag,2.65,H,10261,Newcastle United,Premier League,30
+1185,3411646,2021-04-04,xG_for,4.03,H,10261,Newcastle United,Premier League,30
+1186,3411646,2021-04-04,xG_ag,4.03,A,8586,Tottenham Hotspur,Premier League,30
+1187,3411646,2021-04-04,xG_for,2.65,A,8586,Tottenham Hotspur,Premier League,30
+1188,3411647,2021-04-04,xG_ag,2.23,A,8191,Burnley,Premier League,30
+1189,3411647,2021-04-04,xG_for,1.52,A,8191,Burnley,Premier League,30
+1190,3411647,2021-04-04,xG_ag,1.52,H,8466,Southampton,Premier League,30
+1191,3411647,2021-04-04,xG_for,2.23,H,8466,Southampton,Premier League,30
+1192,3411642,2021-04-05,xG_ag,0.72,H,8668,Everton,Premier League,30
+1193,3411642,2021-04-05,xG_for,2.5,H,8668,Everton,Premier League,30
+1194,3411642,2021-04-05,xG_ag,2.5,A,9826,Crystal Palace,Premier League,30
+1195,3411642,2021-04-05,xG_for,0.72,A,9826,Crystal Palace,Premier League,30
+1196,3411648,2021-04-05,xG_ag,1.22,H,8602,Wolverhampton Wanderers,Premier League,30
+1197,3411648,2021-04-05,xG_for,2.15,H,8602,Wolverhampton Wanderers,Premier League,30
+1198,3411648,2021-04-05,xG_ag,2.15,A,8654,West Ham United,Premier League,30
+1199,3411648,2021-04-05,xG_for,1.22,A,8654,West Ham United,Premier League,30
+1200,3411652,2021-04-09,xG_ag,0.86,A,8602,Wolverhampton Wanderers,Premier League,31
+1201,3411652,2021-04-09,xG_for,0.5,A,8602,Wolverhampton Wanderers,Premier League,31
+1202,3411652,2021-04-09,xG_ag,0.5,H,9879,Fulham,Premier League,31
+1203,3411652,2021-04-09,xG_for,0.86,H,9879,Fulham,Premier League,31
+1204,3411651,2021-04-10,xG_ag,0.38,A,8455,Chelsea,Premier League,31
+1205,3411651,2021-04-10,xG_for,3.13,A,8455,Chelsea,Premier League,31
+1206,3411651,2021-04-10,xG_ag,3.13,H,9826,Crystal Palace,Premier League,31
+1207,3411651,2021-04-10,xG_for,0.38,H,9826,Crystal Palace,Premier League,31
+1208,3411653,2021-04-10,xG_ag,2.26,A,10252,Aston Villa,Premier League,31
+1209,3411653,2021-04-10,xG_for,0.55,A,10252,Aston Villa,Premier League,31
+1210,3411653,2021-04-10,xG_ag,0.55,H,8650,Liverpool,Premier League,31
+1211,3411653,2021-04-10,xG_for,2.26,H,8650,Liverpool,Premier League,31
+1212,3411654,2021-04-10,xG_ag,0.13,H,8456,Manchester City,Premier League,31
+1213,3411654,2021-04-10,xG_for,2.16,H,8456,Manchester City,Premier League,31
+1214,3411654,2021-04-10,xG_ag,2.16,A,8463,Leeds United,Premier League,31
+1215,3411654,2021-04-10,xG_for,0.13,A,8463,Leeds United,Premier League,31
+1216,3411650,2021-04-11,xG_ag,2.03,A,10261,Newcastle United,Premier League,31
+1217,3411650,2021-04-11,xG_for,1.25,A,10261,Newcastle United,Premier League,31
+1218,3411650,2021-04-11,xG_ag,1.25,H,8191,Burnley,Premier League,31
+1219,3411650,2021-04-11,xG_for,2.03,H,8191,Burnley,Premier League,31
+1220,3411655,2021-04-11,xG_ag,1.74,H,8657,Sheffield United,Premier League,31
+1221,3411655,2021-04-11,xG_for,0.33,H,8657,Sheffield United,Premier League,31
+1222,3411655,2021-04-11,xG_ag,0.33,A,9825,Arsenal,Premier League,31
+1223,3411655,2021-04-11,xG_for,1.74,A,9825,Arsenal,Premier League,31
+1224,3411656,2021-04-11,xG_ag,0.87,A,10260,Manchester United,Premier League,31
+1225,3411656,2021-04-11,xG_for,2.11,A,10260,Manchester United,Premier League,31
+1226,3411656,2021-04-11,xG_ag,2.11,H,8586,Tottenham Hotspur,Premier League,31
+1227,3411656,2021-04-11,xG_for,0.87,H,8586,Tottenham Hotspur,Premier League,31
+1228,3411658,2021-04-11,xG_ag,0.82,A,8197,Leicester City,Premier League,31
+1229,3411658,2021-04-11,xG_for,0.9,A,8197,Leicester City,Premier League,31
+1230,3411658,2021-04-11,xG_ag,0.9,H,8654,West Ham United,Premier League,31
+1231,3411658,2021-04-11,xG_for,0.82,H,8654,West Ham United,Premier League,31
+1232,3411649,2021-04-12,xG_ag,0.39,H,10204,Brighton & Hove Albion,Premier League,31
+1233,3411649,2021-04-12,xG_for,1.18,H,10204,Brighton & Hove Albion,Premier League,31
+1234,3411649,2021-04-12,xG_ag,1.18,A,8668,Everton,Premier League,31
+1235,3411649,2021-04-12,xG_for,0.39,A,8668,Everton,Premier League,31
+1236,3411657,2021-04-12,xG_ag,2.97,A,8466,Southampton,Premier League,31
+1237,3411657,2021-04-12,xG_for,1.6,A,8466,Southampton,Premier League,31
+1238,3411657,2021-04-12,xG_ag,1.6,H,8659,West Bromwich Albion,Premier League,31
+1239,3411657,2021-04-12,xG_for,2.97,H,8659,West Bromwich Albion,Premier League,31
+1240,3411662,2021-04-16,xG_ag,1.79,A,8586,Tottenham Hotspur,Premier League,32
+1241,3411662,2021-04-16,xG_for,1.39,A,8586,Tottenham Hotspur,Premier League,32
+1242,3411662,2021-04-16,xG_ag,1.39,H,8668,Everton,Premier League,32
+1243,3411662,2021-04-16,xG_for,1.79,H,8668,Everton,Premier League,32
+1244,3411666,2021-04-17,xG_ag,1.95,H,10261,Newcastle United,Premier League,32
+1245,3411666,2021-04-17,xG_for,2.27,H,10261,Newcastle United,Premier League,32
+1246,3411666,2021-04-17,xG_ag,2.27,A,8654,West Ham United,Premier League,32
+1247,3411666,2021-04-17,xG_for,1.95,A,8654,West Ham United,Premier League,32
+1248,3411668,2021-04-17,xG_ag,0.46,H,8602,Wolverhampton Wanderers,Premier League,32
+1249,3411668,2021-04-17,xG_for,1.13,H,8602,Wolverhampton Wanderers,Premier League,32
+1250,3411668,2021-04-17,xG_ag,1.13,A,8657,Sheffield United,Premier League,32
+1251,3411668,2021-04-17,xG_for,0.46,A,8657,Sheffield United,Premier League,32
+1252,3411659,2021-04-18,xG_ag,0.87,H,9825,Arsenal,Premier League,32
+1253,3411659,2021-04-18,xG_for,2.66,H,9825,Arsenal,Premier League,32
+1254,3411659,2021-04-18,xG_ag,2.66,A,9879,Fulham,Premier League,32
+1255,3411659,2021-04-18,xG_for,0.87,A,9879,Fulham,Premier League,32
+1256,3411665,2021-04-18,xG_ag,0.86,H,10260,Manchester United,Premier League,32
+1257,3411665,2021-04-18,xG_for,2.71,H,10260,Manchester United,Premier League,32
+1258,3411665,2021-04-18,xG_ag,2.71,A,8191,Burnley,Premier League,32
+1259,3411665,2021-04-18,xG_for,0.86,A,8191,Burnley,Premier League,32
+1260,3411663,2021-04-19,xG_ag,1.45,H,8463,Leeds United,Premier League,32
+1261,3411663,2021-04-19,xG_for,2.31,H,8463,Leeds United,Premier League,32
+1262,3411663,2021-04-19,xG_ag,2.31,A,8650,Liverpool,Premier League,32
+1263,3411663,2021-04-19,xG_for,1.45,A,8650,Liverpool,Premier League,32
+1264,3411661,2021-04-20,xG_ag,0.72,A,10204,Brighton & Hove Albion,Premier League,32
+1265,3411661,2021-04-20,xG_for,0.47,A,10204,Brighton & Hove Albion,Premier League,32
+1266,3411661,2021-04-20,xG_ag,0.47,H,8455,Chelsea,Premier League,32
+1267,3411661,2021-04-20,xG_for,0.72,H,8455,Chelsea,Premier League,32
+1268,3411636,2021-04-21,xG_ag,1.44,A,8466,Southampton,Premier League,29
+1269,3411636,2021-04-21,xG_for,0.8,A,8466,Southampton,Premier League,29
+1270,3411636,2021-04-21,xG_ag,0.8,H,8586,Tottenham Hotspur,Premier League,29
+1271,3411636,2021-04-21,xG_for,1.44,H,8586,Tottenham Hotspur,Premier League,29
+1272,3411660,2021-04-21,xG_ag,1.2,H,10252,Aston Villa,Premier League,32
+1273,3411660,2021-04-21,xG_for,0.72,H,10252,Aston Villa,Premier League,32
+1274,3411660,2021-04-21,xG_ag,0.72,A,8456,Manchester City,Premier League,32
+1275,3411660,2021-04-21,xG_for,1.2,A,8456,Manchester City,Premier League,32
+1276,3411664,2021-04-22,xG_ag,0.55,H,8197,Leicester City,Premier League,32
+1277,3411664,2021-04-22,xG_for,2.07,H,8197,Leicester City,Premier League,32
+1278,3411664,2021-04-22,xG_ag,2.07,A,8659,West Bromwich Albion,Premier League,32
+1279,3411664,2021-04-22,xG_for,0.55,A,8659,West Bromwich Albion,Premier League,32
+1280,3411669,2021-04-23,xG_ag,0.8,A,8668,Everton,Premier League,33
+1281,3411669,2021-04-23,xG_for,0.53,A,8668,Everton,Premier League,33
+1282,3411669,2021-04-23,xG_ag,0.53,H,9825,Arsenal,Premier League,33
+1283,3411669,2021-04-23,xG_for,0.8,H,9825,Arsenal,Premier League,33
+1284,3411674,2021-04-24,xG_ag,2.44,A,10261,Newcastle United,Premier League,33
+1285,3411674,2021-04-24,xG_for,1.04,A,10261,Newcastle United,Premier League,33
+1286,3411674,2021-04-24,xG_ag,1.04,H,8650,Liverpool,Premier League,33
+1287,3411674,2021-04-24,xG_for,2.44,H,8650,Liverpool,Premier League,33
+1288,3411676,2021-04-24,xG_ag,0.74,A,10204,Brighton & Hove Albion,Premier League,33
+1289,3411676,2021-04-24,xG_for,2.01,A,10204,Brighton & Hove Albion,Premier League,33
+1290,3411676,2021-04-24,xG_ag,2.01,H,8657,Sheffield United,Premier League,33
+1291,3411676,2021-04-24,xG_for,0.74,H,8657,Sheffield United,Premier League,33
+1292,3411677,2021-04-24,xG_ag,0.4,A,8455,Chelsea,Premier League,33
+1293,3411677,2021-04-24,xG_for,2.54,A,8455,Chelsea,Premier League,33
+1294,3411677,2021-04-24,xG_ag,2.54,H,8654,West Ham United,Premier League,33
+1295,3411677,2021-04-24,xG_for,0.4,H,8654,West Ham United,Premier League,33
+1296,3411670,2021-04-25,xG_ag,1.46,H,10252,Aston Villa,Premier League,33
+1297,3411670,2021-04-25,xG_for,3.27,H,10252,Aston Villa,Premier League,33
+1298,3411670,2021-04-25,xG_ag,3.27,A,8659,West Bromwich Albion,Premier League,33
+1299,3411670,2021-04-25,xG_for,1.46,A,8659,West Bromwich Albion,Premier League,33
+1300,3411672,2021-04-25,xG_ag,0.26,A,10260,Manchester United,Premier League,33
+1301,3411672,2021-04-25,xG_for,1.17,A,10260,Manchester United,Premier League,33
+1302,3411672,2021-04-25,xG_ag,1.17,H,8463,Leeds United,Premier League,33
+1303,3411672,2021-04-25,xG_for,0.26,H,8463,Leeds United,Premier League,33
+1304,3411678,2021-04-25,xG_ag,0.43,A,8191,Burnley,Premier League,33
+1305,3411678,2021-04-25,xG_for,2.03,A,8191,Burnley,Premier League,33
+1306,3411678,2021-04-25,xG_ag,2.03,H,8602,Wolverhampton Wanderers,Premier League,33
+1307,3411678,2021-04-25,xG_for,0.43,H,8602,Wolverhampton Wanderers,Premier League,33
+1308,3411673,2021-04-26,xG_ag,0.74,H,8197,Leicester City,Premier League,33
+1309,3411673,2021-04-26,xG_for,1.51,H,8197,Leicester City,Premier League,33
+1310,3411673,2021-04-26,xG_ag,1.51,A,9826,Crystal Palace,Premier League,33
+1311,3411673,2021-04-26,xG_for,0.74,A,9826,Crystal Palace,Premier League,33
+1312,3411686,2021-04-30,xG_ag,0.97,A,8197,Leicester City,Premier League,34
+1313,3411686,2021-04-30,xG_for,1.95,A,8197,Leicester City,Premier League,34
+1314,3411686,2021-04-30,xG_ag,1.95,H,8466,Southampton,Premier League,34
+1315,3411686,2021-04-30,xG_for,0.97,H,8466,Southampton,Premier League,34
+1316,3411679,2021-05-01,xG_ag,0.62,H,10204,Brighton & Hove Albion,Premier League,34
+1317,3411679,2021-05-01,xG_for,2.27,H,10204,Brighton & Hove Albion,Premier League,34
+1318,3411679,2021-05-01,xG_ag,2.27,A,8463,Leeds United,Premier League,34
+1319,3411679,2021-05-01,xG_for,0.62,A,8463,Leeds United,Premier League,34
+1320,3411681,2021-05-01,xG_ag,0.33,H,8455,Chelsea,Premier League,34
+1321,3411681,2021-05-01,xG_for,1.8,H,8455,Chelsea,Premier League,34
+1322,3411681,2021-05-01,xG_ag,1.8,A,9879,Fulham,Premier League,34
+1323,3411681,2021-05-01,xG_for,0.33,A,9879,Fulham,Premier League,34
+1324,3411682,2021-05-01,xG_ag,0.94,A,8456,Manchester City,Premier League,34
+1325,3411682,2021-05-01,xG_for,1.83,A,8456,Manchester City,Premier League,34
+1326,3411682,2021-05-01,xG_ag,1.83,H,9826,Crystal Palace,Premier League,34
+1327,3411682,2021-05-01,xG_for,0.94,H,9826,Crystal Palace,Premier League,34
+1328,3411683,2021-05-01,xG_ag,1.02,A,10252,Aston Villa,Premier League,34
+1329,3411683,2021-05-01,xG_for,1.62,A,10252,Aston Villa,Premier League,34
+1330,3411683,2021-05-01,xG_ag,1.62,H,8668,Everton,Premier League,34
+1331,3411683,2021-05-01,xG_for,1.02,H,8668,Everton,Premier League,34
+1332,3411685,2021-05-02,xG_ag,1.96,H,10261,Newcastle United,Premier League,34
+1333,3411685,2021-05-02,xG_for,0.27,H,10261,Newcastle United,Premier League,34
+1334,3411685,2021-05-02,xG_ag,0.27,A,9825,Arsenal,Premier League,34
+1335,3411685,2021-05-02,xG_for,1.96,A,9825,Arsenal,Premier League,34
+1336,3411687,2021-05-02,xG_ag,0.47,H,8586,Tottenham Hotspur,Premier League,34
+1337,3411687,2021-05-02,xG_for,2.21,H,8586,Tottenham Hotspur,Premier League,34
+1338,3411687,2021-05-02,xG_ag,2.21,A,8657,Sheffield United,Premier League,34
+1339,3411687,2021-05-02,xG_for,0.47,A,8657,Sheffield United,Premier League,34
+1340,3411680,2021-05-03,xG_ag,2.33,H,8191,Burnley,Premier League,34
+1341,3411680,2021-05-03,xG_for,2.23,H,8191,Burnley,Premier League,34
+1342,3411680,2021-05-03,xG_ag,2.23,A,8654,West Ham United,Premier League,34
+1343,3411680,2021-05-03,xG_for,2.33,A,8654,West Ham United,Premier League,34
+1344,3411688,2021-05-03,xG_ag,1.14,A,8602,Wolverhampton Wanderers,Premier League,34
+1345,3411688,2021-05-03,xG_for,0.98,A,8602,Wolverhampton Wanderers,Premier League,34
+1346,3411688,2021-05-03,xG_ag,0.98,H,8659,West Bromwich Albion,Premier League,34
+1347,3411688,2021-05-03,xG_for,1.14,H,8659,West Bromwich Albion,Premier League,34
+1348,3411693,2021-05-07,xG_ag,2.24,A,10261,Newcastle United,Premier League,35
+1349,3411693,2021-05-07,xG_for,2.68,A,10261,Newcastle United,Premier League,35
+1350,3411693,2021-05-07,xG_ag,2.68,H,8197,Leicester City,Premier League,35
+1351,3411693,2021-05-07,xG_for,2.24,H,8197,Leicester City,Premier League,35
+1352,3411692,2021-05-08,xG_ag,0.89,H,8463,Leeds United,Premier League,35
+1353,3411692,2021-05-08,xG_for,2.54,H,8463,Leeds United,Premier League,35
+1354,3411692,2021-05-08,xG_ag,2.54,A,8586,Tottenham Hotspur,Premier League,35
+1355,3411692,2021-05-08,xG_for,0.89,A,8586,Tottenham Hotspur,Premier League,35
+1356,3411694,2021-05-08,xG_ag,1.72,A,8466,Southampton,Premier League,35
+1357,3411694,2021-05-08,xG_for,1.12,A,8466,Southampton,Premier League,35
+1358,3411694,2021-05-08,xG_ag,1.12,H,8650,Liverpool,Premier League,35
+1359,3411694,2021-05-08,xG_for,1.72,H,8650,Liverpool,Premier League,35
+1360,3411695,2021-05-08,xG_ag,1.8,A,8455,Chelsea,Premier League,35
+1361,3411695,2021-05-08,xG_for,0.66,A,8455,Chelsea,Premier League,35
+1362,3411695,2021-05-08,xG_ag,0.66,H,8456,Manchester City,Premier League,35
+1363,3411695,2021-05-08,xG_for,1.8,H,8456,Manchester City,Premier League,35
+1364,3411696,2021-05-08,xG_ag,2.04,H,8657,Sheffield United,Premier League,35
+1365,3411696,2021-05-08,xG_for,0.68,H,8657,Sheffield United,Premier League,35
+1366,3411696,2021-05-08,xG_ag,0.68,A,9826,Crystal Palace,Premier League,35
+1367,3411696,2021-05-08,xG_for,2.04,A,9826,Crystal Palace,Premier League,35
+1368,3411689,2021-05-09,xG_ag,0.95,A,8659,West Bromwich Albion,Premier League,35
+1369,3411689,2021-05-09,xG_for,1.79,A,8659,West Bromwich Albion,Premier League,35
+1370,3411689,2021-05-09,xG_ag,1.79,H,9825,Arsenal,Premier League,35
+1371,3411689,2021-05-09,xG_for,0.95,H,9825,Arsenal,Premier League,35
+1372,3411690,2021-05-09,xG_ag,1.74,H,10252,Aston Villa,Premier League,35
+1373,3411690,2021-05-09,xG_for,0.5,H,10252,Aston Villa,Premier League,35
+1374,3411690,2021-05-09,xG_ag,0.5,A,10260,Manchester United,Premier League,35
+1375,3411690,2021-05-09,xG_for,1.74,A,10260,Manchester United,Premier League,35
+1376,3411697,2021-05-09,xG_ag,1.53,H,8654,West Ham United,Premier League,35
+1377,3411697,2021-05-09,xG_for,1.28,H,8654,West Ham United,Premier League,35
+1378,3411697,2021-05-09,xG_ag,1.28,A,8668,Everton,Premier League,35
+1379,3411697,2021-05-09,xG_for,1.53,A,8668,Everton,Premier League,35
+1380,3411698,2021-05-09,xG_ag,1.12,A,10204,Brighton & Hove Albion,Premier League,35
+1381,3411698,2021-05-09,xG_for,0.32,A,10204,Brighton & Hove Albion,Premier League,35
+1382,3411698,2021-05-09,xG_ag,0.32,H,8602,Wolverhampton Wanderers,Premier League,35
+1383,3411698,2021-05-09,xG_for,1.12,H,8602,Wolverhampton Wanderers,Premier League,35
+1384,3411691,2021-05-10,xG_ag,1.04,A,8191,Burnley,Premier League,35
+1385,3411691,2021-05-10,xG_for,1.67,A,8191,Burnley,Premier League,35
+1386,3411691,2021-05-10,xG_ag,1.67,H,9879,Fulham,Premier League,35
+1387,3411691,2021-05-10,xG_for,1.04,H,9879,Fulham,Premier League,35
+1388,3411667,2021-05-11,xG_ag,1.48,H,8466,Southampton,Premier League,32
+1389,3411667,2021-05-11,xG_for,1.25,H,8466,Southampton,Premier League,32
+1390,3411667,2021-05-11,xG_ag,1.25,A,9826,Crystal Palace,Premier League,32
+1391,3411667,2021-05-11,xG_for,1.48,A,9826,Crystal Palace,Premier League,32
+1392,3411702,2021-05-11,xG_ag,0.91,H,10260,Manchester United,Premier League,36
+1393,3411702,2021-05-11,xG_for,0.23,H,10260,Manchester United,Premier League,36
+1394,3411702,2021-05-11,xG_ag,0.23,A,8197,Leicester City,Premier League,36
+1395,3411702,2021-05-11,xG_for,0.91,A,8197,Leicester City,Premier League,36
+1396,3411704,2021-05-12,xG_ag,0.64,H,8455,Chelsea,Premier League,36
+1397,3411704,2021-05-12,xG_for,1.79,H,8455,Chelsea,Premier League,36
+1398,3411704,2021-05-12,xG_ag,1.79,A,9825,Arsenal,Premier League,36
+1399,3411704,2021-05-12,xG_for,0.64,A,9825,Arsenal,Premier League,36
+1400,3411530,2021-05-13,xG_ag,1.06,H,10252,Aston Villa,Premier League,19
+1401,3411530,2021-05-13,xG_for,0.6,H,10252,Aston Villa,Premier League,19
+1402,3411530,2021-05-13,xG_ag,0.6,A,8668,Everton,Premier League,19
+1403,3411530,2021-05-13,xG_for,1.06,A,8668,Everton,Premier League,19
+1404,3411684,2021-05-13,xG_ag,2.76,H,10260,Manchester United,Premier League,34
+1405,3411684,2021-05-13,xG_for,2.07,H,10260,Manchester United,Premier League,34
+1406,3411684,2021-05-13,xG_ag,2.07,A,8650,Liverpool,Premier League,34
+1407,3411684,2021-05-13,xG_for,2.76,A,8650,Liverpool,Premier League,34
+1408,3411705,2021-05-14,xG_ag,1.46,H,10261,Newcastle United,Premier League,36
+1409,3411705,2021-05-14,xG_for,2.23,H,10261,Newcastle United,Premier League,36
+1410,3411705,2021-05-14,xG_ag,2.23,A,8456,Manchester City,Premier League,36
+1411,3411705,2021-05-14,xG_for,1.46,A,8456,Manchester City,Premier League,36
+1412,3411699,2021-05-15,xG_ag,1.73,H,10204,Brighton & Hove Albion,Premier League,36
+1413,3411699,2021-05-15,xG_for,0.84,H,10204,Brighton & Hove Albion,Premier League,36
+1414,3411699,2021-05-15,xG_ag,0.84,A,8654,West Ham United,Premier League,36
+1415,3411699,2021-05-15,xG_for,1.73,A,8654,West Ham United,Premier League,36
+1416,3411700,2021-05-15,xG_ag,1.54,H,8191,Burnley,Premier League,36
+1417,3411700,2021-05-15,xG_for,1.29,H,8191,Burnley,Premier League,36
+1418,3411700,2021-05-15,xG_ag,1.29,A,8463,Leeds United,Premier League,36
+1419,3411700,2021-05-15,xG_for,1.54,A,8463,Leeds United,Premier League,36
+1420,3411706,2021-05-15,xG_ag,0.85,H,8466,Southampton,Premier League,36
+1421,3411706,2021-05-15,xG_for,1.6,H,8466,Southampton,Premier League,36
+1422,3411706,2021-05-15,xG_ag,1.6,A,9879,Fulham,Premier League,36
+1423,3411706,2021-05-15,xG_for,0.85,A,9879,Fulham,Premier League,36
+1424,3411701,2021-05-16,xG_ag,1.42,A,8657,Sheffield United,Premier League,36
+1425,3411701,2021-05-16,xG_for,1.2,A,8657,Sheffield United,Premier League,36
+1426,3411701,2021-05-16,xG_ag,1.2,H,8668,Everton,Premier League,36
+1427,3411701,2021-05-16,xG_for,1.42,H,8668,Everton,Premier League,36
+1428,3411703,2021-05-16,xG_ag,0.99,A,8650,Liverpool,Premier League,36
+1429,3411703,2021-05-16,xG_for,1.96,A,8650,Liverpool,Premier League,36
+1430,3411703,2021-05-16,xG_ag,1.96,H,8659,West Bromwich Albion,Premier League,36
+1431,3411703,2021-05-16,xG_for,0.99,H,8659,West Bromwich Albion,Premier League,36
+1432,3411707,2021-05-16,xG_ag,0.91,H,8586,Tottenham Hotspur,Premier League,36
+1433,3411707,2021-05-16,xG_for,3.22,H,8586,Tottenham Hotspur,Premier League,36
+1434,3411707,2021-05-16,xG_ag,3.22,A,8602,Wolverhampton Wanderers,Premier League,36
+1435,3411707,2021-05-16,xG_for,0.91,A,8602,Wolverhampton Wanderers,Premier League,36
+1436,3411708,2021-05-16,xG_ag,1.92,A,10252,Aston Villa,Premier League,36
+1437,3411708,2021-05-16,xG_for,1.36,A,10252,Aston Villa,Premier League,36
+1438,3411708,2021-05-16,xG_ag,1.36,H,9826,Crystal Palace,Premier League,36
+1439,3411708,2021-05-16,xG_for,1.92,H,9826,Crystal Palace,Premier League,36
+1440,3411709,2021-05-18,xG_ag,0.94,H,10204,Brighton & Hove Albion,Premier League,37
+1441,3411709,2021-05-18,xG_for,1.14,H,10204,Brighton & Hove Albion,Premier League,37
+1442,3411709,2021-05-18,xG_ag,1.14,A,8456,Manchester City,Premier League,37
+1443,3411709,2021-05-18,xG_for,0.94,A,8456,Manchester City,Premier League,37
+1444,3411711,2021-05-18,xG_ag,3.17,A,8197,Leicester City,Premier League,37
+1445,3411711,2021-05-18,xG_for,0.8,A,8197,Leicester City,Premier League,37
+1446,3411711,2021-05-18,xG_ag,0.8,H,8455,Chelsea,Premier League,37
+1447,3411711,2021-05-18,xG_for,3.17,H,8455,Chelsea,Premier League,37
+1448,3411714,2021-05-18,xG_ag,0.94,H,10260,Manchester United,Premier League,37
+1449,3411714,2021-05-18,xG_for,0.89,H,10260,Manchester United,Premier League,37
+1450,3411714,2021-05-18,xG_ag,0.89,A,9879,Fulham,Premier League,37
+1451,3411714,2021-05-18,xG_for,0.94,A,9879,Fulham,Premier League,37
+1452,3411716,2021-05-18,xG_ag,1.6,A,8463,Leeds United,Premier League,37
+1453,3411716,2021-05-18,xG_for,1.72,A,8463,Leeds United,Premier League,37
+1454,3411716,2021-05-18,xG_ag,1.72,H,8466,Southampton,Premier League,37
+1455,3411716,2021-05-18,xG_for,1.6,H,8466,Southampton,Premier League,37
+1456,3411710,2021-05-19,xG_ag,2.73,H,8191,Burnley,Premier League,37
+1457,3411710,2021-05-19,xG_for,0.76,H,8191,Burnley,Premier League,37
+1458,3411710,2021-05-19,xG_ag,0.76,A,8650,Liverpool,Premier League,37
+1459,3411710,2021-05-19,xG_for,2.73,A,8650,Liverpool,Premier League,37
+1460,3411712,2021-05-19,xG_ag,1.02,A,9825,Arsenal,Premier League,37
+1461,3411712,2021-05-19,xG_for,1.85,A,9825,Arsenal,Premier League,37
+1462,3411712,2021-05-19,xG_ag,1.85,H,9826,Crystal Palace,Premier League,37
+1463,3411712,2021-05-19,xG_for,1.02,H,9826,Crystal Palace,Premier League,37
+1464,3411713,2021-05-19,xG_ag,0.73,A,8602,Wolverhampton Wanderers,Premier League,37
+1465,3411713,2021-05-19,xG_for,0.34,A,8602,Wolverhampton Wanderers,Premier League,37
+1466,3411713,2021-05-19,xG_ag,0.34,H,8668,Everton,Premier League,37
+1467,3411713,2021-05-19,xG_for,0.73,H,8668,Everton,Premier League,37
+1468,3411715,2021-05-19,xG_ag,0.94,H,10261,Newcastle United,Premier League,37
+1469,3411715,2021-05-19,xG_for,1.65,H,10261,Newcastle United,Premier League,37
+1470,3411715,2021-05-19,xG_ag,1.65,A,8657,Sheffield United,Premier League,37
+1471,3411715,2021-05-19,xG_for,0.94,A,8657,Sheffield United,Premier League,37
+1472,3411717,2021-05-19,xG_ag,0.8,A,10252,Aston Villa,Premier League,37
+1473,3411717,2021-05-19,xG_for,1.4,A,10252,Aston Villa,Premier League,37
+1474,3411717,2021-05-19,xG_ag,1.4,H,8586,Tottenham Hotspur,Premier League,37
+1475,3411717,2021-05-19,xG_for,0.8,H,8586,Tottenham Hotspur,Premier League,37
+1476,3411718,2021-05-19,xG_ag,1.14,A,8654,West Ham United,Premier League,37
+1477,3411718,2021-05-19,xG_for,3.57,A,8654,West Ham United,Premier League,37
+1478,3411718,2021-05-19,xG_ag,3.57,H,8659,West Bromwich Albion,Premier League,37
+1479,3411718,2021-05-19,xG_for,1.14,H,8659,West Bromwich Albion,Premier League,37
+1480,3411719,2021-05-23,xG_ag,0.77,A,10204,Brighton & Hove Albion,Premier League,38
+1481,3411719,2021-05-23,xG_for,0.2,A,10204,Brighton & Hove Albion,Premier League,38
+1482,3411719,2021-05-23,xG_ag,0.2,H,9825,Arsenal,Premier League,38
+1483,3411719,2021-05-23,xG_for,0.77,H,9825,Arsenal,Premier League,38
+1484,3411720,2021-05-23,xG_ag,3.28,H,10252,Aston Villa,Premier League,38
+1485,3411720,2021-05-23,xG_for,1.05,H,10252,Aston Villa,Premier League,38
+1486,3411720,2021-05-23,xG_ag,1.05,A,8455,Chelsea,Premier League,38
+1487,3411720,2021-05-23,xG_for,3.28,A,8455,Chelsea,Premier League,38
+1488,3411721,2021-05-23,xG_ag,1.01,A,10261,Newcastle United,Premier League,38
+1489,3411721,2021-05-23,xG_for,1.3,A,10261,Newcastle United,Premier League,38
+1490,3411721,2021-05-23,xG_ag,1.3,H,9879,Fulham,Premier League,38
+1491,3411721,2021-05-23,xG_for,1.01,H,9879,Fulham,Premier League,38
+1492,3411722,2021-05-23,xG_ag,0.98,H,8463,Leeds United,Premier League,38
+1493,3411722,2021-05-23,xG_for,2.29,H,8463,Leeds United,Premier League,38
+1494,3411722,2021-05-23,xG_ag,2.29,A,8659,West Bromwich Albion,Premier League,38
+1495,3411722,2021-05-23,xG_for,0.98,A,8659,West Bromwich Albion,Premier League,38
+1496,3411723,2021-05-23,xG_ag,1.5,H,8197,Leicester City,Premier League,38
+1497,3411723,2021-05-23,xG_for,1.9,H,8197,Leicester City,Premier League,38
+1498,3411723,2021-05-23,xG_ag,1.9,A,8586,Tottenham Hotspur,Premier League,38
+1499,3411723,2021-05-23,xG_for,1.5,A,8586,Tottenham Hotspur,Premier League,38
+1500,3411724,2021-05-23,xG_ag,0.6,H,8650,Liverpool,Premier League,38
+1501,3411724,2021-05-23,xG_for,1.61,H,8650,Liverpool,Premier League,38
+1502,3411724,2021-05-23,xG_ag,1.61,A,9826,Crystal Palace,Premier League,38
+1503,3411724,2021-05-23,xG_for,0.6,A,9826,Crystal Palace,Premier League,38
+1504,3411725,2021-05-23,xG_ag,1.09,H,8456,Manchester City,Premier League,38
+1505,3411725,2021-05-23,xG_for,2.56,H,8456,Manchester City,Premier League,38
+1506,3411725,2021-05-23,xG_ag,2.56,A,8668,Everton,Premier League,38
+1507,3411725,2021-05-23,xG_for,1.09,A,8668,Everton,Premier League,38
+1508,3411726,2021-05-23,xG_ag,0.49,A,8191,Burnley,Premier League,38
+1509,3411726,2021-05-23,xG_for,1.06,A,8191,Burnley,Premier League,38
+1510,3411726,2021-05-23,xG_ag,1.06,H,8657,Sheffield United,Premier League,38
+1511,3411726,2021-05-23,xG_for,0.49,H,8657,Sheffield United,Premier League,38
+1512,3411727,2021-05-23,xG_ag,1.33,A,8466,Southampton,Premier League,38
+1513,3411727,2021-05-23,xG_for,1.51,A,8466,Southampton,Premier League,38
+1514,3411727,2021-05-23,xG_ag,1.51,H,8654,West Ham United,Premier League,38
+1515,3411727,2021-05-23,xG_for,1.33,H,8654,West Ham United,Premier League,38
+1516,3411728,2021-05-23,xG_ag,0.86,A,10260,Manchester United,Premier League,38
+1517,3411728,2021-05-23,xG_for,2.06,A,10260,Manchester United,Premier League,38
+1518,3411728,2021-05-23,xG_ag,2.06,H,8602,Wolverhampton Wanderers,Premier League,38
+1519,3411728,2021-05-23,xG_for,0.86,H,8602,Wolverhampton Wanderers,Premier League,38

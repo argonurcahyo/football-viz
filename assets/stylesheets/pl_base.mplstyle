@@ -1,0 +1,21 @@
+# Premier League website palette & typography (tokens measured on premierleague.com/en)
+font.family: PremierLeague
+font.size: 10
+text.color: 37003c
+axes.labelcolor: 37003c
+axes.edgecolor: d7ccd8
+xtick.color: 7d5980
+ytick.color: 7d5980
+
+figure.facecolor: faf9fa
+figure.edgecolor: faf9fa
+axes.facecolor: ffffff
+savefig.facecolor: faf9fa
+savefig.edgecolor: faf9fa
+
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler(color=["37003c", "ff2882", "05f0ff", "00ff87"])
+
+legend.fontsize: 10
+legend.frameon: False

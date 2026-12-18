@@ -1,75 +1,98 @@
 # Football Data Visualization & Acquisition Workspace
 
-Workspace ini fokus pada dua hal saja:
-- **visualisasi data football** (notebook analisis di `src/notebooks/football-analysis/`)
-- **akuisisi/scraping data football** (notebook scraper di `src/notebooks/scraping/`)
+Workspace ini fokus pada dua hal:
+- **akuisisi/scraping data football**
+- **visualisasi data football**
 
-Materi di luar dua fungsi itu (komik, admin BPS, geospatial, pembelajaran Python, sandbox) sudah diparkir di `_to-relocate/` — lihat `_to-relocate/README.md`.
+Struktur folder mengikuti alur pipeline: **akuisisi → processing → output**, dengan nama jenis viz (`<slug>`) yang sama di tahap processing dan output. Peta lengkapnya ada di [`PIPELINE.md`](PIPELINE.md).
+
+Materi di luar fungsi utama (komik, admin BPS, geospatial, pembelajaran Python, sandbox) diparkir di `_to-relocate/` — lihat `_to-relocate/README.md`.
 
 ## Struktur
 
 ```text
 football-viz/
+  PIPELINE.md                     # peta alur: akuisisi -> data -> processing -> output per jenis viz
+  config/
+    leagues.json                  # single source of truth liga & season (fotmob_id, nama, seasons, theme)
+    themes.json                   # token desain per brand liga (pl-light, pl-dark; base spacing/radius/tipografi)
   assets/
-    stylesheets/soc_base.mplstyle   # style matplotlib untuk semua figure football
+    fonts/README.md               # Premier Sans diunduh otomatis, *.ttf gitignored
+    stylesheets/soc_base.mplstyle
+    stylesheets/pl_base.mplstyle  # dokumentasi base tema PL
   data/
     README.md
-    football/
-      soc/          # data event/stat football umum (touches, xg, shots, dll)
-      shots/        # data shot-level
-      teams/        # metadata tim & warna
-      xg/           # dataset xG lintas liga
-      world-cup/    # data Piala Dunia (WC.xlsx, wc22_*.xlsx)
-      epl_2223.csv
-      epl_matches_2223.csv
+    1-raw/
+      match-xg/                   # xG long-format per liga-season (<slug>_<season>.csv)
+      xg-comparison/              # data pendukung viz xg-comparison
+      shots/                      # data shot-level (<slug>_shots_<season>.csv)
+      events/                     # event/touch/pass
+      teams/                      # warna klub (<slug>_<season>_teams.csv + epl_2021_2022_team_colors.csv)
+      tables/                     # tabel FBREF (Real Madrid)
+      world-cup/                  # world_cup_editions.xlsx + wc22_*.xlsx
+    2-processed/
+      wc22_squad_clean.xlsx
+    legacy/                       # arsip data lama/tidak dipakai pipeline aktif (lihat README)
   figures/
-    soc/            # figure hasil notebook soc/data-viz
-    xg_rolling/     # figure rolling xG
-    world-cup/      # figure World Cup (wc22_players_market_value.png)
+    README.md
+    shot-maps/  rolling-xg/  xg-comparison/  tables/  shot-timeline/  world-cup/
   src/
     README.md
-    notebooks/
-      football-analysis/
-        soc/        # notebook analisis Socrated/event data
-        data-viz/   # notebook heatmap, xG rolling, xG-xGA, lollipop
-        statsbomb.ipynb
-      scraping/     # scraper football (fotmob, whoscored, transfermarkt, WC, dll)
-  _to-relocate/     # materi non-football, siap dipindah ke repo/folder lain
+    1-acquisition/                # scraper & API football
+      fotmob_xg_scraper.ipynb     # config-driven, parameter cell (LEAGUES, SEASONS, OVERWRITE, DELAY)
+      fotmob_shots_scraper.ipynb
+      fotmob_stat.ipynb
+      whoscored_events_scraper.ipynb
+      transfermarkt_wc22.ipynb
+      fcpy.scraper.transfermarkt.ipynb
+      statsbomb.ipynb
+    2-processing/                 # notebook per jenis viz (<slug>)
+      shot-maps/  heatmaps/  rolling-xg/  xg-comparison/
+      tables/     shot-timeline/  pass-solar/  world-cup/
+      rolling-xg/
+        xg_rolling.ipynb          # 1 liga x 1 season, parameter cell (LEAGUE, SEASON, WINDOW, NCOLS)
+        legacy/                   # arsip 2 notebook lama
+  _to-relocate/                   # materi non-football, siap dipindah
 ```
+
+## Rolling xG: dinamis per liga & season
+
+Tidak ada lagi comment/uncomment blok liga. Tambah liga di `config/leagues.json` (`"slug": {"fotmob_id": ...}`), lalu:
+
+```bash
+# dari src/1-acquisition
+papermill fotmob_xg_scraper.ipynb out.ipynb -p LEAGUES '["serie-a"]' -p SEASONS '["2025/2026"]'
+# dari src/2-processing/rolling-xg
+papermill xg_rolling.ipynb out.ipynb -p LEAGUE serie-a -p SEASON 2025/2026
+```
+
+Di Jupyter/VSCode cukup ubah cell **Parameters** lalu *Run All*. `SEASONS = "auto"` di scraper akan mengambil season yang tersedia di FotMob dan belum punya file. Detail: `config/README.md` dan `PIPELINE.md`.
 
 ## Konvensi Path
 
-Path di notebook selalu relatif terhadap **folder notebook itu sendiri**:
+Path di notebook selalu relatif terhadap **folder notebook**:
 
-| Lokasi notebook | Prefix ke root repo |
+| Lokasi notebook | Prefix ke root |
 |---|---|
-| `src/notebooks/scraping/*.ipynb` | `../../../` |
-| `src/notebooks/football-analysis/*.ipynb` | `../../../` |
-| `src/notebooks/football-analysis/soc/*.ipynb` | `../../../../` |
-| `src/notebooks/football-analysis/data-viz/*.ipynb` | `../../../../` |
+| `src/1-acquisition/*.ipynb` | `../../` |
+| `src/2-processing/<slug>/*.ipynb` | `../../../` |
 
-Contoh: dari `soc/` membaca data `data/football/soc/epl_xg.csv` → `../../../../data/football/soc/epl_xg.csv`.
-Jika notebook dipindah, sesuaikan prefix-nya.
-
-## Mapping Lokasi Lama -> Baru
-
-- `data/world-cup/*` → `data/football/world-cup/*`
-- `figures/misc/output.png` → `figures/world-cup/wc22_players_market_value.png`
-- `src/notebooks/scraping/scraper/football/*` → `src/notebooks/scraping/*`
-- `src/notebooks/football-analysis/tbtp.ipynb` → `_to-relocate/ops-admin/notebooks/`
-- `src/notebooks/scraping/scraper/kab_kota.ipynb` & `portalpub.ipynb` → `_to-relocate/ops-admin/notebooks/`
-- `src/sql/update_btp.sql` → `_to-relocate/ops-admin/sql/`
-- `data/{comics,ops-admin,geospatial,xxx}/*`, `figures/soc` tidak berubah; data non-football lainnya ikut ke `_to-relocate/`.
+Contoh dari `src/2-processing/rolling-xg/`:
+- config: `../../../config/leagues.json`
+- data: `../../../data/1-raw/match-xg/epl_2025_2026.csv`
+- output: `../../../figures/rolling-xg/pl-light/per-season/epl_2025_2026.png`
 
 ## Catatan
 
-- Notebook di `_to-relocate/` **sengaja tidak diperbaiki path-nya** karena akan dipindah lagi.
-- Sel scratch di `src/notebooks/scraping/fotmob_xg_scraper.ipynb` yang menulis ke `data/...csv` (hasil scrape satu kali) masih memakai path lama dan tidak diubah; arahkan ke `data/football/xg/` bila dipakai ulang.
-- `src/notebooks/scraping/transfermarkt_wc22.ipynb` sebelumnya menyimpan JSON yang tidak valid (kutip tak ter-escape di beberapa sel); sudah diperbaiki saat reorganisasi.
+- Notebook di `_to-relocate/` dan `src/2-processing/rolling-xg/legacy/` sengaja tidak diperbaiki path-nya (arsip).
+- `src/1-acquisition/fotmob_xg_scraper.ipynb` sudah ditulis ulang tanpa Selenium (membaca `__NEXT_DATA__` halaman publik FotMob). Scraper lain (`fotmob_shots_scraper`, `fotmob_stat`) masih memakai selector/endpoint lama yang belum diperbarui.
+- Tahap processing+output joyplot WC22 masih menyatu di `src/1-acquisition/transfermarkt_wc22.ipynb`.
 
 ## Workflow
 
-1. Simpan data mentah football di `data/football/<kategori>/`.
-2. Kerjakan analisis di `src/notebooks/football-analysis/`, scraping di `src/notebooks/scraping/`.
-3. Simpan figure final ke `figures/<kategori>/`.
-4. Jangan menambah file non-football di pohon utama; letakkan di `_to-relocate/` sampai dipindah.
+1. Tambah/ubah liga di `config/leagues.json`.
+2. Akuisisi di `src/1-acquisition/`, simpan data mentah ke `data/1-raw/<bucket>/` sesuai konvensi `<slug>_<season>` (`2025_2026`).
+3. Olah di `src/2-processing/<slug>/`; data olahan lintas-tahap ke `data/2-processed/`.
+4. Simpan figure ke `figures/<slug>/`.
+5. Jenis viz baru: buat folder `<slug>` di `2-processing/` dan `figures/`, lalu tambahkan baris di `PIPELINE.md`.
+6. Jangan menambah file non-football di pohon utama; letakkan di `_to-relocate/`.

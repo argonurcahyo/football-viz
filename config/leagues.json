@@ -1,0 +1,96 @@
+{
+  "epl": {
+    "fotmob_id": 47,
+    "name": "Premier League",
+    "matches_per_season": 38,
+    "colors": [
+      "#37003C",
+      "#FF2882"
+    ],
+    "seasons": [
+      "2020/2021",
+      "2021/2022",
+      "2022/2023",
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ],
+    "theme": "pl-light"
+  },
+  "serie-a": {
+    "fotmob_id": 55,
+    "name": "Serie A",
+    "matches_per_season": 38,
+    "colors": [
+      "#EBF1FA",
+      "#135BC9"
+    ],
+    "seasons": [
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ]
+  },
+  "bundesliga": {
+    "fotmob_id": 54,
+    "name": "Bundesliga",
+    "matches_per_season": 34,
+    "colors": [
+      "#EBEBEC",
+      "#DC052D"
+    ],
+    "seasons": [
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ]
+  },
+  "laliga": {
+    "fotmob_id": 87,
+    "name": "LaLiga",
+    "matches_per_season": 38,
+    "colors": [
+      "#2099D0",
+      "#E32D38"
+    ],
+    "seasons": [
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ]
+  },
+  "ligue-1": {
+    "fotmob_id": 53,
+    "name": "Ligue 1",
+    "matches_per_season": 38,
+    "colors": [
+      "#081B3C",
+      "#CFFA0C"
+    ],
+    "seasons": [
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ]
+  },
+  "eredivisie": {
+    "fotmob_id": 57,
+    "name": "Eredivisie",
+    "matches_per_season": 34,
+    "colors": [
+      "#F2F2F2",
+      "#26205D"
+    ],
+    "seasons": [
+      "2023/2024",
+      "2024/2025",
+      "2025/2026",
+      "2026/2027"
+    ]
+  }
+}

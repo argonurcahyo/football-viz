@@ -1,0 +1,1521 @@
+,match_id,date,variable,value,venue,team_id,team_name,league_name,round
+0,3609929,2021-08-13,xG_ag,1.24,A,9825,Arsenal,Premier League,1
+1,3609929,2021-08-13,xG_for,1.28,A,9825,Arsenal,Premier League,1
+2,3609929,2021-08-13,xG_ag,1.28,H,9937,Brentford,Premier League,1
+3,3609929,2021-08-13,xG_for,1.24,H,9937,Brentford,Premier League,1
+4,3609930,2021-08-14,xG_ag,1.45,A,10204,Brighton & Hove Albion,Premier League,1
+5,3609930,2021-08-14,xG_for,1.05,A,10204,Brighton & Hove Albion,Premier League,1
+6,3609930,2021-08-14,xG_ag,1.05,H,8191,Burnley,Premier League,1
+7,3609930,2021-08-14,xG_for,1.45,H,8191,Burnley,Premier League,1
+8,3609931,2021-08-14,xG_ag,0.22,H,8455,Chelsea,Premier League,1
+9,3609931,2021-08-14,xG_for,0.68,H,8455,Chelsea,Premier League,1
+10,3609931,2021-08-14,xG_ag,0.68,A,9826,Crystal Palace,Premier League,1
+11,3609931,2021-08-14,xG_for,0.22,A,9826,Crystal Palace,Premier League,1
+12,3609932,2021-08-14,xG_ag,2.42,A,8466,Southampton,Premier League,1
+13,3609932,2021-08-14,xG_for,0.85,A,8466,Southampton,Premier League,1
+14,3609932,2021-08-14,xG_ag,0.85,H,8668,Everton,Premier League,1
+15,3609932,2021-08-14,xG_for,2.42,H,8668,Everton,Premier League,1
+16,3609933,2021-08-14,xG_ag,1.33,H,8197,Leicester City,Premier League,1
+17,3609933,2021-08-14,xG_for,0.49,H,8197,Leicester City,Premier League,1
+18,3609933,2021-08-14,xG_ag,0.49,A,8602,Wolverhampton Wanderers,Premier League,1
+19,3609933,2021-08-14,xG_for,1.33,A,8602,Wolverhampton Wanderers,Premier League,1
+20,3609934,2021-08-14,xG_ag,0.52,H,10260,Manchester United,Premier League,1
+21,3609934,2021-08-14,xG_for,1.5,H,10260,Manchester United,Premier League,1
+22,3609934,2021-08-14,xG_ag,1.5,A,8463,Leeds United,Premier League,1
+23,3609934,2021-08-14,xG_for,0.52,A,8463,Leeds United,Premier League,1
+24,3609936,2021-08-14,xG_ag,1.42,A,8650,Liverpool,Premier League,1
+25,3609936,2021-08-14,xG_for,1.66,A,8650,Liverpool,Premier League,1
+26,3609936,2021-08-14,xG_ag,1.66,H,9850,Norwich City,Premier League,1
+27,3609936,2021-08-14,xG_for,1.42,H,9850,Norwich City,Premier League,1
+28,3609938,2021-08-14,xG_ag,1.17,A,10252,Aston Villa,Premier League,1
+29,3609938,2021-08-14,xG_for,1.19,A,10252,Aston Villa,Premier League,1
+30,3609938,2021-08-14,xG_ag,1.19,H,9817,Watford,Premier League,1
+31,3609938,2021-08-14,xG_for,1.17,H,9817,Watford,Premier League,1
+32,3609935,2021-08-15,xG_ag,2.92,H,10261,Newcastle United,Premier League,1
+33,3609935,2021-08-15,xG_for,1.83,H,10261,Newcastle United,Premier League,1
+34,3609935,2021-08-15,xG_ag,1.83,A,8654,West Ham United,Premier League,1
+35,3609935,2021-08-15,xG_for,2.92,A,8654,West Ham United,Premier League,1
+36,3609937,2021-08-15,xG_ag,1.05,A,8456,Manchester City,Premier League,1
+37,3609937,2021-08-15,xG_for,1.78,A,8456,Manchester City,Premier League,1
+38,3609937,2021-08-15,xG_ag,1.78,H,8586,Tottenham Hotspur,Premier League,1
+39,3609937,2021-08-15,xG_for,1.05,H,8586,Tottenham Hotspur,Premier League,1
+40,3609940,2021-08-21,xG_ag,0.7,H,10252,Aston Villa,Premier League,2
+41,3609940,2021-08-21,xG_for,1.34,H,10252,Aston Villa,Premier League,2
+42,3609940,2021-08-21,xG_ag,1.34,A,10261,Newcastle United,Premier League,2
+43,3609940,2021-08-21,xG_for,0.7,A,10261,Newcastle United,Premier League,2
+44,3609941,2021-08-21,xG_ag,1.03,H,10204,Brighton & Hove Albion,Premier League,2
+45,3609941,2021-08-21,xG_for,1.34,H,10204,Brighton & Hove Albion,Premier League,2
+46,3609941,2021-08-21,xG_ag,1.34,A,9817,Watford,Premier League,2
+47,3609941,2021-08-21,xG_for,1.03,A,9817,Watford,Premier League,2
+48,3609942,2021-08-21,xG_ag,0.86,H,9826,Crystal Palace,Premier League,2
+49,3609942,2021-08-21,xG_for,0.52,H,9826,Crystal Palace,Premier League,2
+50,3609942,2021-08-21,xG_ag,0.52,A,9937,Brentford,Premier League,2
+51,3609942,2021-08-21,xG_for,0.86,A,9937,Brentford,Premier League,2
+52,3609943,2021-08-21,xG_ag,1.82,H,8463,Leeds United,Premier League,2
+53,3609943,2021-08-21,xG_for,1.25,H,8463,Leeds United,Premier League,2
+54,3609943,2021-08-21,xG_ag,1.25,A,8668,Everton,Premier League,2
+55,3609943,2021-08-21,xG_for,1.82,A,8668,Everton,Premier League,2
+56,3609944,2021-08-21,xG_ag,2.8,A,8191,Burnley,Premier League,2
+57,3609944,2021-08-21,xG_for,0.91,A,8191,Burnley,Premier League,2
+58,3609944,2021-08-21,xG_ag,0.91,H,8650,Liverpool,Premier League,2
+59,3609944,2021-08-21,xG_for,2.8,H,8650,Liverpool,Premier League,2
+60,3609945,2021-08-21,xG_ag,0.06,H,8456,Manchester City,Premier League,2
+61,3609945,2021-08-21,xG_for,2.65,H,8456,Manchester City,Premier League,2
+62,3609945,2021-08-21,xG_ag,2.65,A,9850,Norwich City,Premier League,2
+63,3609945,2021-08-21,xG_for,0.06,A,9850,Norwich City,Premier League,2
+64,3609939,2021-08-22,xG_ag,0.33,A,8455,Chelsea,Premier League,2
+65,3609939,2021-08-22,xG_for,3.12,A,8455,Chelsea,Premier League,2
+66,3609939,2021-08-22,xG_ag,3.12,H,9825,Arsenal,Premier League,2
+67,3609939,2021-08-22,xG_for,0.33,H,9825,Arsenal,Premier League,2
+68,3609946,2021-08-22,xG_ag,0.68,A,10260,Manchester United,Premier League,2
+69,3609946,2021-08-22,xG_for,1.86,A,10260,Manchester United,Premier League,2
+70,3609946,2021-08-22,xG_ag,1.86,H,8466,Southampton,Premier League,2
+71,3609946,2021-08-22,xG_for,0.68,H,8466,Southampton,Premier League,2
+72,3609948,2021-08-22,xG_ag,1.83,A,8586,Tottenham Hotspur,Premier League,2
+73,3609948,2021-08-22,xG_for,1.71,A,8586,Tottenham Hotspur,Premier League,2
+74,3609948,2021-08-22,xG_ag,1.71,H,8602,Wolverhampton Wanderers,Premier League,2
+75,3609948,2021-08-22,xG_for,1.83,H,8602,Wolverhampton Wanderers,Premier League,2
+76,3609947,2021-08-23,xG_ag,2.33,A,8197,Leicester City,Premier League,2
+77,3609947,2021-08-23,xG_for,0.59,A,8197,Leicester City,Premier League,2
+78,3609947,2021-08-23,xG_ag,0.59,H,8654,West Ham United,Premier League,2
+79,3609947,2021-08-23,xG_for,2.33,H,8654,West Ham United,Premier League,2
+80,3609949,2021-08-28,xG_ag,0.87,H,10252,Aston Villa,Premier League,3
+81,3609949,2021-08-28,xG_for,0.73,H,10252,Aston Villa,Premier League,3
+82,3609949,2021-08-28,xG_ag,0.73,A,9937,Brentford,Premier League,3
+83,3609949,2021-08-28,xG_for,0.87,A,9937,Brentford,Premier League,3
+84,3609950,2021-08-28,xG_ag,1.43,H,10204,Brighton & Hove Albion,Premier League,3
+85,3609950,2021-08-28,xG_for,0.79,H,10204,Brighton & Hove Albion,Premier League,3
+86,3609950,2021-08-28,xG_ag,0.79,A,8668,Everton,Premier League,3
+87,3609950,2021-08-28,xG_for,1.43,A,8668,Everton,Premier League,3
+88,3609952,2021-08-28,xG_ag,2.99,A,8455,Chelsea,Premier League,3
+89,3609952,2021-08-28,xG_for,0.64,A,8455,Chelsea,Premier League,3
+90,3609952,2021-08-28,xG_ag,0.64,H,8650,Liverpool,Premier League,3
+91,3609952,2021-08-28,xG_for,2.99,H,8650,Liverpool,Premier League,3
+92,3609953,2021-08-28,xG_ag,0.21,H,8456,Manchester City,Premier League,3
+93,3609953,2021-08-28,xG_for,4.02,H,8456,Manchester City,Premier League,3
+94,3609953,2021-08-28,xG_ag,4.02,A,9825,Arsenal,Premier League,3
+95,3609953,2021-08-28,xG_for,0.21,A,9825,Arsenal,Premier League,3
+96,3609954,2021-08-28,xG_ag,3.66,H,10261,Newcastle United,Premier League,3
+97,3609954,2021-08-28,xG_for,0.98,H,10261,Newcastle United,Premier League,3
+98,3609954,2021-08-28,xG_ag,0.98,A,8466,Southampton,Premier League,3
+99,3609954,2021-08-28,xG_for,3.66,A,8466,Southampton,Premier League,3
+100,3609955,2021-08-28,xG_ag,1.53,A,8197,Leicester City,Premier League,3
+101,3609955,2021-08-28,xG_for,1.46,A,8197,Leicester City,Premier League,3
+102,3609955,2021-08-28,xG_ag,1.46,H,9850,Norwich City,Premier League,3
+103,3609955,2021-08-28,xG_for,1.53,H,9850,Norwich City,Premier League,3
+104,3609957,2021-08-28,xG_ag,1.15,H,8654,West Ham United,Premier League,3
+105,3609957,2021-08-28,xG_for,1.34,H,8654,West Ham United,Premier League,3
+106,3609957,2021-08-28,xG_ag,1.34,A,9826,Crystal Palace,Premier League,3
+107,3609957,2021-08-28,xG_for,1.15,A,9826,Crystal Palace,Premier League,3
+108,3609951,2021-08-29,xG_ag,1.29,H,8191,Burnley,Premier League,3
+109,3609951,2021-08-29,xG_for,1.12,H,8191,Burnley,Premier League,3
+110,3609951,2021-08-29,xG_ag,1.12,A,8463,Leeds United,Premier League,3
+111,3609951,2021-08-29,xG_for,1.29,A,8463,Leeds United,Premier League,3
+112,3609956,2021-08-29,xG_ag,0.78,H,8586,Tottenham Hotspur,Premier League,3
+113,3609956,2021-08-29,xG_for,0.99,H,8586,Tottenham Hotspur,Premier League,3
+114,3609956,2021-08-29,xG_ag,0.99,A,9817,Watford,Premier League,3
+115,3609956,2021-08-29,xG_for,0.78,A,9817,Watford,Premier League,3
+116,3609958,2021-08-29,xG_ag,2.12,A,10260,Manchester United,Premier League,3
+117,3609958,2021-08-29,xG_for,0.64,A,10260,Manchester United,Premier League,3
+118,3609958,2021-08-29,xG_ag,0.64,H,8602,Wolverhampton Wanderers,Premier League,3
+119,3609958,2021-08-29,xG_for,2.12,H,8602,Wolverhampton Wanderers,Premier League,3
+120,3609959,2021-09-11,xG_ag,0.71,H,9825,Arsenal,Premier League,4
+121,3609959,2021-09-11,xG_for,2.77,H,9825,Arsenal,Premier League,4
+122,3609959,2021-09-11,xG_ag,2.77,A,9850,Norwich City,Premier League,4
+123,3609959,2021-09-11,xG_for,0.71,A,9850,Norwich City,Premier League,4
+124,3609960,2021-09-11,xG_ag,0.41,A,10204,Brighton & Hove Albion,Premier League,4
+125,3609960,2021-09-11,xG_for,0.28,A,10204,Brighton & Hove Albion,Premier League,4
+126,3609960,2021-09-11,xG_ag,0.28,H,9937,Brentford,Premier League,4
+127,3609960,2021-09-11,xG_for,0.41,H,9937,Brentford,Premier League,4
+128,3609961,2021-09-11,xG_ag,1.27,A,10252,Aston Villa,Premier League,4
+129,3609961,2021-09-11,xG_for,1.19,A,10252,Aston Villa,Premier League,4
+130,3609961,2021-09-11,xG_ag,1.19,H,8455,Chelsea,Premier League,4
+131,3609961,2021-09-11,xG_for,1.27,H,8455,Chelsea,Premier League,4
+132,3609962,2021-09-11,xG_ag,2.21,A,8586,Tottenham Hotspur,Premier League,4
+133,3609962,2021-09-11,xG_for,0.06,A,8586,Tottenham Hotspur,Premier League,4
+134,3609962,2021-09-11,xG_ag,0.06,H,9826,Crystal Palace,Premier League,4
+135,3609962,2021-09-11,xG_for,2.21,H,9826,Crystal Palace,Premier League,4
+136,3609965,2021-09-11,xG_ag,2.98,H,8197,Leicester City,Premier League,4
+137,3609965,2021-09-11,xG_for,0.66,H,8197,Leicester City,Premier League,4
+138,3609965,2021-09-11,xG_ag,0.66,A,8456,Manchester City,Premier League,4
+139,3609965,2021-09-11,xG_for,2.98,A,8456,Manchester City,Premier League,4
+140,3609966,2021-09-11,xG_ag,0.42,H,10260,Manchester United,Premier League,4
+141,3609966,2021-09-11,xG_for,2.55,H,10260,Manchester United,Premier League,4
+142,3609966,2021-09-11,xG_ag,2.55,A,10261,Newcastle United,Premier League,4
+143,3609966,2021-09-11,xG_for,0.42,A,10261,Newcastle United,Premier League,4
+144,3609967,2021-09-11,xG_ag,0.72,H,8466,Southampton,Premier League,4
+145,3609967,2021-09-11,xG_for,0.72,H,8466,Southampton,Premier League,4
+146,3609967,2021-09-11,xG_ag,0.72,A,8654,West Ham United,Premier League,4
+147,3609967,2021-09-11,xG_for,0.72,A,8654,West Ham United,Premier League,4
+148,3609968,2021-09-11,xG_ag,0.22,A,8602,Wolverhampton Wanderers,Premier League,4
+149,3609968,2021-09-11,xG_for,2.4,A,8602,Wolverhampton Wanderers,Premier League,4
+150,3609968,2021-09-11,xG_ag,2.4,H,9817,Watford,Premier League,4
+151,3609968,2021-09-11,xG_for,0.22,H,9817,Watford,Premier League,4
+152,3609964,2021-09-12,xG_ag,4.54,H,8463,Leeds United,Premier League,4
+153,3609964,2021-09-12,xG_for,1.23,H,8463,Leeds United,Premier League,4
+154,3609964,2021-09-12,xG_ag,1.23,A,8650,Liverpool,Premier League,4
+155,3609964,2021-09-12,xG_for,4.54,A,8650,Liverpool,Premier League,4
+156,3609963,2021-09-13,xG_ag,1.45,A,8191,Burnley,Premier League,4
+157,3609963,2021-09-13,xG_for,1.02,A,8191,Burnley,Premier League,4
+158,3609963,2021-09-13,xG_ag,1.02,H,8668,Everton,Premier League,4
+159,3609963,2021-09-13,xG_for,1.45,H,8668,Everton,Premier League,4
+160,3609974,2021-09-17,xG_ag,1.63,H,10261,Newcastle United,Premier League,5
+161,3609974,2021-09-17,xG_for,1.4,H,10261,Newcastle United,Premier League,5
+162,3609974,2021-09-17,xG_ag,1.4,A,8463,Leeds United,Premier League,5
+163,3609974,2021-09-17,xG_for,1.63,A,8463,Leeds United,Premier League,5
+164,3609969,2021-09-18,xG_ag,0.75,H,10252,Aston Villa,Premier League,5
+165,3609969,2021-09-18,xG_for,0.85,H,10252,Aston Villa,Premier League,5
+166,3609969,2021-09-18,xG_ag,0.85,A,8668,Everton,Premier League,5
+167,3609969,2021-09-18,xG_for,0.75,A,8668,Everton,Premier League,5
+168,3609971,2021-09-18,xG_ag,1.06,H,8191,Burnley,Premier League,5
+169,3609971,2021-09-18,xG_for,1.02,H,8191,Burnley,Premier League,5
+170,3609971,2021-09-18,xG_ag,1.02,A,9825,Arsenal,Premier League,5
+171,3609971,2021-09-18,xG_for,1.06,A,9825,Arsenal,Premier League,5
+172,3609972,2021-09-18,xG_ag,0.6,H,8650,Liverpool,Premier League,5
+173,3609972,2021-09-18,xG_for,3.09,H,8650,Liverpool,Premier League,5
+174,3609972,2021-09-18,xG_ag,3.09,A,9826,Crystal Palace,Premier League,5
+175,3609972,2021-09-18,xG_for,0.6,A,9826,Crystal Palace,Premier League,5
+176,3609973,2021-09-18,xG_ag,0.42,H,8456,Manchester City,Premier League,5
+177,3609973,2021-09-18,xG_for,1.03,H,8456,Manchester City,Premier League,5
+178,3609973,2021-09-18,xG_ag,1.03,A,8466,Southampton,Premier League,5
+179,3609973,2021-09-18,xG_for,0.42,A,8466,Southampton,Premier League,5
+180,3609975,2021-09-18,xG_ag,1.06,A,9817,Watford,Premier League,5
+181,3609975,2021-09-18,xG_for,2.42,A,9817,Watford,Premier League,5
+182,3609975,2021-09-18,xG_ag,2.42,H,9850,Norwich City,Premier League,5
+183,3609975,2021-09-18,xG_for,1.06,H,9850,Norwich City,Premier League,5
+184,3609978,2021-09-18,xG_ag,2.47,H,8602,Wolverhampton Wanderers,Premier League,5
+185,3609978,2021-09-18,xG_for,0.63,H,8602,Wolverhampton Wanderers,Premier League,5
+186,3609978,2021-09-18,xG_ag,0.63,A,9937,Brentford,Premier League,5
+187,3609978,2021-09-18,xG_for,2.47,A,9937,Brentford,Premier League,5
+188,3609970,2021-09-19,xG_ag,1.49,H,10204,Brighton & Hove Albion,Premier League,5
+189,3609970,2021-09-19,xG_for,1.72,H,10204,Brighton & Hove Albion,Premier League,5
+190,3609970,2021-09-19,xG_ag,1.72,A,8197,Leicester City,Premier League,5
+191,3609970,2021-09-19,xG_for,1.49,A,8197,Leicester City,Premier League,5
+192,3609976,2021-09-19,xG_ag,0.51,A,8455,Chelsea,Premier League,5
+193,3609976,2021-09-19,xG_for,2.2,A,8455,Chelsea,Premier League,5
+194,3609976,2021-09-19,xG_ag,2.2,H,8586,Tottenham Hotspur,Premier League,5
+195,3609976,2021-09-19,xG_for,0.51,H,8586,Tottenham Hotspur,Premier League,5
+196,3609977,2021-09-19,xG_ag,1.6,A,10260,Manchester United,Premier League,5
+197,3609977,2021-09-19,xG_for,2.07,A,10260,Manchester United,Premier League,5
+198,3609977,2021-09-19,xG_ag,2.07,H,8654,West Ham United,Premier League,5
+199,3609977,2021-09-19,xG_for,1.6,H,8654,West Ham United,Premier League,5
+200,3609980,2021-09-25,xG_ag,2.24,A,8650,Liverpool,Premier League,6
+201,3609980,2021-09-25,xG_for,2.84,A,8650,Liverpool,Premier League,6
+202,3609980,2021-09-25,xG_ag,2.84,H,9937,Brentford,Premier League,6
+203,3609980,2021-09-25,xG_for,2.24,H,9937,Brentford,Premier League,6
+204,3609981,2021-09-25,xG_ag,1.69,H,8455,Chelsea,Premier League,6
+205,3609981,2021-09-25,xG_for,0.24,H,8455,Chelsea,Premier League,6
+206,3609981,2021-09-25,xG_ag,0.24,A,8456,Manchester City,Premier League,6
+207,3609981,2021-09-25,xG_for,1.69,A,8456,Manchester City,Premier League,6
+208,3609983,2021-09-25,xG_ag,0.49,H,8668,Everton,Premier League,6
+209,3609983,2021-09-25,xG_for,1.98,H,8668,Everton,Premier League,6
+210,3609983,2021-09-25,xG_ag,1.98,A,9850,Norwich City,Premier League,6
+211,3609983,2021-09-25,xG_for,0.49,A,9850,Norwich City,Premier League,6
+212,3609984,2021-09-25,xG_ag,1.65,H,8463,Leeds United,Premier League,6
+213,3609984,2021-09-25,xG_for,1.22,H,8463,Leeds United,Premier League,6
+214,3609984,2021-09-25,xG_ag,1.22,A,8654,West Ham United,Premier League,6
+215,3609984,2021-09-25,xG_for,1.65,A,8654,West Ham United,Premier League,6
+216,3609985,2021-09-25,xG_ag,2.36,A,8191,Burnley,Premier League,6
+217,3609985,2021-09-25,xG_for,0.48,A,8191,Burnley,Premier League,6
+218,3609985,2021-09-25,xG_ag,0.48,H,8197,Leicester City,Premier League,6
+219,3609985,2021-09-25,xG_for,2.36,H,8197,Leicester City,Premier League,6
+220,3609986,2021-09-25,xG_ag,2.21,A,10252,Aston Villa,Premier League,6
+221,3609986,2021-09-25,xG_for,1.04,A,10252,Aston Villa,Premier League,6
+222,3609986,2021-09-25,xG_ag,1.04,H,10260,Manchester United,Premier League,6
+223,3609986,2021-09-25,xG_for,2.21,H,10260,Manchester United,Premier League,6
+224,3609988,2021-09-25,xG_ag,1.15,A,10261,Newcastle United,Premier League,6
+225,3609988,2021-09-25,xG_for,1.9,A,10261,Newcastle United,Premier League,6
+226,3609988,2021-09-25,xG_ag,1.9,H,9817,Watford,Premier League,6
+227,3609988,2021-09-25,xG_for,1.15,H,9817,Watford,Premier League,6
+228,3609979,2021-09-26,xG_ag,1.08,A,8586,Tottenham Hotspur,Premier League,6
+229,3609979,2021-09-26,xG_for,1.02,A,8586,Tottenham Hotspur,Premier League,6
+230,3609979,2021-09-26,xG_ag,1.02,H,9825,Arsenal,Premier League,6
+231,3609979,2021-09-26,xG_for,1.08,H,9825,Arsenal,Premier League,6
+232,3609987,2021-09-26,xG_ag,1.01,H,8466,Southampton,Premier League,6
+233,3609987,2021-09-26,xG_for,1.08,H,8466,Southampton,Premier League,6
+234,3609987,2021-09-26,xG_ag,1.08,A,8602,Wolverhampton Wanderers,Premier League,6
+235,3609987,2021-09-26,xG_for,1.01,A,8602,Wolverhampton Wanderers,Premier League,6
+236,3609982,2021-09-27,xG_ag,1.43,A,10204,Brighton & Hove Albion,Premier League,6
+237,3609982,2021-09-27,xG_for,0.76,A,10204,Brighton & Hove Albion,Premier League,6
+238,3609982,2021-09-27,xG_ag,0.76,H,9826,Crystal Palace,Premier League,6
+239,3609982,2021-09-27,xG_for,1.43,H,9826,Crystal Palace,Premier League,6
+240,3609989,2021-10-02,xG_ag,0.43,H,10204,Brighton & Hove Albion,Premier League,7
+241,3609989,2021-10-02,xG_for,1.09,H,10204,Brighton & Hove Albion,Premier League,7
+242,3609989,2021-10-02,xG_ag,1.09,A,9825,Arsenal,Premier League,7
+243,3609989,2021-10-02,xG_for,0.43,A,9825,Arsenal,Premier League,7
+244,3609990,2021-10-02,xG_ag,0.53,H,8191,Burnley,Premier League,7
+245,3609990,2021-10-02,xG_for,1.18,H,8191,Burnley,Premier League,7
+246,3609990,2021-10-02,xG_ag,1.18,A,9850,Norwich City,Premier League,7
+247,3609990,2021-10-02,xG_for,0.53,A,9850,Norwich City,Premier League,7
+248,3609991,2021-10-02,xG_ag,1.35,H,8455,Chelsea,Premier League,7
+249,3609991,2021-10-02,xG_for,3.34,H,8455,Chelsea,Premier League,7
+250,3609991,2021-10-02,xG_ag,3.34,A,8466,Southampton,Premier League,7
+251,3609991,2021-10-02,xG_for,1.35,A,8466,Southampton,Premier League,7
+252,3609993,2021-10-02,xG_ag,0.21,H,8463,Leeds United,Premier League,7
+253,3609993,2021-10-02,xG_for,1.35,H,8463,Leeds United,Premier League,7
+254,3609993,2021-10-02,xG_ag,1.35,A,9817,Watford,Premier League,7
+255,3609993,2021-10-02,xG_for,0.21,A,9817,Watford,Premier League,7
+256,3609995,2021-10-02,xG_ag,1.27,H,10260,Manchester United,Premier League,7
+257,3609995,2021-10-02,xG_for,0.98,H,10260,Manchester United,Premier League,7
+258,3609995,2021-10-02,xG_ag,0.98,A,8668,Everton,Premier League,7
+259,3609995,2021-10-02,xG_for,1.27,A,8668,Everton,Premier League,7
+260,3609998,2021-10-02,xG_ag,1.02,A,10261,Newcastle United,Premier League,7
+261,3609998,2021-10-02,xG_for,0.64,A,10261,Newcastle United,Premier League,7
+262,3609998,2021-10-02,xG_ag,0.64,H,8602,Wolverhampton Wanderers,Premier League,7
+263,3609998,2021-10-02,xG_for,1.02,H,8602,Wolverhampton Wanderers,Premier League,7
+264,3609992,2021-10-03,xG_ag,1.53,A,8197,Leicester City,Premier League,7
+265,3609992,2021-10-03,xG_for,1.19,A,8197,Leicester City,Premier League,7
+266,3609992,2021-10-03,xG_ag,1.19,H,9826,Crystal Palace,Premier League,7
+267,3609992,2021-10-03,xG_for,1.53,H,9826,Crystal Palace,Premier League,7
+268,3609994,2021-10-03,xG_ag,0.9,A,8456,Manchester City,Premier League,7
+269,3609994,2021-10-03,xG_for,1.24,A,8456,Manchester City,Premier League,7
+270,3609994,2021-10-03,xG_ag,1.24,H,8650,Liverpool,Premier League,7
+271,3609994,2021-10-03,xG_for,0.9,H,8650,Liverpool,Premier League,7
+272,3609996,2021-10-03,xG_ag,1.29,A,10252,Aston Villa,Premier League,7
+273,3609996,2021-10-03,xG_for,1.21,A,10252,Aston Villa,Premier League,7
+274,3609996,2021-10-03,xG_ag,1.21,H,8586,Tottenham Hotspur,Premier League,7
+275,3609996,2021-10-03,xG_for,1.29,H,8586,Tottenham Hotspur,Premier League,7
+276,3609997,2021-10-03,xG_ag,1.25,H,8654,West Ham United,Premier League,7
+277,3609997,2021-10-03,xG_for,1.56,H,8654,West Ham United,Premier League,7
+278,3609997,2021-10-03,xG_ag,1.56,A,9937,Brentford,Premier League,7
+279,3609997,2021-10-03,xG_for,1.25,A,9937,Brentford,Premier League,7
+280,3610000,2021-10-16,xG_ag,2.12,H,10252,Aston Villa,Premier League,8
+281,3610000,2021-10-16,xG_for,1.01,H,10252,Aston Villa,Premier League,8
+282,3610000,2021-10-16,xG_ag,1.01,A,8602,Wolverhampton Wanderers,Premier League,8
+283,3610000,2021-10-16,xG_for,2.12,A,8602,Wolverhampton Wanderers,Premier League,8
+284,3610001,2021-10-16,xG_ag,1.54,A,8455,Chelsea,Premier League,8
+285,3610001,2021-10-16,xG_for,0.33,A,8455,Chelsea,Premier League,8
+286,3610001,2021-10-16,xG_ag,0.33,H,9937,Brentford,Premier League,8
+287,3610001,2021-10-16,xG_for,1.54,H,9937,Brentford,Premier League,8
+288,3610003,2021-10-16,xG_ag,2.54,A,10260,Manchester United,Premier League,8
+289,3610003,2021-10-16,xG_for,1.16,A,10260,Manchester United,Premier League,8
+290,3610003,2021-10-16,xG_ag,1.16,H,8197,Leicester City,Premier League,8
+291,3610003,2021-10-16,xG_for,2.54,H,8197,Leicester City,Premier League,8
+292,3610004,2021-10-16,xG_ag,2.14,A,8191,Burnley,Premier League,8
+293,3610004,2021-10-16,xG_for,0.91,A,8191,Burnley,Premier League,8
+294,3610004,2021-10-16,xG_ag,0.91,H,8456,Manchester City,Premier League,8
+295,3610004,2021-10-16,xG_for,2.14,H,8456,Manchester City,Premier League,8
+296,3610006,2021-10-16,xG_ag,1.62,A,10204,Brighton & Hove Albion,Premier League,8
+297,3610006,2021-10-16,xG_for,0.79,A,10204,Brighton & Hove Albion,Premier League,8
+298,3610006,2021-10-16,xG_ag,0.79,H,9850,Norwich City,Premier League,8
+299,3610006,2021-10-16,xG_for,1.62,H,9850,Norwich City,Premier League,8
+300,3610007,2021-10-16,xG_ag,1.89,A,8463,Leeds United,Premier League,8
+301,3610007,2021-10-16,xG_for,0.18,A,8463,Leeds United,Premier League,8
+302,3610007,2021-10-16,xG_ag,0.18,H,8466,Southampton,Premier League,8
+303,3610007,2021-10-16,xG_for,1.89,H,8466,Southampton,Premier League,8
+304,3610008,2021-10-16,xG_ag,0.46,A,8650,Liverpool,Premier League,8
+305,3610008,2021-10-16,xG_for,3.29,A,8650,Liverpool,Premier League,8
+306,3610008,2021-10-16,xG_ag,3.29,H,9817,Watford,Premier League,8
+307,3610008,2021-10-16,xG_for,0.46,H,9817,Watford,Premier League,8
+308,3610002,2021-10-17,xG_ag,0.9,A,8654,West Ham United,Premier League,8
+309,3610002,2021-10-17,xG_for,1.29,A,8654,West Ham United,Premier League,8
+310,3610002,2021-10-17,xG_ag,1.29,H,8668,Everton,Premier League,8
+311,3610002,2021-10-17,xG_for,0.9,H,8668,Everton,Premier League,8
+312,3610005,2021-10-17,xG_ag,1.69,H,10261,Newcastle United,Premier League,8
+313,3610005,2021-10-17,xG_for,0.39,H,10261,Newcastle United,Premier League,8
+314,3610005,2021-10-17,xG_ag,0.39,A,8586,Tottenham Hotspur,Premier League,8
+315,3610005,2021-10-17,xG_for,1.69,A,8586,Tottenham Hotspur,Premier League,8
+316,3609999,2021-10-18,xG_ag,0.72,H,9825,Arsenal,Premier League,8
+317,3609999,2021-10-18,xG_for,1.7,H,9825,Arsenal,Premier League,8
+318,3609999,2021-10-18,xG_ag,1.7,A,9826,Crystal Palace,Premier League,8
+319,3609999,2021-10-18,xG_for,0.72,A,9826,Crystal Palace,Premier League,8
+320,3610009,2021-10-22,xG_ag,2.72,A,10252,Aston Villa,Premier League,9
+321,3610009,2021-10-22,xG_for,1.44,A,10252,Aston Villa,Premier League,9
+322,3610009,2021-10-22,xG_ag,1.44,H,9825,Arsenal,Premier League,9
+323,3610009,2021-10-22,xG_for,2.72,H,9825,Arsenal,Premier League,9
+324,3610011,2021-10-23,xG_ag,4.23,H,10204,Brighton & Hove Albion,Premier League,9
+325,3610011,2021-10-23,xG_for,1.3,H,10204,Brighton & Hove Albion,Premier League,9
+326,3610011,2021-10-23,xG_ag,1.3,A,8456,Manchester City,Premier League,9
+327,3610011,2021-10-23,xG_for,4.23,A,8456,Manchester City,Premier League,9
+328,3610012,2021-10-23,xG_ag,0.11,H,8455,Chelsea,Premier League,9
+329,3610012,2021-10-23,xG_for,3.44,H,8455,Chelsea,Premier League,9
+330,3610012,2021-10-23,xG_ag,3.44,A,9850,Norwich City,Premier League,9
+331,3610012,2021-10-23,xG_for,0.11,A,9850,Norwich City,Premier League,9
+332,3610013,2021-10-23,xG_ag,1.86,A,10261,Newcastle United,Premier League,9
+333,3610013,2021-10-23,xG_for,0.35,A,10261,Newcastle United,Premier League,9
+334,3610013,2021-10-23,xG_ag,0.35,H,9826,Crystal Palace,Premier League,9
+335,3610013,2021-10-23,xG_for,1.86,H,9826,Crystal Palace,Premier League,9
+336,3610014,2021-10-23,xG_ag,3.82,H,8668,Everton,Premier League,9
+337,3610014,2021-10-23,xG_for,1.53,H,8668,Everton,Premier League,9
+338,3610014,2021-10-23,xG_ag,1.53,A,9817,Watford,Premier League,9
+339,3610014,2021-10-23,xG_for,3.82,A,9817,Watford,Premier League,9
+340,3610015,2021-10-23,xG_ag,0.91,H,8463,Leeds United,Premier League,9
+341,3610015,2021-10-23,xG_for,1.65,H,8463,Leeds United,Premier League,9
+342,3610015,2021-10-23,xG_ag,1.65,A,8602,Wolverhampton Wanderers,Premier League,9
+343,3610015,2021-10-23,xG_for,0.91,A,8602,Wolverhampton Wanderers,Premier League,9
+344,3610017,2021-10-23,xG_ag,1.62,A,8191,Burnley,Premier League,9
+345,3610017,2021-10-23,xG_for,0.69,A,8191,Burnley,Premier League,9
+346,3610017,2021-10-23,xG_ag,0.69,H,8466,Southampton,Premier League,9
+347,3610017,2021-10-23,xG_for,1.62,H,8466,Southampton,Premier League,9
+348,3610010,2021-10-24,xG_ag,1.03,A,8197,Leicester City,Premier League,9
+349,3610010,2021-10-24,xG_for,1.5,A,8197,Leicester City,Premier League,9
+350,3610010,2021-10-24,xG_ag,1.5,H,9937,Brentford,Premier League,9
+351,3610010,2021-10-24,xG_for,1.03,H,9937,Brentford,Premier League,9
+352,3610016,2021-10-24,xG_ag,3.42,H,10260,Manchester United,Premier League,9
+353,3610016,2021-10-24,xG_for,1.57,H,10260,Manchester United,Premier League,9
+354,3610016,2021-10-24,xG_ag,1.57,A,8650,Liverpool,Premier League,9
+355,3610016,2021-10-24,xG_for,3.42,A,8650,Liverpool,Premier League,9
+356,3610018,2021-10-24,xG_ag,1.27,A,8586,Tottenham Hotspur,Premier League,9
+357,3610018,2021-10-24,xG_for,0.7,A,8586,Tottenham Hotspur,Premier League,9
+358,3610018,2021-10-24,xG_ag,0.7,H,8654,West Ham United,Premier League,9
+359,3610018,2021-10-24,xG_for,1.27,H,8654,West Ham United,Premier League,9
+360,3610020,2021-10-30,xG_ag,0.85,H,8191,Burnley,Premier League,10
+361,3610020,2021-10-30,xG_for,2.7,H,8191,Burnley,Premier League,10
+362,3610020,2021-10-30,xG_ag,2.7,A,9937,Brentford,Premier League,10
+363,3610020,2021-10-30,xG_for,0.85,A,9937,Brentford,Premier League,10
+364,3610021,2021-10-30,xG_ag,0.71,H,8197,Leicester City,Premier League,10
+365,3610021,2021-10-30,xG_for,1.27,H,8197,Leicester City,Premier League,10
+366,3610021,2021-10-30,xG_ag,1.27,A,9825,Arsenal,Premier League,10
+367,3610021,2021-10-30,xG_for,0.71,A,9825,Arsenal,Premier League,10
+368,3610022,2021-10-30,xG_ag,1.46,A,10204,Brighton & Hove Albion,Premier League,10
+369,3610022,2021-10-30,xG_for,1.01,A,10204,Brighton & Hove Albion,Premier League,10
+370,3610022,2021-10-30,xG_ag,1.01,H,8650,Liverpool,Premier League,10
+371,3610022,2021-10-30,xG_for,1.46,H,8650,Liverpool,Premier League,10
+372,3610023,2021-10-30,xG_ag,0.67,H,8456,Manchester City,Premier League,10
+373,3610023,2021-10-30,xG_for,0.71,H,8456,Manchester City,Premier League,10
+374,3610023,2021-10-30,xG_ag,0.71,A,9826,Crystal Palace,Premier League,10
+375,3610023,2021-10-30,xG_for,0.67,A,9826,Crystal Palace,Premier League,10
+376,3610024,2021-10-30,xG_ag,2.35,H,10261,Newcastle United,Premier League,10
+377,3610024,2021-10-30,xG_for,0.22,H,10261,Newcastle United,Premier League,10
+378,3610024,2021-10-30,xG_ag,0.22,A,8455,Chelsea,Premier League,10
+379,3610024,2021-10-30,xG_for,2.35,A,8455,Chelsea,Premier League,10
+380,3610026,2021-10-30,xG_ag,1.03,A,10260,Manchester United,Premier League,10
+381,3610026,2021-10-30,xG_for,1.5,A,10260,Manchester United,Premier League,10
+382,3610026,2021-10-30,xG_ag,1.5,H,8586,Tottenham Hotspur,Premier League,10
+383,3610026,2021-10-30,xG_for,1.03,H,8586,Tottenham Hotspur,Premier League,10
+384,3610027,2021-10-30,xG_ag,1.04,A,8466,Southampton,Premier League,10
+385,3610027,2021-10-30,xG_for,1.76,A,8466,Southampton,Premier League,10
+386,3610027,2021-10-30,xG_ag,1.76,H,9817,Watford,Premier League,10
+387,3610027,2021-10-30,xG_for,1.04,H,9817,Watford,Premier League,10
+388,3610019,2021-10-31,xG_ag,2.36,H,10252,Aston Villa,Premier League,10
+389,3610019,2021-10-31,xG_for,0.68,H,10252,Aston Villa,Premier League,10
+390,3610019,2021-10-31,xG_ag,0.68,A,8654,West Ham United,Premier League,10
+391,3610019,2021-10-31,xG_for,2.36,A,8654,West Ham United,Premier League,10
+392,3610025,2021-10-31,xG_ag,0.84,A,8463,Leeds United,Premier League,10
+393,3610025,2021-10-31,xG_for,0.74,A,8463,Leeds United,Premier League,10
+394,3610025,2021-10-31,xG_ag,0.74,H,9850,Norwich City,Premier League,10
+395,3610025,2021-10-31,xG_for,0.84,H,9850,Norwich City,Premier League,10
+396,3610028,2021-11-01,xG_ag,1.48,H,8602,Wolverhampton Wanderers,Premier League,10
+397,3610028,2021-11-01,xG_for,1.66,H,8602,Wolverhampton Wanderers,Premier League,10
+398,3610028,2021-11-01,xG_ag,1.66,A,8668,Everton,Premier League,10
+399,3610028,2021-11-01,xG_for,1.48,A,8668,Everton,Premier League,10
+400,3610037,2021-11-05,xG_ag,0.62,A,10252,Aston Villa,Premier League,11
+401,3610037,2021-11-05,xG_for,0.86,A,10252,Aston Villa,Premier League,11
+402,3610037,2021-11-05,xG_ag,0.86,H,8466,Southampton,Premier League,11
+403,3610037,2021-11-05,xG_for,0.62,H,8466,Southampton,Premier League,11
+404,3610030,2021-11-06,xG_ag,2.8,A,9850,Norwich City,Premier League,11
+405,3610030,2021-11-06,xG_for,1.22,A,9850,Norwich City,Premier League,11
+406,3610030,2021-11-06,xG_ag,1.22,H,9937,Brentford,Premier League,11
+407,3610030,2021-11-06,xG_for,2.8,H,9937,Brentford,Premier League,11
+408,3610031,2021-11-06,xG_ag,0.29,H,10204,Brighton & Hove Albion,Premier League,11
+409,3610031,2021-11-06,xG_for,1.49,H,10204,Brighton & Hove Albion,Premier League,11
+410,3610031,2021-11-06,xG_ag,1.49,A,10261,Newcastle United,Premier League,11
+411,3610031,2021-11-06,xG_for,0.29,A,10261,Newcastle United,Premier League,11
+412,3610032,2021-11-06,xG_ag,1.83,A,8191,Burnley,Premier League,11
+413,3610032,2021-11-06,xG_for,0.65,A,8191,Burnley,Premier League,11
+414,3610032,2021-11-06,xG_ag,0.65,H,8455,Chelsea,Premier League,11
+415,3610032,2021-11-06,xG_for,1.83,H,8455,Chelsea,Premier League,11
+416,3610033,2021-11-06,xG_ag,1.94,A,8602,Wolverhampton Wanderers,Premier League,11
+417,3610033,2021-11-06,xG_for,0.3,A,8602,Wolverhampton Wanderers,Premier League,11
+418,3610033,2021-11-06,xG_ag,0.3,H,9826,Crystal Palace,Premier League,11
+419,3610033,2021-11-06,xG_for,1.94,H,9826,Crystal Palace,Premier League,11
+420,3610036,2021-11-06,xG_ag,1.66,H,10260,Manchester United,Premier League,11
+421,3610036,2021-11-06,xG_for,0.89,H,10260,Manchester United,Premier League,11
+422,3610036,2021-11-06,xG_ag,0.89,A,8456,Manchester City,Premier League,11
+423,3610036,2021-11-06,xG_for,1.66,A,8456,Manchester City,Premier League,11
+424,3610029,2021-11-07,xG_ag,1.64,A,9817,Watford,Premier League,11
+425,3610029,2021-11-07,xG_for,0.5,A,9817,Watford,Premier League,11
+426,3610029,2021-11-07,xG_ag,0.5,H,9825,Arsenal,Premier League,11
+427,3610029,2021-11-07,xG_for,1.64,H,9825,Arsenal,Premier League,11
+428,3610034,2021-11-07,xG_ag,0.6,A,8586,Tottenham Hotspur,Premier League,11
+429,3610034,2021-11-07,xG_for,0.72,A,8586,Tottenham Hotspur,Premier League,11
+430,3610034,2021-11-07,xG_ag,0.72,H,8668,Everton,Premier League,11
+431,3610034,2021-11-07,xG_for,0.6,H,8668,Everton,Premier League,11
+432,3610035,2021-11-07,xG_ag,1.38,A,8197,Leicester City,Premier League,11
+433,3610035,2021-11-07,xG_for,0.73,A,8197,Leicester City,Premier League,11
+434,3610035,2021-11-07,xG_ag,0.73,H,8463,Leeds United,Premier League,11
+435,3610035,2021-11-07,xG_for,1.38,H,8463,Leeds United,Premier League,11
+436,3610038,2021-11-07,xG_ag,1.02,A,8650,Liverpool,Premier League,11
+437,3610038,2021-11-07,xG_for,1.23,A,8650,Liverpool,Premier League,11
+438,3610038,2021-11-07,xG_ag,1.23,H,8654,West Ham United,Premier League,11
+439,3610038,2021-11-07,xG_for,1.02,H,8654,West Ham United,Premier League,11
+440,3610039,2021-11-20,xG_ag,0.73,A,10204,Brighton & Hove Albion,Premier League,12
+441,3610039,2021-11-20,xG_for,0.41,A,10204,Brighton & Hove Albion,Premier League,12
+442,3610039,2021-11-20,xG_ag,0.41,H,10252,Aston Villa,Premier League,12
+443,3610039,2021-11-20,xG_for,0.73,H,10252,Aston Villa,Premier League,12
+444,3610040,2021-11-20,xG_ag,2.3,H,8191,Burnley,Premier League,12
+445,3610040,2021-11-20,xG_for,1.49,H,8191,Burnley,Premier League,12
+446,3610040,2021-11-20,xG_ag,1.49,A,9826,Crystal Palace,Premier League,12
+447,3610040,2021-11-20,xG_for,2.3,A,9826,Crystal Palace,Premier League,12
+448,3610041,2021-11-20,xG_ag,2.02,H,8197,Leicester City,Premier League,12
+449,3610041,2021-11-20,xG_for,0.36,H,8197,Leicester City,Premier League,12
+450,3610041,2021-11-20,xG_ag,0.36,A,8455,Chelsea,Premier League,12
+451,3610041,2021-11-20,xG_for,2.02,A,8455,Chelsea,Premier League,12
+452,3610042,2021-11-20,xG_ag,0.39,H,8650,Liverpool,Premier League,12
+453,3610042,2021-11-20,xG_for,4.33,H,8650,Liverpool,Premier League,12
+454,3610042,2021-11-20,xG_ag,4.33,A,9825,Arsenal,Premier League,12
+455,3610042,2021-11-20,xG_for,0.39,A,9825,Arsenal,Premier League,12
+456,3610044,2021-11-20,xG_ag,0.85,H,10261,Newcastle United,Premier League,12
+457,3610044,2021-11-20,xG_for,1.53,H,10261,Newcastle United,Premier League,12
+458,3610044,2021-11-20,xG_ag,1.53,A,9937,Brentford,Premier League,12
+459,3610044,2021-11-20,xG_for,0.85,A,9937,Brentford,Premier League,12
+460,3610045,2021-11-20,xG_ag,0.54,A,8466,Southampton,Premier League,12
+461,3610045,2021-11-20,xG_for,0.99,A,8466,Southampton,Premier League,12
+462,3610045,2021-11-20,xG_ag,0.99,H,9850,Norwich City,Premier League,12
+463,3610045,2021-11-20,xG_for,0.54,H,9850,Norwich City,Premier League,12
+464,3610047,2021-11-20,xG_ag,2.8,A,10260,Manchester United,Premier League,12
+465,3610047,2021-11-20,xG_for,1.41,A,10260,Manchester United,Premier League,12
+466,3610047,2021-11-20,xG_ag,1.41,H,9817,Watford,Premier League,12
+467,3610047,2021-11-20,xG_for,2.8,H,9817,Watford,Premier League,12
+468,3610048,2021-11-20,xG_ag,0.4,H,8602,Wolverhampton Wanderers,Premier League,12
+469,3610048,2021-11-20,xG_for,1.42,H,8602,Wolverhampton Wanderers,Premier League,12
+470,3610048,2021-11-20,xG_ag,1.42,A,8654,West Ham United,Premier League,12
+471,3610048,2021-11-20,xG_for,0.4,A,8654,West Ham United,Premier League,12
+472,3610043,2021-11-21,xG_ag,0.21,H,8456,Manchester City,Premier League,12
+473,3610043,2021-11-21,xG_for,2.52,H,8456,Manchester City,Premier League,12
+474,3610043,2021-11-21,xG_ag,2.52,A,8668,Everton,Premier League,12
+475,3610043,2021-11-21,xG_for,0.21,A,8668,Everton,Premier League,12
+476,3610046,2021-11-21,xG_ag,2.19,A,8463,Leeds United,Premier League,12
+477,3610046,2021-11-21,xG_for,1.46,A,8463,Leeds United,Premier League,12
+478,3610046,2021-11-21,xG_ag,1.46,H,8586,Tottenham Hotspur,Premier League,12
+479,3610046,2021-11-21,xG_for,2.19,H,8586,Tottenham Hotspur,Premier League,12
+480,3610049,2021-11-27,xG_ag,2.52,A,10261,Newcastle United,Premier League,13
+481,3610049,2021-11-27,xG_for,0.25,A,10261,Newcastle United,Premier League,13
+482,3610049,2021-11-27,xG_ag,0.25,H,9825,Arsenal,Premier League,13
+483,3610049,2021-11-27,xG_for,2.52,H,9825,Arsenal,Premier League,13
+484,3610051,2021-11-27,xG_ag,0.66,H,10204,Brighton & Hove Albion,Premier League,13
+485,3610051,2021-11-27,xG_for,2.59,H,10204,Brighton & Hove Albion,Premier League,13
+486,3610051,2021-11-27,xG_ag,2.59,A,8463,Leeds United,Premier League,13
+487,3610051,2021-11-27,xG_for,0.66,A,8463,Leeds United,Premier League,13
+488,3610054,2021-11-27,xG_ag,0.96,A,10252,Aston Villa,Premier League,13
+489,3610054,2021-11-27,xG_for,0.46,A,10252,Aston Villa,Premier League,13
+490,3610054,2021-11-27,xG_ag,0.46,H,9826,Crystal Palace,Premier League,13
+491,3610054,2021-11-27,xG_for,0.96,H,9826,Crystal Palace,Premier League,13
+492,3610056,2021-11-27,xG_ag,2.95,A,8466,Southampton,Premier League,13
+493,3610056,2021-11-27,xG_for,1.06,A,8466,Southampton,Premier League,13
+494,3610056,2021-11-27,xG_ag,1.06,H,8650,Liverpool,Premier League,13
+495,3610056,2021-11-27,xG_for,2.95,H,8650,Liverpool,Premier League,13
+496,3610058,2021-11-27,xG_ag,1.63,A,8602,Wolverhampton Wanderers,Premier League,13
+497,3610058,2021-11-27,xG_for,0.27,A,8602,Wolverhampton Wanderers,Premier League,13
+498,3610058,2021-11-27,xG_ag,0.27,H,9850,Norwich City,Premier League,13
+499,3610058,2021-11-27,xG_for,1.63,H,9850,Norwich City,Premier League,13
+500,3610050,2021-11-28,xG_ag,1.23,A,8668,Everton,Premier League,13
+501,3610050,2021-11-28,xG_for,1.01,A,8668,Everton,Premier League,13
+502,3610050,2021-11-28,xG_ag,1.01,H,9937,Brentford,Premier League,13
+503,3610050,2021-11-28,xG_for,1.23,H,9937,Brentford,Premier League,13
+504,3610053,2021-11-28,xG_ag,3.11,A,10260,Manchester United,Premier League,13
+505,3610053,2021-11-28,xG_for,0.9,A,10260,Manchester United,Premier League,13
+506,3610053,2021-11-28,xG_ag,0.9,H,8455,Chelsea,Premier League,13
+507,3610053,2021-11-28,xG_for,3.11,H,8455,Chelsea,Premier League,13
+508,3610055,2021-11-28,xG_ag,2.79,H,8197,Leicester City,Premier League,13
+509,3610055,2021-11-28,xG_for,2.14,H,8197,Leicester City,Premier League,13
+510,3610055,2021-11-28,xG_ag,2.14,A,9817,Watford,Premier League,13
+511,3610055,2021-11-28,xG_for,2.79,A,9817,Watford,Premier League,13
+512,3610057,2021-11-28,xG_ag,0.18,H,8456,Manchester City,Premier League,13
+513,3610057,2021-11-28,xG_for,2.14,H,8456,Manchester City,Premier League,13
+514,3610057,2021-11-28,xG_ag,2.14,A,8654,West Ham United,Premier League,13
+515,3610057,2021-11-28,xG_for,0.18,A,8654,West Ham United,Premier League,13
+516,3610061,2021-11-30,xG_ag,1.15,H,8463,Leeds United,Premier League,14
+517,3610061,2021-11-30,xG_for,1.41,H,8463,Leeds United,Premier League,14
+518,3610061,2021-11-30,xG_ag,1.41,A,9826,Crystal Palace,Premier League,14
+519,3610061,2021-11-30,xG_for,1.15,A,9826,Crystal Palace,Premier League,14
+520,3610066,2021-11-30,xG_ag,1.21,H,10261,Newcastle United,Premier League,14
+521,3610066,2021-11-30,xG_for,1.16,H,10261,Newcastle United,Premier League,14
+522,3610066,2021-11-30,xG_ag,1.16,A,9850,Norwich City,Premier League,14
+523,3610066,2021-11-30,xG_for,1.21,A,9850,Norwich City,Premier League,14
+524,3610059,2021-12-01,xG_ag,0.97,H,10252,Aston Villa,Premier League,14
+525,3610059,2021-12-01,xG_for,0.78,H,10252,Aston Villa,Premier League,14
+526,3610059,2021-12-01,xG_ag,0.78,A,8456,Manchester City,Premier League,14
+527,3610059,2021-12-01,xG_for,0.97,A,8456,Manchester City,Premier League,14
+528,3610060,2021-12-01,xG_ag,0.72,A,8650,Liverpool,Premier League,14
+529,3610060,2021-12-01,xG_for,2.66,A,8650,Liverpool,Premier League,14
+530,3610060,2021-12-01,xG_ag,2.66,H,8668,Everton,Premier League,14
+531,3610060,2021-12-01,xG_for,0.72,H,8668,Everton,Premier League,14
+532,3610062,2021-12-01,xG_ag,1.02,A,8455,Chelsea,Premier League,14
+533,3610062,2021-12-01,xG_for,0.92,A,8455,Chelsea,Premier League,14
+534,3610062,2021-12-01,xG_ag,0.92,H,9817,Watford,Premier League,14
+535,3610062,2021-12-01,xG_for,1.02,H,9817,Watford,Premier League,14
+536,3610063,2021-12-01,xG_ag,1.31,A,10204,Brighton & Hove Albion,Premier League,14
+537,3610063,2021-12-01,xG_for,1.33,A,10204,Brighton & Hove Albion,Premier League,14
+538,3610063,2021-12-01,xG_ag,1.33,H,8654,West Ham United,Premier League,14
+539,3610063,2021-12-01,xG_for,1.31,H,8654,West Ham United,Premier League,14
+540,3610064,2021-12-01,xG_ag,0.71,A,8191,Burnley,Premier League,14
+541,3610064,2021-12-01,xG_for,0.21,A,8191,Burnley,Premier League,14
+542,3610064,2021-12-01,xG_ag,0.21,H,8602,Wolverhampton Wanderers,Premier League,14
+543,3610064,2021-12-01,xG_for,0.71,H,8602,Wolverhampton Wanderers,Premier League,14
+544,3610067,2021-12-01,xG_ag,1.5,A,8197,Leicester City,Premier League,14
+545,3610067,2021-12-01,xG_for,1.54,A,8197,Leicester City,Premier League,14
+546,3610067,2021-12-01,xG_ag,1.54,H,8466,Southampton,Premier League,14
+547,3610067,2021-12-01,xG_for,1.5,H,8466,Southampton,Premier League,14
+548,3610065,2021-12-02,xG_ag,1.44,H,10260,Manchester United,Premier League,14
+549,3610065,2021-12-02,xG_for,1.94,H,10260,Manchester United,Premier League,14
+550,3610065,2021-12-02,xG_ag,1.94,A,9825,Arsenal,Premier League,14
+551,3610065,2021-12-02,xG_for,1.44,A,9825,Arsenal,Premier League,14
+552,3610068,2021-12-02,xG_ag,0.29,H,8586,Tottenham Hotspur,Premier League,14
+553,3610068,2021-12-02,xG_for,1.97,H,8586,Tottenham Hotspur,Premier League,14
+554,3610068,2021-12-02,xG_ag,1.97,A,9937,Brentford,Premier League,14
+555,3610068,2021-12-02,xG_for,0.29,A,9937,Brentford,Premier League,14
+556,3610073,2021-12-04,xG_ag,0.81,H,10261,Newcastle United,Premier League,15
+557,3610073,2021-12-04,xG_for,1.05,H,10261,Newcastle United,Premier League,15
+558,3610073,2021-12-04,xG_ag,1.05,A,8191,Burnley,Premier League,15
+559,3610073,2021-12-04,xG_for,0.81,A,8191,Burnley,Premier League,15
+560,3610074,2021-12-04,xG_ag,1.57,A,10204,Brighton & Hove Albion,Premier League,15
+561,3610074,2021-12-04,xG_for,1.69,A,10204,Brighton & Hove Albion,Premier League,15
+562,3610074,2021-12-04,xG_ag,1.69,H,8466,Southampton,Premier League,15
+563,3610074,2021-12-04,xG_for,1.57,H,8466,Southampton,Premier League,15
+564,3610076,2021-12-04,xG_ag,0.76,A,8456,Manchester City,Premier League,15
+565,3610076,2021-12-04,xG_for,3.18,A,8456,Manchester City,Premier League,15
+566,3610076,2021-12-04,xG_ag,3.18,H,9817,Watford,Premier League,15
+567,3610076,2021-12-04,xG_for,0.76,H,9817,Watford,Premier League,15
+568,3610077,2021-12-04,xG_ag,1.83,A,8455,Chelsea,Premier League,15
+569,3610077,2021-12-04,xG_for,1.35,A,8455,Chelsea,Premier League,15
+570,3610077,2021-12-04,xG_ag,1.35,H,8654,West Ham United,Premier League,15
+571,3610077,2021-12-04,xG_for,1.83,H,8654,West Ham United,Premier League,15
+572,3610078,2021-12-04,xG_ag,2.81,H,8602,Wolverhampton Wanderers,Premier League,15
+573,3610078,2021-12-04,xG_for,0.09,H,8602,Wolverhampton Wanderers,Premier League,15
+574,3610078,2021-12-04,xG_ag,0.09,A,8650,Liverpool,Premier League,15
+575,3610078,2021-12-04,xG_for,2.81,A,8650,Liverpool,Premier League,15
+576,3610069,2021-12-05,xG_ag,1.07,H,10252,Aston Villa,Premier League,15
+577,3610069,2021-12-05,xG_for,2.21,H,10252,Aston Villa,Premier League,15
+578,3610069,2021-12-05,xG_ag,2.21,A,8197,Leicester City,Premier League,15
+579,3610069,2021-12-05,xG_for,1.07,A,8197,Leicester City,Premier League,15
+580,3610071,2021-12-05,xG_ag,1.05,H,8463,Leeds United,Premier League,15
+581,3610071,2021-12-05,xG_for,1.24,H,8463,Leeds United,Premier League,15
+582,3610071,2021-12-05,xG_ag,1.24,A,9937,Brentford,Premier League,15
+583,3610071,2021-12-05,xG_for,1.05,A,9937,Brentford,Premier League,15
+584,3610072,2021-12-05,xG_ag,0.53,H,10260,Manchester United,Premier League,15
+585,3610072,2021-12-05,xG_for,0.95,H,10260,Manchester United,Premier League,15
+586,3610072,2021-12-05,xG_ag,0.95,A,9826,Crystal Palace,Premier League,15
+587,3610072,2021-12-05,xG_for,0.53,A,9826,Crystal Palace,Premier League,15
+588,3610075,2021-12-05,xG_ag,1.33,H,8586,Tottenham Hotspur,Premier League,15
+589,3610075,2021-12-05,xG_for,1.65,H,8586,Tottenham Hotspur,Premier League,15
+590,3610075,2021-12-05,xG_ag,1.65,A,9850,Norwich City,Premier League,15
+591,3610075,2021-12-05,xG_for,1.33,A,9850,Norwich City,Premier League,15
+592,3610070,2021-12-06,xG_ag,0.99,H,8668,Everton,Premier League,15
+593,3610070,2021-12-06,xG_for,0.95,H,8668,Everton,Premier League,15
+594,3610070,2021-12-06,xG_ag,0.95,A,9825,Arsenal,Premier League,15
+595,3610070,2021-12-06,xG_for,0.99,A,9825,Arsenal,Premier League,15
+596,3610081,2021-12-10,xG_ag,1.59,A,9817,Watford,Premier League,16
+597,3610081,2021-12-10,xG_for,0.47,A,9817,Watford,Premier League,16
+598,3610081,2021-12-10,xG_ag,0.47,H,9937,Brentford,Premier League,16
+599,3610081,2021-12-10,xG_for,1.59,H,9937,Brentford,Premier League,16
+600,3610080,2021-12-11,xG_ag,1.83,A,8466,Southampton,Premier League,16
+601,3610080,2021-12-11,xG_for,0.66,A,8466,Southampton,Premier League,16
+602,3610080,2021-12-11,xG_ag,0.66,H,9825,Arsenal,Premier League,16
+603,3610080,2021-12-11,xG_for,1.83,H,9825,Arsenal,Premier League,16
+604,3610084,2021-12-11,xG_ag,1.46,H,8455,Chelsea,Premier League,16
+605,3610084,2021-12-11,xG_for,2.68,H,8455,Chelsea,Premier League,16
+606,3610084,2021-12-11,xG_ag,2.68,A,8463,Leeds United,Premier League,16
+607,3610084,2021-12-11,xG_for,1.46,A,8463,Leeds United,Premier League,16
+608,3610087,2021-12-11,xG_ag,2.19,A,10252,Aston Villa,Premier League,16
+609,3610087,2021-12-11,xG_for,0.22,A,10252,Aston Villa,Premier League,16
+610,3610087,2021-12-11,xG_ag,0.22,H,8650,Liverpool,Premier League,16
+611,3610087,2021-12-11,xG_for,2.19,H,8650,Liverpool,Premier League,16
+612,3610088,2021-12-11,xG_ag,0.19,H,8456,Manchester City,Premier League,16
+613,3610088,2021-12-11,xG_for,3.26,H,8456,Manchester City,Premier League,16
+614,3610088,2021-12-11,xG_ag,3.26,A,8602,Wolverhampton Wanderers,Premier League,16
+615,3610088,2021-12-11,xG_for,0.19,A,8602,Wolverhampton Wanderers,Premier League,16
+616,3610089,2021-12-11,xG_ag,1.19,A,10260,Manchester United,Premier League,16
+617,3610089,2021-12-11,xG_for,2.03,A,10260,Manchester United,Premier League,16
+618,3610089,2021-12-11,xG_ag,2.03,H,9850,Norwich City,Premier League,16
+619,3610089,2021-12-11,xG_for,1.19,H,9850,Norwich City,Premier League,16
+620,3610083,2021-12-12,xG_ag,0.76,H,8191,Burnley,Premier League,16
+621,3610083,2021-12-12,xG_for,0.83,H,8191,Burnley,Premier League,16
+622,3610083,2021-12-12,xG_ag,0.83,A,8654,West Ham United,Premier League,16
+623,3610083,2021-12-12,xG_for,0.76,A,8654,West Ham United,Premier League,16
+624,3610085,2021-12-12,xG_ag,2.2,A,8668,Everton,Premier League,16
+625,3610085,2021-12-12,xG_for,1.04,A,8668,Everton,Premier League,16
+626,3610085,2021-12-12,xG_ag,1.04,H,9826,Crystal Palace,Premier League,16
+627,3610085,2021-12-12,xG_for,2.2,H,9826,Crystal Palace,Premier League,16
+628,3610086,2021-12-12,xG_ag,2.6,A,10261,Newcastle United,Premier League,16
+629,3610086,2021-12-12,xG_for,0.95,A,10261,Newcastle United,Premier League,16
+630,3610086,2021-12-12,xG_ag,0.95,H,8197,Leicester City,Premier League,16
+631,3610086,2021-12-12,xG_for,2.6,H,8197,Leicester City,Premier League,16
+632,3610095,2021-12-14,xG_ag,0.45,A,10252,Aston Villa,Premier League,17
+633,3610095,2021-12-14,xG_for,2.0,A,10252,Aston Villa,Premier League,17
+634,3610095,2021-12-14,xG_ag,2.0,H,9850,Norwich City,Premier League,17
+635,3610095,2021-12-14,xG_for,0.45,H,9850,Norwich City,Premier League,17
+636,3610099,2021-12-14,xG_ag,0.33,H,8456,Manchester City,Premier League,17
+637,3610099,2021-12-14,xG_for,3.12,H,8456,Manchester City,Premier League,17
+638,3610099,2021-12-14,xG_ag,3.12,A,8463,Leeds United,Premier League,17
+639,3610099,2021-12-14,xG_for,0.33,A,8463,Leeds United,Premier League,17
+640,3610090,2021-12-15,xG_ag,2.85,A,8654,West Ham United,Premier League,17
+641,3610090,2021-12-15,xG_for,0.38,A,8654,West Ham United,Premier League,17
+642,3610090,2021-12-15,xG_ag,0.38,H,9825,Arsenal,Premier League,17
+643,3610090,2021-12-15,xG_for,2.85,H,9825,Arsenal,Premier League,17
+644,3610092,2021-12-15,xG_ag,1.31,H,10204,Brighton & Hove Albion,Premier League,17
+645,3610092,2021-12-15,xG_for,1.39,H,10204,Brighton & Hove Albion,Premier League,17
+646,3610092,2021-12-15,xG_ag,1.39,A,8602,Wolverhampton Wanderers,Premier League,17
+647,3610092,2021-12-15,xG_for,1.31,A,8602,Wolverhampton Wanderers,Premier League,17
+648,3610096,2021-12-15,xG_ag,1.23,A,8466,Southampton,Premier League,17
+649,3610096,2021-12-15,xG_for,0.65,A,8466,Southampton,Premier League,17
+650,3610096,2021-12-15,xG_ag,0.65,H,9826,Crystal Palace,Premier League,17
+651,3610096,2021-12-15,xG_for,1.23,H,9826,Crystal Palace,Premier League,17
+652,3610097,2021-12-16,xG_ag,0.55,H,8455,Chelsea,Premier League,17
+653,3610097,2021-12-16,xG_for,2.91,H,8455,Chelsea,Premier League,17
+654,3610097,2021-12-16,xG_ag,2.91,A,8668,Everton,Premier League,17
+655,3610097,2021-12-16,xG_for,0.55,A,8668,Everton,Premier League,17
+656,3610098,2021-12-16,xG_ag,2.68,A,10261,Newcastle United,Premier League,17
+657,3610098,2021-12-16,xG_for,0.26,A,10261,Newcastle United,Premier League,17
+658,3610098,2021-12-16,xG_ag,0.26,H,8650,Liverpool,Premier League,17
+659,3610098,2021-12-16,xG_for,2.68,H,8650,Liverpool,Premier League,17
+660,3610102,2021-12-18,xG_ag,3.48,H,8463,Leeds United,Premier League,18
+661,3610102,2021-12-18,xG_for,1.63,H,8463,Leeds United,Premier League,18
+662,3610102,2021-12-18,xG_ag,1.63,A,9825,Arsenal,Premier League,18
+663,3610102,2021-12-18,xG_for,3.48,A,9825,Arsenal,Premier League,18
+664,3610104,2021-12-19,xG_ag,3.03,H,10261,Newcastle United,Premier League,18
+665,3610104,2021-12-19,xG_for,0.31,H,10261,Newcastle United,Premier League,18
+666,3610104,2021-12-19,xG_ag,0.31,A,8456,Manchester City,Premier League,18
+667,3610104,2021-12-19,xG_for,3.03,A,8456,Manchester City,Premier League,18
+668,3610106,2021-12-19,xG_ag,1.46,H,8586,Tottenham Hotspur,Premier League,18
+669,3610106,2021-12-19,xG_for,3.02,H,8586,Tottenham Hotspur,Premier League,18
+670,3610106,2021-12-19,xG_ag,3.02,A,8650,Liverpool,Premier League,18
+671,3610106,2021-12-19,xG_for,1.46,A,8650,Liverpool,Premier League,18
+672,3610109,2021-12-19,xG_ag,0.25,A,8455,Chelsea,Premier League,18
+673,3610109,2021-12-19,xG_for,0.9,A,8455,Chelsea,Premier League,18
+674,3610109,2021-12-19,xG_ag,0.9,H,8602,Wolverhampton Wanderers,Premier League,18
+675,3610109,2021-12-19,xG_for,0.25,H,8602,Wolverhampton Wanderers,Premier League,18
+676,3610110,2021-12-26,xG_ag,2.64,H,10252,Aston Villa,Premier League,19
+677,3610110,2021-12-26,xG_for,0.45,H,10252,Aston Villa,Premier League,19
+678,3610110,2021-12-26,xG_ag,0.45,A,8455,Chelsea,Premier League,19
+679,3610110,2021-12-26,xG_for,2.64,A,8455,Chelsea,Premier League,19
+680,3610111,2021-12-26,xG_ag,0.98,H,10204,Brighton & Hove Albion,Premier League,19
+681,3610111,2021-12-26,xG_for,0.82,H,10204,Brighton & Hove Albion,Premier League,19
+682,3610111,2021-12-26,xG_ag,0.82,A,9937,Brentford,Premier League,19
+683,3610111,2021-12-26,xG_for,0.98,A,9937,Brentford,Premier League,19
+684,3610114,2021-12-26,xG_ag,3.72,A,8197,Leicester City,Premier League,19
+685,3610114,2021-12-26,xG_for,2.67,A,8197,Leicester City,Premier League,19
+686,3610114,2021-12-26,xG_ag,2.67,H,8456,Manchester City,Premier League,19
+687,3610114,2021-12-26,xG_for,3.72,H,8456,Manchester City,Premier League,19
+688,3610116,2021-12-26,xG_ag,0.12,A,9825,Arsenal,Premier League,19
+689,3610116,2021-12-26,xG_for,2.61,A,9825,Arsenal,Premier League,19
+690,3610116,2021-12-26,xG_ag,2.61,H,9850,Norwich City,Premier League,19
+691,3610116,2021-12-26,xG_for,0.12,H,9850,Norwich City,Premier League,19
+692,3610117,2021-12-26,xG_ag,0.25,H,8586,Tottenham Hotspur,Premier League,19
+693,3610117,2021-12-26,xG_for,2.28,H,8586,Tottenham Hotspur,Premier League,19
+694,3610117,2021-12-26,xG_ag,2.28,A,9826,Crystal Palace,Premier League,19
+695,3610117,2021-12-26,xG_for,0.25,A,9826,Crystal Palace,Premier League,19
+696,3610118,2021-12-26,xG_ag,1.63,A,8466,Southampton,Premier League,19
+697,3610118,2021-12-26,xG_for,1.18,A,8466,Southampton,Premier League,19
+698,3610118,2021-12-26,xG_ag,1.18,H,8654,West Ham United,Premier League,19
+699,3610118,2021-12-26,xG_for,1.63,H,8654,West Ham United,Premier League,19
+700,3610115,2021-12-27,xG_ag,1.28,A,10260,Manchester United,Premier League,19
+701,3610115,2021-12-27,xG_for,1.72,A,10260,Manchester United,Premier League,19
+702,3610115,2021-12-27,xG_ag,1.72,H,10261,Newcastle United,Premier League,19
+703,3610115,2021-12-27,xG_for,1.28,H,10261,Newcastle United,Premier League,19
+704,3610123,2021-12-28,xG_ag,1.64,A,8654,West Ham United,Premier League,20
+705,3610123,2021-12-28,xG_for,3.59,A,8654,West Ham United,Premier League,20
+706,3610123,2021-12-28,xG_ag,3.59,H,9817,Watford,Premier League,20
+707,3610123,2021-12-28,xG_for,1.64,H,9817,Watford,Premier League,20
+708,3610124,2021-12-28,xG_ag,0.95,H,9826,Crystal Palace,Premier League,20
+709,3610124,2021-12-28,xG_for,2.05,H,9826,Crystal Palace,Premier League,20
+710,3610124,2021-12-28,xG_ag,2.05,A,9850,Norwich City,Premier League,20
+711,3610124,2021-12-28,xG_for,0.95,A,9850,Norwich City,Premier League,20
+712,3610127,2021-12-28,xG_ag,2.33,H,8197,Leicester City,Premier League,20
+713,3610127,2021-12-28,xG_for,0.43,H,8197,Leicester City,Premier League,20
+714,3610127,2021-12-28,xG_ag,0.43,A,8650,Liverpool,Premier League,20
+715,3610127,2021-12-28,xG_for,2.33,A,8650,Liverpool,Premier League,20
+716,3610129,2021-12-28,xG_ag,2.32,H,8466,Southampton,Premier League,20
+717,3610129,2021-12-28,xG_for,0.36,H,8466,Southampton,Premier League,20
+718,3610129,2021-12-28,xG_ag,0.36,A,8586,Tottenham Hotspur,Premier League,20
+719,3610129,2021-12-28,xG_for,2.32,A,8586,Tottenham Hotspur,Premier League,20
+720,3610121,2021-12-29,xG_ag,0.39,A,8456,Manchester City,Premier League,20
+721,3610121,2021-12-29,xG_for,1.11,A,8456,Manchester City,Premier League,20
+722,3610121,2021-12-29,xG_ag,1.11,H,9937,Brentford,Premier League,20
+723,3610121,2021-12-29,xG_for,0.39,H,9937,Brentford,Premier League,20
+724,3610122,2021-12-29,xG_ag,0.7,A,10204,Brighton & Hove Albion,Premier League,20
+725,3610122,2021-12-29,xG_for,0.91,A,10204,Brighton & Hove Albion,Premier League,20
+726,3610122,2021-12-29,xG_ag,0.91,H,8455,Chelsea,Premier League,20
+727,3610122,2021-12-29,xG_for,0.7,H,8455,Chelsea,Premier League,20
+728,3610128,2021-12-30,xG_ag,1.15,H,10260,Manchester United,Premier League,20
+729,3610128,2021-12-30,xG_for,2.42,H,10260,Manchester United,Premier League,20
+730,3610128,2021-12-30,xG_ag,2.42,A,8191,Burnley,Premier League,20
+731,3610128,2021-12-30,xG_for,1.15,A,8191,Burnley,Premier League,20
+732,3610130,2022-01-01,xG_ag,0.76,A,8456,Manchester City,Premier League,21
+733,3610130,2022-01-01,xG_for,2.29,A,8456,Manchester City,Premier League,21
+734,3610130,2022-01-01,xG_ag,2.29,H,9825,Arsenal,Premier League,21
+735,3610130,2022-01-01,xG_for,0.76,H,9825,Arsenal,Premier League,21
+736,3610133,2022-01-01,xG_ag,2.39,A,8654,West Ham United,Premier League,21
+737,3610133,2022-01-01,xG_for,2.18,A,8654,West Ham United,Premier League,21
+738,3610133,2022-01-01,xG_ag,2.18,H,9826,Crystal Palace,Premier League,21
+739,3610133,2022-01-01,xG_for,2.39,H,9826,Crystal Palace,Premier League,21
+740,3610139,2022-01-01,xG_ag,0.3,A,8586,Tottenham Hotspur,Premier League,21
+741,3610139,2022-01-01,xG_for,2.28,A,8586,Tottenham Hotspur,Premier League,21
+742,3610139,2022-01-01,xG_ag,2.28,H,9817,Watford,Premier League,21
+743,3610139,2022-01-01,xG_for,0.3,H,9817,Watford,Premier League,21
+744,3610131,2022-01-02,xG_ag,0.58,A,10252,Aston Villa,Premier League,21
+745,3610131,2022-01-02,xG_for,0.82,A,10252,Aston Villa,Premier League,21
+746,3610131,2022-01-02,xG_ag,0.82,H,9937,Brentford,Premier League,21
+747,3610131,2022-01-02,xG_for,0.58,H,9937,Brentford,Premier League,21
+748,3610132,2022-01-02,xG_ag,1.75,H,8455,Chelsea,Premier League,21
+749,3610132,2022-01-02,xG_for,1.23,H,8455,Chelsea,Premier League,21
+750,3610132,2022-01-02,xG_ag,1.23,A,8650,Liverpool,Premier League,21
+751,3610132,2022-01-02,xG_for,1.75,A,8650,Liverpool,Premier League,21
+752,3610134,2022-01-02,xG_ag,1.74,A,10204,Brighton & Hove Albion,Premier League,21
+753,3610134,2022-01-02,xG_for,1.73,A,10204,Brighton & Hove Albion,Premier League,21
+754,3610134,2022-01-02,xG_ag,1.73,H,8668,Everton,Premier League,21
+755,3610134,2022-01-02,xG_for,1.74,H,8668,Everton,Premier League,21
+756,3610135,2022-01-02,xG_ag,1.87,A,8191,Burnley,Premier League,21
+757,3610135,2022-01-02,xG_for,0.98,A,8191,Burnley,Premier League,21
+758,3610135,2022-01-02,xG_ag,0.98,H,8463,Leeds United,Premier League,21
+759,3610135,2022-01-02,xG_for,1.87,H,8463,Leeds United,Premier League,21
+760,3610137,2022-01-03,xG_ag,0.7,H,10260,Manchester United,Premier League,21
+761,3610137,2022-01-03,xG_for,0.79,H,10260,Manchester United,Premier League,21
+762,3610137,2022-01-03,xG_ag,0.79,A,8602,Wolverhampton Wanderers,Premier League,21
+763,3610137,2022-01-03,xG_for,0.7,A,8602,Wolverhampton Wanderers,Premier League,21
+764,3610105,2022-01-11,xG_ag,0.54,H,8466,Southampton,Premier League,18
+765,3610105,2022-01-11,xG_for,1.42,H,8466,Southampton,Premier League,18
+766,3610105,2022-01-11,xG_ag,1.42,A,9937,Brentford,Premier League,18
+767,3610105,2022-01-11,xG_for,0.54,A,9937,Brentford,Premier League,18
+768,3610108,2022-01-12,xG_ag,0.31,H,8654,West Ham United,Premier League,18
+769,3610108,2022-01-12,xG_for,2.49,H,8654,West Ham United,Premier League,18
+770,3610108,2022-01-12,xG_ag,2.49,A,9850,Norwich City,Premier League,18
+771,3610108,2022-01-12,xG_for,0.31,A,9850,Norwich City,Premier League,18
+772,3610141,2022-01-14,xG_ag,0.18,H,10204,Brighton & Hove Albion,Premier League,22
+773,3610141,2022-01-14,xG_for,2.01,H,10204,Brighton & Hove Albion,Premier League,22
+774,3610141,2022-01-14,xG_ag,2.01,A,9826,Crystal Palace,Premier League,22
+775,3610141,2022-01-14,xG_for,0.18,A,9826,Crystal Palace,Premier League,22
+776,3610140,2022-01-15,xG_ag,0.99,H,10252,Aston Villa,Premier League,22
+777,3610140,2022-01-15,xG_for,1.82,H,10252,Aston Villa,Premier League,22
+778,3610140,2022-01-15,xG_ag,1.82,A,10260,Manchester United,Premier League,22
+779,3610140,2022-01-15,xG_for,0.99,A,10260,Manchester United,Premier League,22
+780,3610144,2022-01-15,xG_ag,1.0,A,8455,Chelsea,Premier League,22
+781,3610144,2022-01-15,xG_for,0.31,A,8455,Chelsea,Premier League,22
+782,3610144,2022-01-15,xG_ag,0.31,H,8456,Manchester City,Premier League,22
+783,3610144,2022-01-15,xG_for,1.0,H,8456,Manchester City,Premier League,22
+784,3610145,2022-01-15,xG_ag,1.36,H,10261,Newcastle United,Premier League,22
+785,3610145,2022-01-15,xG_for,1.17,H,10261,Newcastle United,Premier League,22
+786,3610145,2022-01-15,xG_ag,1.17,A,9817,Watford,Premier League,22
+787,3610145,2022-01-15,xG_for,1.36,A,9817,Watford,Premier League,22
+788,3610146,2022-01-15,xG_ag,1.0,A,8668,Everton,Premier League,22
+789,3610146,2022-01-15,xG_for,0.61,A,8668,Everton,Premier League,22
+790,3610146,2022-01-15,xG_ag,0.61,H,9850,Norwich City,Premier League,22
+791,3610146,2022-01-15,xG_for,1.0,H,9850,Norwich City,Premier League,22
+792,3610149,2022-01-15,xG_ag,2.61,A,8466,Southampton,Premier League,22
+793,3610149,2022-01-15,xG_for,0.77,A,8466,Southampton,Premier League,22
+794,3610149,2022-01-15,xG_ag,0.77,H,8602,Wolverhampton Wanderers,Premier League,22
+795,3610149,2022-01-15,xG_for,2.61,H,8602,Wolverhampton Wanderers,Premier League,22
+796,3610143,2022-01-16,xG_ag,0.71,H,8650,Liverpool,Premier League,22
+797,3610143,2022-01-16,xG_for,2.79,H,8650,Liverpool,Premier League,22
+798,3610143,2022-01-16,xG_ag,2.79,A,9937,Brentford,Premier League,22
+799,3610143,2022-01-16,xG_for,0.71,A,9937,Brentford,Premier League,22
+800,3610148,2022-01-16,xG_ag,2.37,A,8463,Leeds United,Premier League,22
+801,3610148,2022-01-16,xG_for,2.21,A,8463,Leeds United,Premier League,22
+802,3610148,2022-01-16,xG_ag,2.21,H,8654,West Ham United,Premier League,22
+803,3610148,2022-01-16,xG_for,2.37,H,8654,West Ham United,Premier League,22
+804,3610161,2022-01-18,xG_ag,0.73,H,10204,Brighton & Hove Albion,Premier League,24
+805,3610161,2022-01-18,xG_for,0.73,H,10204,Brighton & Hove Albion,Premier League,24
+806,3610161,2022-01-18,xG_ag,0.73,A,8455,Chelsea,Premier League,24
+807,3610161,2022-01-18,xG_for,0.73,A,8455,Chelsea,Premier League,24
+808,3610091,2022-01-19,xG_ag,2.47,A,10260,Manchester United,Premier League,17
+809,3610091,2022-01-19,xG_for,2.3,A,10260,Manchester United,Premier League,17
+810,3610091,2022-01-19,xG_ag,2.3,H,9937,Brentford,Premier League,17
+811,3610091,2022-01-19,xG_for,2.47,H,9937,Brentford,Premier League,17
+812,3610094,2022-01-19,xG_ag,3.14,H,8197,Leicester City,Premier League,17
+813,3610094,2022-01-19,xG_for,1.17,H,8197,Leicester City,Premier League,17
+814,3610094,2022-01-19,xG_ag,1.17,A,8586,Tottenham Hotspur,Premier League,17
+815,3610094,2022-01-19,xG_for,3.14,A,8586,Tottenham Hotspur,Premier League,17
+816,3610159,2022-01-21,xG_ag,1.11,H,9817,Watford,Premier League,23
+817,3610159,2022-01-21,xG_for,1.18,H,9817,Watford,Premier League,23
+818,3610159,2022-01-21,xG_ag,1.18,A,9850,Norwich City,Premier League,23
+819,3610159,2022-01-21,xG_for,1.11,A,9850,Norwich City,Premier League,23
+820,3610151,2022-01-22,xG_ag,1.55,A,8602,Wolverhampton Wanderers,Premier League,23
+821,3610151,2022-01-22,xG_for,0.23,A,8602,Wolverhampton Wanderers,Premier League,23
+822,3610151,2022-01-22,xG_ag,0.23,H,9937,Brentford,Premier League,23
+823,3610151,2022-01-22,xG_for,1.55,H,9937,Brentford,Premier League,23
+824,3610154,2022-01-22,xG_ag,1.69,A,10252,Aston Villa,Premier League,23
+825,3610154,2022-01-22,xG_for,0.82,A,10252,Aston Villa,Premier League,23
+826,3610154,2022-01-22,xG_ag,0.82,H,8668,Everton,Premier League,23
+827,3610154,2022-01-22,xG_for,1.69,H,8668,Everton,Premier League,23
+828,3610155,2022-01-22,xG_ag,0.71,A,10261,Newcastle United,Premier League,23
+829,3610155,2022-01-22,xG_for,0.96,A,10261,Newcastle United,Premier League,23
+830,3610155,2022-01-22,xG_ag,0.96,H,8463,Leeds United,Premier League,23
+831,3610155,2022-01-22,xG_for,0.71,H,8463,Leeds United,Premier League,23
+832,3610157,2022-01-22,xG_ag,0.28,H,10260,Manchester United,Premier League,23
+833,3610157,2022-01-22,xG_for,1.88,H,10260,Manchester United,Premier League,23
+834,3610157,2022-01-22,xG_ag,1.88,A,8654,West Ham United,Premier League,23
+835,3610157,2022-01-22,xG_for,0.28,A,8654,West Ham United,Premier League,23
+836,3610158,2022-01-22,xG_ag,0.81,A,8456,Manchester City,Premier League,23
+837,3610158,2022-01-22,xG_for,1.84,A,8456,Manchester City,Premier League,23
+838,3610158,2022-01-22,xG_ag,1.84,H,8466,Southampton,Premier League,23
+839,3610158,2022-01-22,xG_for,0.81,H,8466,Southampton,Premier League,23
+840,3610150,2022-01-23,xG_ag,1.21,A,8191,Burnley,Premier League,23
+841,3610150,2022-01-23,xG_for,0.39,A,8191,Burnley,Premier League,23
+842,3610150,2022-01-23,xG_ag,0.39,H,9825,Arsenal,Premier League,23
+843,3610150,2022-01-23,xG_for,1.21,H,9825,Arsenal,Premier League,23
+844,3610152,2022-01-23,xG_ag,0.5,H,8455,Chelsea,Premier League,23
+845,3610152,2022-01-23,xG_for,1.2,H,8455,Chelsea,Premier League,23
+846,3610152,2022-01-23,xG_ag,1.2,A,8586,Tottenham Hotspur,Premier League,23
+847,3610152,2022-01-23,xG_for,0.5,A,8586,Tottenham Hotspur,Premier League,23
+848,3610153,2022-01-23,xG_ag,2.18,A,8650,Liverpool,Premier League,23
+849,3610153,2022-01-23,xG_for,1.86,A,8650,Liverpool,Premier League,23
+850,3610153,2022-01-23,xG_ag,1.86,H,9826,Crystal Palace,Premier League,23
+851,3610153,2022-01-23,xG_for,2.18,H,9826,Crystal Palace,Premier League,23
+852,3610156,2022-01-23,xG_ag,1.44,A,10204,Brighton & Hove Albion,Premier League,23
+853,3610156,2022-01-23,xG_for,1.11,A,10204,Brighton & Hove Albion,Premier League,23
+854,3610156,2022-01-23,xG_ag,1.11,H,8197,Leicester City,Premier League,23
+855,3610156,2022-01-23,xG_for,1.44,H,8197,Leicester City,Premier League,23
+856,3610093,2022-02-05,xG_ag,0.8,H,8191,Burnley,Premier League,17
+857,3610093,2022-02-05,xG_for,0.63,H,8191,Burnley,Premier League,17
+858,3610093,2022-02-05,xG_ag,0.63,A,9817,Watford,Premier League,17
+859,3610093,2022-02-05,xG_for,0.8,A,9817,Watford,Premier League,17
+860,3610162,2022-02-08,xG_ag,0.38,A,10260,Manchester United,Premier League,24
+861,3610162,2022-02-08,xG_for,1.85,A,10260,Manchester United,Premier League,24
+862,3610162,2022-02-08,xG_ag,1.85,H,8191,Burnley,Premier League,24
+863,3610162,2022-02-08,xG_for,0.38,H,8191,Burnley,Premier League,24
+864,3610164,2022-02-08,xG_ag,0.33,H,8654,West Ham United,Premier League,24
+865,3610164,2022-02-08,xG_for,0.8,H,8654,West Ham United,Premier League,24
+866,3610164,2022-02-08,xG_ag,0.8,A,9817,Watford,Premier League,24
+867,3610164,2022-02-08,xG_for,0.33,A,9817,Watford,Premier League,24
+868,3610166,2022-02-08,xG_ag,0.77,H,10261,Newcastle United,Premier League,24
+869,3610166,2022-02-08,xG_for,1.96,H,10261,Newcastle United,Premier League,24
+870,3610166,2022-02-08,xG_ag,1.96,A,8668,Everton,Premier League,24
+871,3610166,2022-02-08,xG_for,0.77,A,8668,Everton,Premier League,24
+872,3610160,2022-02-09,xG_ag,1.93,H,10252,Aston Villa,Premier League,24
+873,3610160,2022-02-09,xG_for,2.08,H,10252,Aston Villa,Premier League,24
+874,3610160,2022-02-09,xG_ag,2.08,A,8463,Leeds United,Premier League,24
+875,3610160,2022-02-09,xG_for,1.93,A,8463,Leeds United,Premier League,24
+876,3610163,2022-02-09,xG_ag,0.41,A,9826,Crystal Palace,Premier League,24
+877,3610163,2022-02-09,xG_for,1.28,A,9826,Crystal Palace,Premier League,24
+878,3610163,2022-02-09,xG_ag,1.28,H,9850,Norwich City,Premier League,24
+879,3610163,2022-02-09,xG_for,0.41,H,9850,Norwich City,Premier League,24
+880,3610167,2022-02-09,xG_ag,1.37,A,8466,Southampton,Premier League,24
+881,3610167,2022-02-09,xG_for,2.25,A,8466,Southampton,Premier League,24
+882,3610167,2022-02-09,xG_ag,2.25,H,8586,Tottenham Hotspur,Premier League,24
+883,3610167,2022-02-09,xG_for,1.37,H,8586,Tottenham Hotspur,Premier League,24
+884,3610169,2022-02-09,xG_ag,0.37,H,8456,Manchester City,Premier League,24
+885,3610169,2022-02-09,xG_for,1.87,H,8456,Manchester City,Premier League,24
+886,3610169,2022-02-09,xG_ag,1.87,A,9937,Brentford,Premier League,24
+887,3610169,2022-02-09,xG_for,0.37,A,9937,Brentford,Premier League,24
+888,3610165,2022-02-10,xG_ag,2.08,H,8602,Wolverhampton Wanderers,Premier League,24
+889,3610165,2022-02-10,xG_for,0.8,H,8602,Wolverhampton Wanderers,Premier League,24
+890,3610165,2022-02-10,xG_ag,0.8,A,9825,Arsenal,Premier League,24
+891,3610165,2022-02-10,xG_for,2.08,A,9825,Arsenal,Premier League,24
+892,3610168,2022-02-10,xG_ag,1.8,A,8197,Leicester City,Premier League,24
+893,3610168,2022-02-10,xG_for,0.52,A,8197,Leicester City,Premier League,24
+894,3610168,2022-02-10,xG_ag,0.52,H,8650,Liverpool,Premier League,24
+895,3610168,2022-02-10,xG_for,1.8,H,8650,Liverpool,Premier League,24
+896,3610170,2022-02-12,xG_ag,1.6,A,9826,Crystal Palace,Premier League,25
+897,3610170,2022-02-12,xG_for,0.26,A,9826,Crystal Palace,Premier League,25
+898,3610170,2022-02-12,xG_ag,0.26,H,9937,Brentford,Premier League,25
+899,3610170,2022-02-12,xG_for,1.6,H,9937,Brentford,Premier League,25
+900,3610173,2022-02-12,xG_ag,2.76,A,8463,Leeds United,Premier League,25
+901,3610173,2022-02-12,xG_for,0.26,A,8463,Leeds United,Premier League,25
+902,3610173,2022-02-12,xG_ag,0.26,H,8668,Everton,Premier League,25
+903,3610173,2022-02-12,xG_for,2.76,H,8668,Everton,Premier League,25
+904,3610175,2022-02-12,xG_ag,1.07,H,10260,Manchester United,Premier League,25
+905,3610175,2022-02-12,xG_for,2.14,H,10260,Manchester United,Premier League,25
+906,3610175,2022-02-12,xG_ag,2.14,A,8466,Southampton,Premier League,25
+907,3610175,2022-02-12,xG_for,1.07,A,8466,Southampton,Premier League,25
+908,3610177,2022-02-12,xG_ag,0.41,A,8456,Manchester City,Premier League,25
+909,3610177,2022-02-12,xG_for,4.76,A,8456,Manchester City,Premier League,25
+910,3610177,2022-02-12,xG_ag,4.76,H,9850,Norwich City,Premier League,25
+911,3610177,2022-02-12,xG_for,0.41,H,9850,Norwich City,Premier League,25
+912,3610179,2022-02-12,xG_ag,0.54,A,10204,Brighton & Hove Albion,Premier League,25
+913,3610179,2022-02-12,xG_for,1.7,A,10204,Brighton & Hove Albion,Premier League,25
+914,3610179,2022-02-12,xG_ag,1.7,H,9817,Watford,Premier League,25
+915,3610179,2022-02-12,xG_for,0.54,H,9817,Watford,Premier League,25
+916,3610171,2022-02-13,xG_ag,1.94,H,8191,Burnley,Premier League,25
+917,3610171,2022-02-13,xG_for,1.55,H,8191,Burnley,Premier League,25
+918,3610171,2022-02-13,xG_ag,1.55,A,8650,Liverpool,Premier League,25
+919,3610171,2022-02-13,xG_for,1.94,A,8650,Liverpool,Premier League,25
+920,3610174,2022-02-13,xG_ag,1.08,H,8197,Leicester City,Premier League,25
+921,3610174,2022-02-13,xG_for,1.38,H,8197,Leicester City,Premier League,25
+922,3610174,2022-02-13,xG_ag,1.38,A,8654,West Ham United,Premier League,25
+923,3610174,2022-02-13,xG_for,1.08,A,8654,West Ham United,Premier League,25
+924,3610176,2022-02-13,xG_ag,0.53,A,10252,Aston Villa,Premier League,25
+925,3610176,2022-02-13,xG_for,0.57,A,10252,Aston Villa,Premier League,25
+926,3610176,2022-02-13,xG_ag,0.57,H,10261,Newcastle United,Premier League,25
+927,3610176,2022-02-13,xG_for,0.53,H,10261,Newcastle United,Premier League,25
+928,3610178,2022-02-13,xG_ag,1.31,H,8586,Tottenham Hotspur,Premier League,25
+929,3610178,2022-02-13,xG_for,1.18,H,8586,Tottenham Hotspur,Premier League,25
+930,3610178,2022-02-13,xG_ag,1.18,A,8602,Wolverhampton Wanderers,Premier League,25
+931,3610178,2022-02-13,xG_for,1.31,A,8602,Wolverhampton Wanderers,Premier League,25
+932,3610103,2022-02-15,xG_ag,1.7,A,10204,Brighton & Hove Albion,Premier League,18
+933,3610103,2022-02-15,xG_for,0.72,A,10204,Brighton & Hove Albion,Premier League,18
+934,3610103,2022-02-15,xG_ag,0.72,H,10260,Manchester United,Premier League,18
+935,3610103,2022-02-15,xG_for,1.7,H,10260,Manchester United,Premier League,18
+936,3610180,2022-02-19,xG_ag,0.66,H,9825,Arsenal,Premier League,26
+937,3610180,2022-02-19,xG_for,1.74,H,9825,Arsenal,Premier League,26
+938,3610180,2022-02-19,xG_ag,1.74,A,9937,Brentford,Premier League,26
+939,3610180,2022-02-19,xG_for,0.66,A,9937,Brentford,Premier League,26
+940,3610181,2022-02-19,xG_ag,1.2,H,10252,Aston Villa,Premier League,26
+941,3610181,2022-02-19,xG_for,1.34,H,10252,Aston Villa,Premier League,26
+942,3610181,2022-02-19,xG_ag,1.34,A,9817,Watford,Premier League,26
+943,3610181,2022-02-19,xG_for,1.2,A,9817,Watford,Premier League,26
+944,3610182,2022-02-19,xG_ag,0.72,H,10204,Brighton & Hove Albion,Premier League,26
+945,3610182,2022-02-19,xG_for,0.59,H,10204,Brighton & Hove Albion,Premier League,26
+946,3610182,2022-02-19,xG_ag,0.59,A,8191,Burnley,Premier League,26
+947,3610182,2022-02-19,xG_for,0.72,A,8191,Burnley,Premier League,26
+948,3610183,2022-02-19,xG_ag,0.52,A,8455,Chelsea,Premier League,26
+949,3610183,2022-02-19,xG_for,0.93,A,8455,Chelsea,Premier League,26
+950,3610183,2022-02-19,xG_ag,0.93,H,9826,Crystal Palace,Premier League,26
+951,3610183,2022-02-19,xG_for,0.52,H,9826,Crystal Palace,Premier League,26
+952,3610185,2022-02-19,xG_ag,0.58,H,8650,Liverpool,Premier League,26
+953,3610185,2022-02-19,xG_for,3.66,H,8650,Liverpool,Premier League,26
+954,3610185,2022-02-19,xG_ag,3.66,A,9850,Norwich City,Premier League,26
+955,3610185,2022-02-19,xG_for,0.58,A,9850,Norwich City,Premier League,26
+956,3610186,2022-02-19,xG_ag,1.41,H,8456,Manchester City,Premier League,26
+957,3610186,2022-02-19,xG_for,2.13,H,8456,Manchester City,Premier League,26
+958,3610186,2022-02-19,xG_ag,2.13,A,8586,Tottenham Hotspur,Premier League,26
+959,3610186,2022-02-19,xG_for,1.41,A,8586,Tottenham Hotspur,Premier League,26
+960,3610187,2022-02-19,xG_ag,0.26,H,8466,Southampton,Premier League,26
+961,3610187,2022-02-19,xG_for,2.51,H,8466,Southampton,Premier League,26
+962,3610187,2022-02-19,xG_ag,2.51,A,8668,Everton,Premier League,26
+963,3610187,2022-02-19,xG_for,0.26,A,8668,Everton,Premier League,26
+964,3610188,2022-02-19,xG_ag,0.59,A,10261,Newcastle United,Premier League,26
+965,3610188,2022-02-19,xG_for,0.78,A,10261,Newcastle United,Premier League,26
+966,3610188,2022-02-19,xG_ag,0.78,H,8654,West Ham United,Premier League,26
+967,3610188,2022-02-19,xG_for,0.59,H,8654,West Ham United,Premier League,26
+968,3610184,2022-02-20,xG_ag,1.78,A,10260,Manchester United,Premier League,26
+969,3610184,2022-02-20,xG_for,2.19,A,10260,Manchester United,Premier League,26
+970,3610184,2022-02-20,xG_ag,2.19,H,8463,Leeds United,Premier League,26
+971,3610184,2022-02-20,xG_for,1.78,H,8463,Leeds United,Premier League,26
+972,3610189,2022-02-20,xG_ag,0.54,A,8197,Leicester City,Premier League,26
+973,3610189,2022-02-20,xG_for,1.72,A,8197,Leicester City,Premier League,26
+974,3610189,2022-02-20,xG_ag,1.72,H,8602,Wolverhampton Wanderers,Premier League,26
+975,3610189,2022-02-20,xG_for,0.54,H,8602,Wolverhampton Wanderers,Premier League,26
+976,3610052,2022-02-23,xG_ag,0.74,H,8191,Burnley,Premier League,13
+977,3610052,2022-02-23,xG_for,1.08,H,8191,Burnley,Premier League,13
+978,3610052,2022-02-23,xG_ag,1.08,A,8586,Tottenham Hotspur,Premier League,13
+979,3610052,2022-02-23,xG_for,0.74,A,8586,Tottenham Hotspur,Premier League,13
+980,3610107,2022-02-23,xG_ag,1.12,H,9817,Watford,Premier League,18
+981,3610107,2022-02-23,xG_for,1.38,H,9817,Watford,Premier League,18
+982,3610107,2022-02-23,xG_ag,1.38,A,9826,Crystal Palace,Premier League,18
+983,3610107,2022-02-23,xG_for,1.12,A,9826,Crystal Palace,Premier League,18
+984,3610113,2022-02-23,xG_ag,5.36,A,8463,Leeds United,Premier League,19
+985,3610113,2022-02-23,xG_for,0.24,A,8463,Leeds United,Premier League,19
+986,3610113,2022-02-23,xG_ag,0.24,H,8650,Liverpool,Premier League,19
+987,3610113,2022-02-23,xG_for,5.36,H,8650,Liverpool,Premier League,19
+988,3610120,2022-02-24,xG_ag,4.91,A,8602,Wolverhampton Wanderers,Premier League,20
+989,3610120,2022-02-24,xG_for,1.35,A,8602,Wolverhampton Wanderers,Premier League,20
+990,3610120,2022-02-24,xG_ag,1.35,H,9825,Arsenal,Premier League,20
+991,3610120,2022-02-24,xG_for,4.91,H,9825,Arsenal,Premier League,20
+992,3610198,2022-02-25,xG_ag,0.59,H,8466,Southampton,Premier League,27
+993,3610198,2022-02-25,xG_for,2.69,H,8466,Southampton,Premier League,27
+994,3610198,2022-02-25,xG_ag,2.69,A,9850,Norwich City,Premier League,27
+995,3610198,2022-02-25,xG_for,0.59,A,9850,Norwich City,Premier League,27
+996,3610191,2022-02-26,xG_ag,0.39,A,10261,Newcastle United,Premier League,27
+997,3610191,2022-02-26,xG_for,2.76,A,10261,Newcastle United,Premier League,27
+998,3610191,2022-02-26,xG_ag,2.76,H,9937,Brentford,Premier League,27
+999,3610191,2022-02-26,xG_for,0.39,H,9937,Brentford,Premier League,27
+1000,3610192,2022-02-26,xG_ag,1.03,H,10204,Brighton & Hove Albion,Premier League,27
+1001,3610192,2022-02-26,xG_for,0.69,H,10204,Brighton & Hove Albion,Premier League,27
+1002,3610192,2022-02-26,xG_ag,0.69,A,10252,Aston Villa,Premier League,27
+1003,3610192,2022-02-26,xG_for,1.03,A,10252,Aston Villa,Premier League,27
+1004,3610194,2022-02-26,xG_ag,1.09,A,8191,Burnley,Premier League,27
+1005,3610194,2022-02-26,xG_for,0.21,A,8191,Burnley,Premier League,27
+1006,3610194,2022-02-26,xG_ag,0.21,H,9826,Crystal Palace,Premier League,27
+1007,3610194,2022-02-26,xG_for,1.09,H,9826,Crystal Palace,Premier League,27
+1008,3610195,2022-02-26,xG_ag,0.46,A,8456,Manchester City,Premier League,27
+1009,3610195,2022-02-26,xG_for,1.81,A,8456,Manchester City,Premier League,27
+1010,3610195,2022-02-26,xG_ag,1.81,H,8668,Everton,Premier League,27
+1011,3610195,2022-02-26,xG_for,0.46,H,8668,Everton,Premier League,27
+1012,3610196,2022-02-26,xG_ag,1.92,H,8463,Leeds United,Premier League,27
+1013,3610196,2022-02-26,xG_for,1.51,H,8463,Leeds United,Premier League,27
+1014,3610196,2022-02-26,xG_ag,1.51,A,8586,Tottenham Hotspur,Premier League,27
+1015,3610196,2022-02-26,xG_for,1.92,A,8586,Tottenham Hotspur,Premier League,27
+1016,3610197,2022-02-26,xG_ag,0.62,H,10260,Manchester United,Premier League,27
+1017,3610197,2022-02-26,xG_for,2.83,H,10260,Manchester United,Premier League,27
+1018,3610197,2022-02-26,xG_ag,2.83,A,9817,Watford,Premier League,27
+1019,3610197,2022-02-26,xG_for,0.62,A,9817,Watford,Premier League,27
+1020,3610199,2022-02-27,xG_ag,1.78,A,8602,Wolverhampton Wanderers,Premier League,27
+1021,3610199,2022-02-27,xG_for,0.9,A,8602,Wolverhampton Wanderers,Premier League,27
+1022,3610199,2022-02-27,xG_ag,0.9,H,8654,West Ham United,Premier League,27
+1023,3610199,2022-02-27,xG_for,1.78,H,8654,West Ham United,Premier League,27
+1024,3610142,2022-03-01,xG_ag,1.51,H,8191,Burnley,Premier League,22
+1025,3610142,2022-03-01,xG_for,0.85,H,8191,Burnley,Premier League,22
+1026,3610142,2022-03-01,xG_ag,0.85,A,8197,Leicester City,Premier League,22
+1027,3610142,2022-03-01,xG_for,1.51,A,8197,Leicester City,Premier League,22
+1028,3610200,2022-03-05,xG_ag,1.13,H,10252,Aston Villa,Premier League,28
+1029,3610200,2022-03-05,xG_for,2.74,H,10252,Aston Villa,Premier League,28
+1030,3610200,2022-03-05,xG_ag,2.74,A,8466,Southampton,Premier League,28
+1031,3610200,2022-03-05,xG_for,1.13,A,8466,Southampton,Premier League,28
+1032,3610201,2022-03-05,xG_ag,2.29,H,8191,Burnley,Premier League,28
+1033,3610201,2022-03-05,xG_for,0.75,H,8191,Burnley,Premier League,28
+1034,3610201,2022-03-05,xG_ag,0.75,A,8455,Chelsea,Premier League,28
+1035,3610201,2022-03-05,xG_for,2.29,A,8455,Chelsea,Premier League,28
+1036,3610202,2022-03-05,xG_ag,1.73,H,8197,Leicester City,Premier League,28
+1037,3610202,2022-03-05,xG_for,0.39,H,8197,Leicester City,Premier League,28
+1038,3610202,2022-03-05,xG_ag,0.39,A,8463,Leeds United,Premier League,28
+1039,3610202,2022-03-05,xG_for,1.73,A,8463,Leeds United,Premier League,28
+1040,3610203,2022-03-05,xG_ag,1.32,H,8650,Liverpool,Premier League,28
+1041,3610203,2022-03-05,xG_for,2.47,H,8650,Liverpool,Premier League,28
+1042,3610203,2022-03-05,xG_ag,2.47,A,8654,West Ham United,Premier League,28
+1043,3610203,2022-03-05,xG_for,1.32,A,8654,West Ham United,Premier League,28
+1044,3610205,2022-03-05,xG_ag,1.65,A,10204,Brighton & Hove Albion,Premier League,28
+1045,3610205,2022-03-05,xG_for,1.78,A,10204,Brighton & Hove Albion,Premier League,28
+1046,3610205,2022-03-05,xG_ag,1.78,H,10261,Newcastle United,Premier League,28
+1047,3610205,2022-03-05,xG_for,1.65,H,10261,Newcastle United,Premier League,28
+1048,3610206,2022-03-05,xG_ag,1.99,H,9850,Norwich City,Premier League,28
+1049,3610206,2022-03-05,xG_for,0.99,H,9850,Norwich City,Premier League,28
+1050,3610206,2022-03-05,xG_ag,0.99,A,9937,Brentford,Premier League,28
+1051,3610206,2022-03-05,xG_for,1.99,A,9937,Brentford,Premier League,28
+1052,3610209,2022-03-05,xG_ag,2.77,H,8602,Wolverhampton Wanderers,Premier League,28
+1053,3610209,2022-03-05,xG_for,0.72,H,8602,Wolverhampton Wanderers,Premier League,28
+1054,3610209,2022-03-05,xG_ag,0.72,A,9826,Crystal Palace,Premier League,28
+1055,3610209,2022-03-05,xG_for,2.77,A,9826,Crystal Palace,Premier League,28
+1056,3610204,2022-03-06,xG_ag,2.81,A,10260,Manchester United,Premier League,28
+1057,3610204,2022-03-06,xG_for,0.49,A,10260,Manchester United,Premier League,28
+1058,3610204,2022-03-06,xG_ag,0.49,H,8456,Manchester City,Premier League,28
+1059,3610204,2022-03-06,xG_for,2.81,H,8456,Manchester City,Premier League,28
+1060,3610208,2022-03-06,xG_ag,1.05,H,9817,Watford,Premier League,28
+1061,3610208,2022-03-06,xG_for,0.97,H,9817,Watford,Premier League,28
+1062,3610208,2022-03-06,xG_ag,0.97,A,9825,Arsenal,Premier League,28
+1063,3610208,2022-03-06,xG_for,1.05,A,9825,Arsenal,Premier League,28
+1064,3610207,2022-03-07,xG_ag,0.2,H,8586,Tottenham Hotspur,Premier League,28
+1065,3610207,2022-03-07,xG_for,2.65,H,8586,Tottenham Hotspur,Premier League,28
+1066,3610207,2022-03-07,xG_ag,2.65,A,8668,Everton,Premier League,28
+1067,3610207,2022-03-07,xG_for,0.2,A,8668,Everton,Premier League,28
+1068,3610119,2022-03-10,xG_ag,0.66,H,8602,Wolverhampton Wanderers,Premier League,19
+1069,3610119,2022-03-10,xG_for,0.67,H,8602,Wolverhampton Wanderers,Premier League,19
+1070,3610119,2022-03-10,xG_ag,0.67,A,9817,Watford,Premier League,19
+1071,3610119,2022-03-10,xG_for,0.66,A,9817,Watford,Premier League,19
+1072,3610126,2022-03-10,xG_ag,0.21,A,10252,Aston Villa,Premier League,20
+1073,3610126,2022-03-10,xG_for,1.54,A,10252,Aston Villa,Premier League,20
+1074,3610126,2022-03-10,xG_ag,1.54,H,8463,Leeds United,Premier League,20
+1075,3610126,2022-03-10,xG_for,0.21,H,8463,Leeds United,Premier League,20
+1076,3610138,2022-03-10,xG_ag,1.16,A,10261,Newcastle United,Premier League,21
+1077,3610138,2022-03-10,xG_for,0.65,A,10261,Newcastle United,Premier League,21
+1078,3610138,2022-03-10,xG_ag,0.65,H,8466,Southampton,Premier League,21
+1079,3610138,2022-03-10,xG_for,1.16,H,8466,Southampton,Premier League,21
+1080,3610226,2022-03-10,xG_ag,1.02,A,8455,Chelsea,Premier League,30
+1081,3610226,2022-03-10,xG_for,1.76,A,8455,Chelsea,Premier League,30
+1082,3610226,2022-03-10,xG_ag,1.76,H,9850,Norwich City,Premier League,30
+1083,3610226,2022-03-10,xG_for,1.02,H,9850,Norwich City,Premier League,30
+1084,3610211,2022-03-12,xG_ag,1.93,A,8191,Burnley,Premier League,29
+1085,3610211,2022-03-12,xG_for,0.67,A,8191,Burnley,Premier League,29
+1086,3610211,2022-03-12,xG_ag,0.67,H,9937,Brentford,Premier League,29
+1087,3610211,2022-03-12,xG_for,1.93,H,9937,Brentford,Premier League,29
+1088,3610212,2022-03-12,xG_ag,2.41,H,10204,Brighton & Hove Albion,Premier League,29
+1089,3610212,2022-03-12,xG_for,0.47,H,10204,Brighton & Hove Albion,Premier League,29
+1090,3610212,2022-03-12,xG_ag,0.47,A,8650,Liverpool,Premier League,29
+1091,3610212,2022-03-12,xG_for,2.41,A,8650,Liverpool,Premier League,29
+1092,3610217,2022-03-12,xG_ag,1.56,H,10260,Manchester United,Premier League,29
+1093,3610217,2022-03-12,xG_for,1.0,H,10260,Manchester United,Premier League,29
+1094,3610217,2022-03-12,xG_ag,1.0,A,8586,Tottenham Hotspur,Premier League,29
+1095,3610217,2022-03-12,xG_for,1.56,A,8586,Tottenham Hotspur,Premier League,29
+1096,3610210,2022-03-13,xG_ag,3.1,A,8197,Leicester City,Premier League,29
+1097,3610210,2022-03-13,xG_for,0.37,A,8197,Leicester City,Premier League,29
+1098,3610210,2022-03-13,xG_ag,0.37,H,9825,Arsenal,Premier League,29
+1099,3610210,2022-03-13,xG_for,3.1,H,9825,Arsenal,Premier League,29
+1100,3610213,2022-03-13,xG_ag,1.14,A,10261,Newcastle United,Premier League,29
+1101,3610213,2022-03-13,xG_for,0.25,A,10261,Newcastle United,Premier League,29
+1102,3610213,2022-03-13,xG_ag,0.25,H,8455,Chelsea,Premier League,29
+1103,3610213,2022-03-13,xG_for,1.14,H,8455,Chelsea,Premier League,29
+1104,3610215,2022-03-13,xG_ag,0.38,A,8602,Wolverhampton Wanderers,Premier League,29
+1105,3610215,2022-03-13,xG_for,0.79,A,8602,Wolverhampton Wanderers,Premier League,29
+1106,3610215,2022-03-13,xG_ag,0.79,H,8668,Everton,Premier League,29
+1107,3610215,2022-03-13,xG_for,0.38,H,8668,Everton,Premier League,29
+1108,3610216,2022-03-13,xG_ag,1.49,H,8463,Leeds United,Premier League,29
+1109,3610216,2022-03-13,xG_for,2.73,H,8463,Leeds United,Premier League,29
+1110,3610216,2022-03-13,xG_ag,2.73,A,9850,Norwich City,Premier League,29
+1111,3610216,2022-03-13,xG_for,1.49,A,9850,Norwich City,Premier League,29
+1112,3610218,2022-03-13,xG_ag,1.74,H,8466,Southampton,Premier League,29
+1113,3610218,2022-03-13,xG_for,1.43,H,8466,Southampton,Premier League,29
+1114,3610218,2022-03-13,xG_ag,1.43,A,9817,Watford,Premier League,29
+1115,3610218,2022-03-13,xG_for,1.74,A,9817,Watford,Premier League,29
+1116,3610219,2022-03-13,xG_ag,1.22,A,10252,Aston Villa,Premier League,29
+1117,3610219,2022-03-13,xG_for,1.12,A,10252,Aston Villa,Premier League,29
+1118,3610219,2022-03-13,xG_ag,1.12,H,8654,West Ham United,Premier League,29
+1119,3610219,2022-03-13,xG_for,1.22,H,8654,West Ham United,Premier League,29
+1120,3610214,2022-03-14,xG_ag,0.6,A,8456,Manchester City,Premier League,29
+1121,3610214,2022-03-14,xG_for,2.92,A,8456,Manchester City,Premier League,29
+1122,3610214,2022-03-14,xG_ag,2.92,H,9826,Crystal Palace,Premier League,29
+1123,3610214,2022-03-14,xG_for,0.6,H,9826,Crystal Palace,Premier League,29
+1124,3610082,2022-03-16,xG_ag,2.21,H,10204,Brighton & Hove Albion,Premier League,16
+1125,3610082,2022-03-16,xG_for,0.71,H,10204,Brighton & Hove Albion,Premier League,16
+1126,3610082,2022-03-16,xG_ag,0.71,A,8586,Tottenham Hotspur,Premier League,16
+1127,3610082,2022-03-16,xG_for,2.21,A,8586,Tottenham Hotspur,Premier League,16
+1128,3610190,2022-03-16,xG_ag,0.5,A,8650,Liverpool,Premier League,27
+1129,3610190,2022-03-16,xG_for,0.77,A,8650,Liverpool,Premier League,27
+1130,3610190,2022-03-16,xG_ag,0.77,H,9825,Arsenal,Premier League,27
+1131,3610190,2022-03-16,xG_for,0.5,H,9825,Arsenal,Premier League,27
+1132,3610125,2022-03-17,xG_ag,0.66,A,10261,Newcastle United,Premier League,20
+1133,3610125,2022-03-17,xG_for,0.87,A,10261,Newcastle United,Premier League,20
+1134,3610125,2022-03-17,xG_ag,0.87,H,8668,Everton,Premier League,20
+1135,3610125,2022-03-17,xG_for,0.66,H,8668,Everton,Premier League,20
+1136,3610229,2022-03-18,xG_ag,1.16,A,8463,Leeds United,Premier League,30
+1137,3610229,2022-03-18,xG_for,2.06,A,8463,Leeds United,Premier League,30
+1138,3610229,2022-03-18,xG_ag,2.06,H,8602,Wolverhampton Wanderers,Premier League,30
+1139,3610229,2022-03-18,xG_for,1.16,H,8602,Wolverhampton Wanderers,Premier League,30
+1140,3610220,2022-03-19,xG_ag,1.33,H,10252,Aston Villa,Premier League,30
+1141,3610220,2022-03-19,xG_for,0.45,H,10252,Aston Villa,Premier League,30
+1142,3610220,2022-03-19,xG_ag,0.45,A,9825,Arsenal,Premier League,30
+1143,3610220,2022-03-19,xG_for,1.33,A,9825,Arsenal,Premier League,30
+1144,3610222,2022-03-20,xG_ag,1.34,H,8197,Leicester City,Premier League,30
+1145,3610222,2022-03-20,xG_for,0.99,H,8197,Leicester City,Premier League,30
+1146,3610222,2022-03-20,xG_ag,0.99,A,9937,Brentford,Premier League,30
+1147,3610222,2022-03-20,xG_for,1.34,A,9937,Brentford,Premier League,30
+1148,3610227,2022-03-20,xG_ag,0.62,H,8586,Tottenham Hotspur,Premier League,30
+1149,3610227,2022-03-20,xG_for,3.03,H,8586,Tottenham Hotspur,Premier League,30
+1150,3610227,2022-03-20,xG_ag,3.03,A,8654,West Ham United,Premier League,30
+1151,3610227,2022-03-20,xG_for,0.62,A,8654,West Ham United,Premier League,30
+1152,3610230,2022-04-02,xG_ag,1.36,A,10252,Aston Villa,Premier League,31
+1153,3610230,2022-04-02,xG_for,2.27,A,10252,Aston Villa,Premier League,31
+1154,3610230,2022-04-02,xG_ag,2.27,H,8602,Wolverhampton Wanderers,Premier League,31
+1155,3610230,2022-04-02,xG_for,1.36,H,8602,Wolverhampton Wanderers,Premier League,31
+1156,3610233,2022-04-02,xG_ag,0.8,H,10260,Manchester United,Premier League,31
+1157,3610233,2022-04-02,xG_for,0.93,H,10260,Manchester United,Premier League,31
+1158,3610233,2022-04-02,xG_ag,0.93,A,8197,Leicester City,Premier League,31
+1159,3610233,2022-04-02,xG_for,0.8,A,8197,Leicester City,Premier League,31
+1160,3610234,2022-04-02,xG_ag,0.64,H,8650,Liverpool,Premier League,31
+1161,3610234,2022-04-02,xG_for,2.22,H,8650,Liverpool,Premier League,31
+1162,3610234,2022-04-02,xG_ag,2.22,A,9817,Watford,Premier League,31
+1163,3610234,2022-04-02,xG_for,0.64,A,9817,Watford,Premier League,31
+1164,3610235,2022-04-02,xG_ag,1.42,H,8463,Leeds United,Premier League,31
+1165,3610235,2022-04-02,xG_for,1.18,H,8463,Leeds United,Premier League,31
+1166,3610235,2022-04-02,xG_ag,1.18,A,8466,Southampton,Premier League,31
+1167,3610235,2022-04-02,xG_for,1.42,A,8466,Southampton,Premier League,31
+1168,3610237,2022-04-02,xG_ag,1.83,H,8455,Chelsea,Premier League,31
+1169,3610237,2022-04-02,xG_for,1.34,H,8455,Chelsea,Premier League,31
+1170,3610237,2022-04-02,xG_ag,1.34,A,9937,Brentford,Premier League,31
+1171,3610237,2022-04-02,xG_for,1.83,A,9937,Brentford,Premier League,31
+1172,3610238,2022-04-02,xG_ag,1.79,H,8191,Burnley,Premier League,31
+1173,3610238,2022-04-02,xG_for,0.09,H,8191,Burnley,Premier League,31
+1174,3610238,2022-04-02,xG_ag,0.09,A,8456,Manchester City,Premier League,31
+1175,3610238,2022-04-02,xG_for,1.79,A,8456,Manchester City,Premier League,31
+1176,3610239,2022-04-02,xG_ag,0.37,H,10204,Brighton & Hove Albion,Premier League,31
+1177,3610239,2022-04-02,xG_for,2.87,H,10204,Brighton & Hove Albion,Premier League,31
+1178,3610239,2022-04-02,xG_ag,2.87,A,9850,Norwich City,Premier League,31
+1179,3610239,2022-04-02,xG_for,0.37,A,9850,Norwich City,Premier League,31
+1180,3610231,2022-04-03,xG_ag,0.66,H,8654,West Ham United,Premier League,31
+1181,3610231,2022-04-03,xG_for,1.23,H,8654,West Ham United,Premier League,31
+1182,3610231,2022-04-03,xG_ag,1.23,A,8668,Everton,Premier League,31
+1183,3610231,2022-04-03,xG_for,0.66,A,8668,Everton,Premier League,31
+1184,3610232,2022-04-03,xG_ag,3.07,A,10261,Newcastle United,Premier League,31
+1185,3610232,2022-04-03,xG_for,0.53,A,10261,Newcastle United,Premier League,31
+1186,3610232,2022-04-03,xG_ag,0.53,H,8586,Tottenham Hotspur,Premier League,31
+1187,3610232,2022-04-03,xG_for,3.07,H,8586,Tottenham Hotspur,Premier League,31
+1188,3610236,2022-04-04,xG_ag,1.51,A,9825,Arsenal,Premier League,31
+1189,3610236,2022-04-04,xG_for,0.84,A,9825,Arsenal,Premier League,31
+1190,3610236,2022-04-04,xG_ag,0.84,H,9826,Crystal Palace,Premier League,31
+1191,3610236,2022-04-04,xG_for,1.51,H,9826,Crystal Palace,Premier League,31
+1192,3610112,2022-04-06,xG_ag,2.4,H,8191,Burnley,Premier League,19
+1193,3610112,2022-04-06,xG_for,2.02,H,8191,Burnley,Premier League,19
+1194,3610112,2022-04-06,xG_ag,2.02,A,8668,Everton,Premier League,19
+1195,3610112,2022-04-06,xG_for,2.4,A,8668,Everton,Premier League,19
+1196,3610243,2022-04-08,xG_ag,0.41,H,10261,Newcastle United,Premier League,32
+1197,3610243,2022-04-08,xG_for,1.51,H,10261,Newcastle United,Premier League,32
+1198,3610243,2022-04-08,xG_ag,1.51,A,8602,Wolverhampton Wanderers,Premier League,32
+1199,3610243,2022-04-08,xG_for,0.41,A,8602,Wolverhampton Wanderers,Premier League,32
+1200,3610240,2022-04-09,xG_ag,1.07,A,8463,Leeds United,Premier League,32
+1201,3610240,2022-04-09,xG_for,0.73,A,8463,Leeds United,Premier League,32
+1202,3610240,2022-04-09,xG_ag,0.73,H,9817,Watford,Premier League,32
+1203,3610240,2022-04-09,xG_for,1.07,H,9817,Watford,Premier League,32
+1204,3610241,2022-04-09,xG_ag,0.49,A,8455,Chelsea,Premier League,32
+1205,3610241,2022-04-09,xG_for,4.18,A,8455,Chelsea,Premier League,32
+1206,3610241,2022-04-09,xG_ag,4.18,H,8466,Southampton,Premier League,32
+1207,3610241,2022-04-09,xG_for,0.49,H,8466,Southampton,Premier League,32
+1208,3610246,2022-04-09,xG_ag,0.38,A,10260,Manchester United,Premier League,32
+1209,3610246,2022-04-09,xG_for,0.77,A,10260,Manchester United,Premier League,32
+1210,3610246,2022-04-09,xG_ag,0.77,H,8668,Everton,Premier League,32
+1211,3610246,2022-04-09,xG_for,0.38,H,8668,Everton,Premier League,32
+1212,3610248,2022-04-09,xG_ag,1.06,H,10252,Aston Villa,Premier League,32
+1213,3610248,2022-04-09,xG_for,1.62,H,10252,Aston Villa,Premier League,32
+1214,3610248,2022-04-09,xG_ag,1.62,A,8586,Tottenham Hotspur,Premier League,32
+1215,3610248,2022-04-09,xG_for,1.06,A,8586,Tottenham Hotspur,Premier League,32
+1216,3610249,2022-04-09,xG_ag,1.91,A,10204,Brighton & Hove Albion,Premier League,32
+1217,3610249,2022-04-09,xG_for,0.58,A,10204,Brighton & Hove Albion,Premier League,32
+1218,3610249,2022-04-09,xG_ag,0.58,H,9825,Arsenal,Premier League,32
+1219,3610249,2022-04-09,xG_for,1.91,H,9825,Arsenal,Premier League,32
+1220,3610242,2022-04-10,xG_ag,2.02,A,8191,Burnley,Premier League,32
+1221,3610242,2022-04-10,xG_for,1.71,A,8191,Burnley,Premier League,32
+1222,3610242,2022-04-10,xG_ag,1.71,H,9850,Norwich City,Premier League,32
+1223,3610242,2022-04-10,xG_for,2.02,H,9850,Norwich City,Premier League,32
+1224,3610244,2022-04-10,xG_ag,1.31,H,8456,Manchester City,Premier League,32
+1225,3610244,2022-04-10,xG_for,1.26,H,8456,Manchester City,Premier League,32
+1226,3610244,2022-04-10,xG_ag,1.26,A,8650,Liverpool,Premier League,32
+1227,3610244,2022-04-10,xG_for,1.31,A,8650,Liverpool,Premier League,32
+1228,3610245,2022-04-10,xG_ag,1.66,H,8197,Leicester City,Premier League,32
+1229,3610245,2022-04-10,xG_for,0.98,H,8197,Leicester City,Premier League,32
+1230,3610245,2022-04-10,xG_ag,0.98,A,9826,Crystal Palace,Premier League,32
+1231,3610245,2022-04-10,xG_for,1.66,A,9826,Crystal Palace,Premier League,32
+1232,3610247,2022-04-10,xG_ag,1.42,A,8654,West Ham United,Premier League,32
+1233,3610247,2022-04-10,xG_for,0.31,A,8654,West Ham United,Premier League,32
+1234,3610247,2022-04-10,xG_ag,0.31,H,9937,Brentford,Premier League,32
+1235,3610247,2022-04-10,xG_for,1.42,H,9937,Brentford,Premier League,32
+1236,3610252,2022-04-16,xG_ag,1.86,H,9817,Watford,Premier League,33
+1237,3610252,2022-04-16,xG_for,1.74,H,9817,Watford,Premier League,33
+1238,3610252,2022-04-16,xG_ag,1.74,A,9937,Brentford,Premier League,33
+1239,3610252,2022-04-16,xG_for,1.86,A,9937,Brentford,Premier League,33
+1240,3610253,2022-04-16,xG_ag,0.5,A,10204,Brighton & Hove Albion,Premier League,33
+1241,3610253,2022-04-16,xG_for,0.62,A,10204,Brighton & Hove Albion,Premier League,33
+1242,3610253,2022-04-16,xG_ag,0.62,H,8586,Tottenham Hotspur,Premier League,33
+1243,3610253,2022-04-16,xG_for,0.5,H,8586,Tottenham Hotspur,Premier League,33
+1244,3610254,2022-04-16,xG_ag,1.7,H,8466,Southampton,Premier League,33
+1245,3610254,2022-04-16,xG_for,0.78,H,8466,Southampton,Premier League,33
+1246,3610254,2022-04-16,xG_ag,0.78,A,9825,Arsenal,Premier League,33
+1247,3610254,2022-04-16,xG_for,1.7,A,9825,Arsenal,Premier League,33
+1248,3610256,2022-04-16,xG_ag,1.53,H,10260,Manchester United,Premier League,33
+1249,3610256,2022-04-16,xG_for,1.96,H,10260,Manchester United,Premier League,33
+1250,3610256,2022-04-16,xG_ag,1.96,A,9850,Norwich City,Premier League,33
+1251,3610256,2022-04-16,xG_for,1.53,A,9850,Norwich City,Premier League,33
+1252,3610251,2022-04-17,xG_ag,2.23,A,8191,Burnley,Premier League,33
+1253,3610251,2022-04-17,xG_for,1.83,A,8191,Burnley,Premier League,33
+1254,3610251,2022-04-17,xG_ag,1.83,H,8654,West Ham United,Premier League,33
+1255,3610251,2022-04-17,xG_for,2.23,H,8654,West Ham United,Premier League,33
+1256,3610255,2022-04-17,xG_ag,0.64,H,10261,Newcastle United,Premier League,33
+1257,3610255,2022-04-17,xG_for,1.8,H,10261,Newcastle United,Premier League,33
+1258,3610255,2022-04-17,xG_ag,1.8,A,8197,Leicester City,Premier League,33
+1259,3610255,2022-04-17,xG_for,0.64,A,8197,Leicester City,Premier League,33
+1260,3610223,2022-04-19,xG_ag,1.97,A,10260,Manchester United,Premier League,30
+1261,3610223,2022-04-19,xG_for,0.1,A,10260,Manchester United,Premier League,30
+1262,3610223,2022-04-19,xG_ag,0.1,H,8650,Liverpool,Premier League,30
+1263,3610223,2022-04-19,xG_for,1.97,H,8650,Liverpool,Premier League,30
+1264,3610101,2022-04-20,xG_ag,1.76,A,8197,Leicester City,Premier League,18
+1265,3610101,2022-04-20,xG_for,0.91,A,8197,Leicester City,Premier League,18
+1266,3610101,2022-04-20,xG_ag,0.91,H,8668,Everton,Premier League,18
+1267,3610101,2022-04-20,xG_for,1.76,H,8668,Everton,Premier League,18
+1268,3610172,2022-04-20,xG_ag,2.03,H,8455,Chelsea,Premier League,25
+1269,3610172,2022-04-20,xG_for,0.68,H,8455,Chelsea,Premier League,25
+1270,3610172,2022-04-20,xG_ag,0.68,A,9825,Arsenal,Premier League,25
+1271,3610172,2022-04-20,xG_for,2.03,A,9825,Arsenal,Premier League,25
+1272,3610224,2022-04-20,xG_ag,1.25,A,10204,Brighton & Hove Albion,Premier League,30
+1273,3610224,2022-04-20,xG_for,0.16,A,10204,Brighton & Hove Albion,Premier League,30
+1274,3610224,2022-04-20,xG_ag,0.16,H,8456,Manchester City,Premier League,30
+1275,3610224,2022-04-20,xG_for,1.25,H,8456,Manchester City,Premier League,30
+1276,3610225,2022-04-20,xG_ag,0.46,H,10261,Newcastle United,Premier League,30
+1277,3610225,2022-04-20,xG_for,0.87,H,10261,Newcastle United,Premier League,30
+1278,3610225,2022-04-20,xG_ag,0.87,A,9826,Crystal Palace,Premier League,30
+1279,3610225,2022-04-20,xG_for,0.46,A,9826,Crystal Palace,Premier League,30
+1280,3610221,2022-04-21,xG_ag,0.9,H,8191,Burnley,Premier League,30
+1281,3610221,2022-04-21,xG_for,1.62,H,8191,Burnley,Premier League,30
+1282,3610221,2022-04-21,xG_ag,1.62,A,8466,Southampton,Premier League,30
+1283,3610221,2022-04-21,xG_for,0.9,A,8466,Southampton,Premier League,30
+1284,3610260,2022-04-23,xG_ag,0.63,A,10261,Newcastle United,Premier League,34
+1285,3610260,2022-04-23,xG_for,1.95,A,10261,Newcastle United,Premier League,34
+1286,3610260,2022-04-23,xG_ag,1.95,H,9850,Norwich City,Premier League,34
+1287,3610260,2022-04-23,xG_for,0.63,H,9850,Norwich City,Premier League,34
+1288,3610261,2022-04-23,xG_ag,0.48,H,8456,Manchester City,Premier League,34
+1289,3610261,2022-04-23,xG_for,3.68,H,8456,Manchester City,Premier League,34
+1290,3610261,2022-04-23,xG_ag,3.68,A,9817,Watford,Premier League,34
+1291,3610261,2022-04-23,xG_for,0.48,A,9817,Watford,Premier League,34
+1292,3610263,2022-04-23,xG_ag,0.3,A,10252,Aston Villa,Premier League,34
+1293,3610263,2022-04-23,xG_for,0.86,A,10252,Aston Villa,Premier League,34
+1294,3610263,2022-04-23,xG_ag,0.86,H,8197,Leicester City,Premier League,34
+1295,3610263,2022-04-23,xG_for,0.3,H,8197,Leicester City,Premier League,34
+1296,3610268,2022-04-23,xG_ag,0.89,A,8586,Tottenham Hotspur,Premier League,34
+1297,3610268,2022-04-23,xG_for,0.6,A,8586,Tottenham Hotspur,Premier League,34
+1298,3610268,2022-04-23,xG_ag,0.6,H,9937,Brentford,Premier League,34
+1299,3610268,2022-04-23,xG_for,0.89,H,9937,Brentford,Premier League,34
+1300,3610269,2022-04-23,xG_ag,2.61,A,10260,Manchester United,Premier League,34
+1301,3610269,2022-04-23,xG_for,1.78,A,10260,Manchester United,Premier League,34
+1302,3610269,2022-04-23,xG_ag,1.78,H,9825,Arsenal,Premier League,34
+1303,3610269,2022-04-23,xG_for,2.61,H,9825,Arsenal,Premier League,34
+1304,3610262,2022-04-24,xG_ag,0.4,H,8650,Liverpool,Premier League,34
+1305,3610262,2022-04-24,xG_for,2.07,H,8650,Liverpool,Premier League,34
+1306,3610262,2022-04-24,xG_ag,2.07,A,8668,Everton,Premier League,34
+1307,3610262,2022-04-24,xG_for,0.4,A,8668,Everton,Premier League,34
+1308,3610265,2022-04-24,xG_ag,0.48,H,8455,Chelsea,Premier League,34
+1309,3610265,2022-04-24,xG_for,3.02,H,8455,Chelsea,Premier League,34
+1310,3610265,2022-04-24,xG_ag,3.02,A,8654,West Ham United,Premier League,34
+1311,3610265,2022-04-24,xG_for,0.48,A,8654,West Ham United,Premier League,34
+1312,3610266,2022-04-24,xG_ag,0.63,H,8191,Burnley,Premier League,34
+1313,3610266,2022-04-24,xG_for,1.4,H,8191,Burnley,Premier League,34
+1314,3610266,2022-04-24,xG_ag,1.4,A,8602,Wolverhampton Wanderers,Premier League,34
+1315,3610266,2022-04-24,xG_for,0.63,A,8602,Wolverhampton Wanderers,Premier League,34
+1316,3610267,2022-04-24,xG_ag,0.86,H,10204,Brighton & Hove Albion,Premier League,34
+1317,3610267,2022-04-24,xG_for,1.66,H,10204,Brighton & Hove Albion,Premier League,34
+1318,3610267,2022-04-24,xG_ag,1.66,A,8466,Southampton,Premier League,34
+1319,3610267,2022-04-24,xG_for,0.86,A,8466,Southampton,Premier League,34
+1320,3610264,2022-04-25,xG_ag,1.88,A,8463,Leeds United,Premier League,34
+1321,3610264,2022-04-25,xG_for,0.47,A,8463,Leeds United,Premier League,34
+1322,3610264,2022-04-25,xG_ag,0.47,H,9826,Crystal Palace,Premier League,34
+1323,3610264,2022-04-25,xG_for,1.88,H,9826,Crystal Palace,Premier League,34
+1324,3610296,2022-04-28,xG_ag,1.91,H,10260,Manchester United,Premier League,37
+1325,3610296,2022-04-28,xG_for,0.54,H,10260,Manchester United,Premier League,37
+1326,3610296,2022-04-28,xG_ag,0.54,A,8455,Chelsea,Premier League,37
+1327,3610296,2022-04-28,xG_for,1.91,A,8455,Chelsea,Premier League,37
+1328,3610270,2022-04-30,xG_ag,0.66,A,10204,Brighton & Hove Albion,Premier League,35
+1329,3610270,2022-04-30,xG_for,2.64,A,10204,Brighton & Hove Albion,Premier League,35
+1330,3610270,2022-04-30,xG_ag,2.64,H,8602,Wolverhampton Wanderers,Premier League,35
+1331,3610270,2022-04-30,xG_for,0.66,H,8602,Wolverhampton Wanderers,Premier League,35
+1332,3610272,2022-04-30,xG_ag,1.04,A,8191,Burnley,Premier League,35
+1333,3610272,2022-04-30,xG_for,1.63,A,8191,Burnley,Premier League,35
+1334,3610272,2022-04-30,xG_ag,1.63,H,9817,Watford,Premier League,35
+1335,3610272,2022-04-30,xG_for,1.04,H,9817,Watford,Premier League,35
+1336,3610274,2022-04-30,xG_ag,1.1,H,8466,Southampton,Premier League,35
+1337,3610274,2022-04-30,xG_for,0.62,H,8466,Southampton,Premier League,35
+1338,3610274,2022-04-30,xG_ag,0.62,A,9826,Crystal Palace,Premier League,35
+1339,3610274,2022-04-30,xG_for,1.1,A,9826,Crystal Palace,Premier League,35
+1340,3610275,2022-04-30,xG_ag,2.39,H,10261,Newcastle United,Premier League,35
+1341,3610275,2022-04-30,xG_for,0.2,H,10261,Newcastle United,Premier League,35
+1342,3610275,2022-04-30,xG_ag,0.2,A,8650,Liverpool,Premier League,35
+1343,3610275,2022-04-30,xG_for,2.39,A,8650,Liverpool,Premier League,35
+1344,3610277,2022-04-30,xG_ag,1.3,A,8456,Manchester City,Premier League,35
+1345,3610277,2022-04-30,xG_for,2.5,A,8456,Manchester City,Premier League,35
+1346,3610277,2022-04-30,xG_ag,2.5,H,8463,Leeds United,Premier League,35
+1347,3610277,2022-04-30,xG_for,1.3,H,8463,Leeds United,Premier League,35
+1348,3610279,2022-04-30,xG_ag,0.53,H,10252,Aston Villa,Premier League,35
+1349,3610279,2022-04-30,xG_for,1.82,H,10252,Aston Villa,Premier League,35
+1350,3610279,2022-04-30,xG_ag,1.82,A,9850,Norwich City,Premier League,35
+1351,3610279,2022-04-30,xG_for,0.53,A,9850,Norwich City,Premier League,35
+1352,3610271,2022-05-01,xG_ag,0.93,H,8654,West Ham United,Premier League,35
+1353,3610271,2022-05-01,xG_for,0.52,H,8654,West Ham United,Premier League,35
+1354,3610271,2022-05-01,xG_ag,0.52,A,9825,Arsenal,Premier League,35
+1355,3610271,2022-05-01,xG_for,0.93,A,9825,Arsenal,Premier League,35
+1356,3610273,2022-05-01,xG_ag,1.23,A,8197,Leicester City,Premier League,35
+1357,3610273,2022-05-01,xG_for,0.5,A,8197,Leicester City,Premier League,35
+1358,3610273,2022-05-01,xG_ag,0.5,H,8586,Tottenham Hotspur,Premier League,35
+1359,3610273,2022-05-01,xG_for,1.23,H,8586,Tottenham Hotspur,Premier League,35
+1360,3610278,2022-05-01,xG_ag,0.81,A,8455,Chelsea,Premier League,35
+1361,3610278,2022-05-01,xG_for,0.87,A,8455,Chelsea,Premier League,35
+1362,3610278,2022-05-01,xG_ag,0.87,H,8668,Everton,Premier League,35
+1363,3610278,2022-05-01,xG_for,0.81,H,8668,Everton,Premier League,35
+1364,3610276,2022-05-02,xG_ag,0.64,H,10260,Manchester United,Premier League,35
+1365,3610276,2022-05-02,xG_for,2.02,H,10260,Manchester United,Premier League,35
+1366,3610276,2022-05-02,xG_ag,2.02,A,9937,Brentford,Premier League,35
+1367,3610276,2022-05-02,xG_for,0.64,A,9937,Brentford,Premier League,35
+1368,3610282,2022-05-07,xG_ag,1.33,A,8586,Tottenham Hotspur,Premier League,36
+1369,3610282,2022-05-07,xG_for,0.9,A,8586,Tottenham Hotspur,Premier League,36
+1370,3610282,2022-05-07,xG_ag,0.9,H,8650,Liverpool,Premier League,36
+1371,3610282,2022-05-07,xG_for,1.33,H,8650,Liverpool,Premier League,36
+1372,3610284,2022-05-07,xG_ag,2.23,A,9817,Watford,Premier League,36
+1373,3610284,2022-05-07,xG_for,0.45,A,9817,Watford,Premier League,36
+1374,3610284,2022-05-07,xG_ag,0.45,H,9826,Crystal Palace,Premier League,36
+1375,3610284,2022-05-07,xG_for,2.23,H,9826,Crystal Palace,Premier League,36
+1376,3610285,2022-05-07,xG_ag,2.02,H,8455,Chelsea,Premier League,36
+1377,3610285,2022-05-07,xG_for,1.73,H,8455,Chelsea,Premier League,36
+1378,3610285,2022-05-07,xG_ag,1.73,A,8602,Wolverhampton Wanderers,Premier League,36
+1379,3610285,2022-05-07,xG_for,2.02,A,8602,Wolverhampton Wanderers,Premier League,36
+1380,3610286,2022-05-07,xG_ag,1.9,A,10252,Aston Villa,Premier League,36
+1381,3610286,2022-05-07,xG_for,2.07,A,10252,Aston Villa,Premier League,36
+1382,3610286,2022-05-07,xG_ag,2.07,H,8191,Burnley,Premier League,36
+1383,3610286,2022-05-07,xG_for,1.9,H,8191,Burnley,Premier League,36
+1384,3610287,2022-05-07,xG_ag,0.85,H,10204,Brighton & Hove Albion,Premier League,36
+1385,3610287,2022-05-07,xG_for,2.35,H,10204,Brighton & Hove Albion,Premier League,36
+1386,3610287,2022-05-07,xG_ag,2.35,A,10260,Manchester United,Premier League,36
+1387,3610287,2022-05-07,xG_for,0.85,A,10260,Manchester United,Premier League,36
+1388,3610288,2022-05-07,xG_ag,2.82,A,8466,Southampton,Premier League,36
+1389,3610288,2022-05-07,xG_for,1.37,A,8466,Southampton,Premier League,36
+1390,3610288,2022-05-07,xG_ag,1.37,H,9937,Brentford,Premier League,36
+1391,3610288,2022-05-07,xG_for,2.82,H,9937,Brentford,Premier League,36
+1392,3610280,2022-05-08,xG_ag,0.78,A,8654,West Ham United,Premier League,36
+1393,3610280,2022-05-08,xG_for,3.13,A,8654,West Ham United,Premier League,36
+1394,3610280,2022-05-08,xG_ag,3.13,H,9850,Norwich City,Premier League,36
+1395,3610280,2022-05-08,xG_for,0.78,H,9850,Norwich City,Premier League,36
+1396,3610281,2022-05-08,xG_ag,3.18,A,10261,Newcastle United,Premier League,36
+1397,3610281,2022-05-08,xG_for,0.82,A,10261,Newcastle United,Premier League,36
+1398,3610281,2022-05-08,xG_ag,0.82,H,8456,Manchester City,Premier League,36
+1399,3610281,2022-05-08,xG_for,3.18,H,8456,Manchester City,Premier League,36
+1400,3610283,2022-05-08,xG_ag,1.12,H,8197,Leicester City,Premier League,36
+1401,3610283,2022-05-08,xG_for,1.51,H,8197,Leicester City,Premier League,36
+1402,3610283,2022-05-08,xG_ag,1.51,A,8668,Everton,Premier League,36
+1403,3610283,2022-05-08,xG_for,1.12,A,8668,Everton,Premier League,36
+1404,3610289,2022-05-08,xG_ag,2.0,A,8463,Leeds United,Premier League,36
+1405,3610289,2022-05-08,xG_for,0.31,A,8463,Leeds United,Premier League,36
+1406,3610289,2022-05-08,xG_ag,0.31,H,9825,Arsenal,Premier League,36
+1407,3610289,2022-05-08,xG_for,2.0,H,9825,Arsenal,Premier League,36
+1408,3610259,2022-05-10,xG_ag,1.85,H,10252,Aston Villa,Premier League,33
+1409,3610259,2022-05-10,xG_for,1.56,H,10252,Aston Villa,Premier League,33
+1410,3610259,2022-05-10,xG_ag,1.56,A,8650,Liverpool,Premier League,33
+1411,3610259,2022-05-10,xG_for,1.85,A,8650,Liverpool,Premier League,33
+1412,3610136,2022-05-11,xG_ag,1.06,H,8197,Leicester City,Premier League,21
+1413,3610136,2022-05-11,xG_for,2.0,H,8197,Leicester City,Premier League,21
+1414,3610136,2022-05-11,xG_ag,2.0,A,9850,Norwich City,Premier League,21
+1415,3610136,2022-05-11,xG_for,1.06,A,9850,Norwich City,Premier League,21
+1416,3610228,2022-05-11,xG_ag,0.3,A,8668,Everton,Premier League,30
+1417,3610228,2022-05-11,xG_for,1.06,A,8668,Everton,Premier League,30
+1418,3610228,2022-05-11,xG_ag,1.06,H,9817,Watford,Premier League,30
+1419,3610228,2022-05-11,xG_for,0.3,H,9817,Watford,Premier League,30
+1420,3610250,2022-05-11,xG_ag,0.53,A,8456,Manchester City,Premier League,33
+1421,3610250,2022-05-11,xG_for,2.46,A,8456,Manchester City,Premier League,33
+1422,3610250,2022-05-11,xG_ag,2.46,H,8602,Wolverhampton Wanderers,Premier League,33
+1423,3610250,2022-05-11,xG_for,0.53,H,8602,Wolverhampton Wanderers,Premier League,33
+1424,3610257,2022-05-11,xG_ag,0.42,A,8455,Chelsea,Premier League,33
+1425,3610257,2022-05-11,xG_for,1.35,A,8455,Chelsea,Premier League,33
+1426,3610257,2022-05-11,xG_ag,1.35,H,8463,Leeds United,Premier League,33
+1427,3610257,2022-05-11,xG_for,0.42,H,8463,Leeds United,Premier League,33
+1428,3610147,2022-05-12,xG_ag,0.49,H,8586,Tottenham Hotspur,Premier League,22
+1429,3610147,2022-05-12,xG_for,2.84,H,8586,Tottenham Hotspur,Premier League,22
+1430,3610147,2022-05-12,xG_ag,2.84,A,9825,Arsenal,Premier League,22
+1431,3610147,2022-05-12,xG_for,0.49,A,9825,Arsenal,Premier League,22
+1432,3610290,2022-05-15,xG_ag,1.05,H,8602,Wolverhampton Wanderers,Premier League,37
+1433,3610290,2022-05-15,xG_for,0.89,H,8602,Wolverhampton Wanderers,Premier League,37
+1434,3610290,2022-05-15,xG_ag,0.89,A,9850,Norwich City,Premier League,37
+1435,3610290,2022-05-15,xG_for,1.05,A,9850,Norwich City,Premier League,37
+1436,3610291,2022-05-15,xG_ag,1.07,A,8456,Manchester City,Premier League,37
+1437,3610291,2022-05-15,xG_for,2.43,A,8456,Manchester City,Premier League,37
+1438,3610291,2022-05-15,xG_ag,2.43,H,8654,West Ham United,Premier League,37
+1439,3610291,2022-05-15,xG_for,1.07,H,8654,West Ham United,Premier League,37
+1440,3610292,2022-05-15,xG_ag,1.42,A,8197,Leicester City,Premier League,37
+1441,3610292,2022-05-15,xG_for,2.51,A,8197,Leicester City,Premier League,37
+1442,3610292,2022-05-15,xG_ag,2.51,H,9817,Watford,Premier League,37
+1443,3610292,2022-05-15,xG_for,1.42,H,9817,Watford,Premier League,37
+1444,3610293,2022-05-15,xG_ag,2.18,A,8191,Burnley,Premier League,37
+1445,3610293,2022-05-15,xG_for,0.68,A,8191,Burnley,Premier League,37
+1446,3610293,2022-05-15,xG_ag,0.68,H,8586,Tottenham Hotspur,Premier League,37
+1447,3610293,2022-05-15,xG_for,2.18,H,8586,Tottenham Hotspur,Premier League,37
+1448,3610297,2022-05-15,xG_ag,1.67,A,10204,Brighton & Hove Albion,Premier League,37
+1449,3610297,2022-05-15,xG_for,2.3,A,10204,Brighton & Hove Albion,Premier League,37
+1450,3610297,2022-05-15,xG_ag,2.3,H,8463,Leeds United,Premier League,37
+1451,3610297,2022-05-15,xG_for,1.67,H,8463,Leeds United,Premier League,37
+1452,3610298,2022-05-15,xG_ag,2.68,H,8668,Everton,Premier League,37
+1453,3610298,2022-05-15,xG_for,2.72,H,8668,Everton,Premier League,37
+1454,3610298,2022-05-15,xG_ag,2.72,A,9937,Brentford,Premier League,37
+1455,3610298,2022-05-15,xG_for,2.68,A,9937,Brentford,Premier League,37
+1456,3610299,2022-05-15,xG_ag,1.42,H,10252,Aston Villa,Premier League,37
+1457,3610299,2022-05-15,xG_for,0.99,H,10252,Aston Villa,Premier League,37
+1458,3610299,2022-05-15,xG_ag,0.99,A,9826,Crystal Palace,Premier League,37
+1459,3610299,2022-05-15,xG_for,1.42,A,9826,Crystal Palace,Premier League,37
+1460,3610295,2022-05-16,xG_ag,0.56,H,10261,Newcastle United,Premier League,37
+1461,3610295,2022-05-16,xG_for,1.61,H,10261,Newcastle United,Premier League,37
+1462,3610295,2022-05-16,xG_ag,1.61,A,9825,Arsenal,Premier League,37
+1463,3610295,2022-05-16,xG_for,0.56,A,9825,Arsenal,Premier League,37
+1464,3610294,2022-05-17,xG_ag,1.3,H,8466,Southampton,Premier League,37
+1465,3610294,2022-05-17,xG_for,0.11,H,8466,Southampton,Premier League,37
+1466,3610294,2022-05-17,xG_ag,0.11,A,8650,Liverpool,Premier League,37
+1467,3610294,2022-05-17,xG_for,1.3,A,8650,Liverpool,Premier League,37
+1468,3610100,2022-05-19,xG_ag,1.6,H,10252,Aston Villa,Premier League,18
+1469,3610100,2022-05-19,xG_for,1.46,H,10252,Aston Villa,Premier League,18
+1470,3610100,2022-05-19,xG_ag,1.46,A,8191,Burnley,Premier League,18
+1471,3610100,2022-05-19,xG_for,1.6,A,8191,Burnley,Premier League,18
+1472,3610193,2022-05-19,xG_ag,1.63,A,8197,Leicester City,Premier League,27
+1473,3610193,2022-05-19,xG_for,0.08,A,8197,Leicester City,Premier League,27
+1474,3610193,2022-05-19,xG_ag,0.08,H,8455,Chelsea,Premier League,27
+1475,3610193,2022-05-19,xG_for,1.63,H,8455,Chelsea,Premier League,27
+1476,3610258,2022-05-19,xG_ag,1.12,H,8668,Everton,Premier League,33
+1477,3610258,2022-05-19,xG_for,0.77,H,8668,Everton,Premier League,33
+1478,3610258,2022-05-19,xG_ag,0.77,A,9826,Crystal Palace,Premier League,33
+1479,3610258,2022-05-19,xG_for,1.12,A,9826,Crystal Palace,Premier League,33
+1480,3610300,2022-05-22,xG_ag,4.35,A,8668,Everton,Premier League,38
+1481,3610300,2022-05-22,xG_for,1.13,A,8668,Everton,Premier League,38
+1482,3610300,2022-05-22,xG_ag,1.13,H,9825,Arsenal,Premier League,38
+1483,3610300,2022-05-22,xG_for,4.35,H,9825,Arsenal,Premier League,38
+1484,3610301,2022-05-22,xG_ag,0.84,A,8463,Leeds United,Premier League,38
+1485,3610301,2022-05-22,xG_for,1.29,A,8463,Leeds United,Premier League,38
+1486,3610301,2022-05-22,xG_ag,1.29,H,9937,Brentford,Premier League,38
+1487,3610301,2022-05-22,xG_for,0.84,H,9937,Brentford,Premier League,38
+1488,3610302,2022-05-22,xG_ag,0.22,H,10204,Brighton & Hove Albion,Premier League,38
+1489,3610302,2022-05-22,xG_for,1.57,H,10204,Brighton & Hove Albion,Premier League,38
+1490,3610302,2022-05-22,xG_ag,1.57,A,8654,West Ham United,Premier League,38
+1491,3610302,2022-05-22,xG_for,0.22,A,8654,West Ham United,Premier League,38
+1492,3610303,2022-05-22,xG_ag,1.62,A,10261,Newcastle United,Premier League,38
+1493,3610303,2022-05-22,xG_for,1.81,A,10261,Newcastle United,Premier League,38
+1494,3610303,2022-05-22,xG_ag,1.81,H,8191,Burnley,Premier League,38
+1495,3610303,2022-05-22,xG_for,1.62,H,8191,Burnley,Premier League,38
+1496,3610304,2022-05-22,xG_ag,0.81,H,8455,Chelsea,Premier League,38
+1497,3610304,2022-05-22,xG_for,2.26,H,8455,Chelsea,Premier League,38
+1498,3610304,2022-05-22,xG_ag,2.26,A,9817,Watford,Premier League,38
+1499,3610304,2022-05-22,xG_for,0.81,A,9817,Watford,Premier League,38
+1500,3610305,2022-05-22,xG_ag,0.63,A,10260,Manchester United,Premier League,38
+1501,3610305,2022-05-22,xG_for,0.75,A,10260,Manchester United,Premier League,38
+1502,3610305,2022-05-22,xG_ag,0.75,H,9826,Crystal Palace,Premier League,38
+1503,3610305,2022-05-22,xG_for,0.63,H,9826,Crystal Palace,Premier League,38
+1504,3610306,2022-05-22,xG_ag,1.14,H,8197,Leicester City,Premier League,38
+1505,3610306,2022-05-22,xG_for,3.45,H,8197,Leicester City,Premier League,38
+1506,3610306,2022-05-22,xG_ag,3.45,A,8466,Southampton,Premier League,38
+1507,3610306,2022-05-22,xG_for,1.14,A,8466,Southampton,Premier League,38
+1508,3610307,2022-05-22,xG_ag,3.17,A,8602,Wolverhampton Wanderers,Premier League,38
+1509,3610307,2022-05-22,xG_for,1.26,A,8602,Wolverhampton Wanderers,Premier League,38
+1510,3610307,2022-05-22,xG_ag,1.26,H,8650,Liverpool,Premier League,38
+1511,3610307,2022-05-22,xG_for,3.17,H,8650,Liverpool,Premier League,38
+1512,3610308,2022-05-22,xG_ag,3.36,A,10252,Aston Villa,Premier League,38
+1513,3610308,2022-05-22,xG_for,0.24,A,10252,Aston Villa,Premier League,38
+1514,3610308,2022-05-22,xG_ag,0.24,H,8456,Manchester City,Premier League,38
+1515,3610308,2022-05-22,xG_for,3.36,H,8456,Manchester City,Premier League,38
+1516,3610309,2022-05-22,xG_ag,0.45,A,8586,Tottenham Hotspur,Premier League,38
+1517,3610309,2022-05-22,xG_for,3.53,A,8586,Tottenham Hotspur,Premier League,38
+1518,3610309,2022-05-22,xG_ag,3.53,H,9850,Norwich City,Premier League,38
+1519,3610309,2022-05-22,xG_for,0.45,H,9850,Norwich City,Premier League,38
