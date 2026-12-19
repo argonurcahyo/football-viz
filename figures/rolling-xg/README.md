@@ -1,6 +1,6 @@
 # figures/rolling-xg
 
-Output rolling xG (tahap 3) dari notebook `src/2-processing/rolling-xg/`. Disusun per **tema** lalu per jenis output; nama file di `pl-light/` dan `pl-dark/` sama persis.
+Output rolling xG (tahap 3) dari notebook `src/2-processing/rolling-xg/`. Disusun per **tema** lalu per jenis output; nama file di tema light dan dark sama persis.
 
 ```text
 figures/rolling-xg/
@@ -15,6 +15,17 @@ figures/rolling-xg/
   pl-dark/                          # tema Premier League dark — struktur & nama file sama
     per-season/epl_2020_2021.png … epl_2026_2027.png
     multiseason/epl_multiseason_2020_2027_{story,post}_{1,2}.png
+  laliga-light/                     # tema LaLiga light (config/themes.json → laliga-light)
+    per-season/
+      laliga_2020_2021.png … laliga_2026_2027.png
+    multiseason/
+      laliga_multiseason_2020_2027_story_1.png
+      laliga_multiseason_2020_2027_story_2.png
+      laliga_multiseason_2020_2027_post_1.png
+      laliga_multiseason_2020_2027_post_2.png
+  laliga-dark/                      # tema LaLiga dark — struktur & nama file sama
+    per-season/laliga_2020_2021.png … laliga_2026_2027.png
+    multiseason/laliga_multiseason_2020_2027_{story,post}_{1,2}.png
   legacy/                           # arsip multi-season/tutorial lama, tidak dipakai pipeline aktif
     brighton_rolling.png
     bundesliga_xg_rolling.png
@@ -27,20 +38,21 @@ figures/rolling-xg/
 
 ## Cara render
 
-- Tema aktif EPL di `config/leagues.json` → `epl.theme = "pl-light"`; output masuk `pl-light/`.
-- Varian dark: tambahkan `-p THEME_OVERRIDE pl-dark` → otomatis masuk `pl-dark/` (nama file tanpa sufiks).
+- Tema aktif liga di `config/leagues.json` → `theme` (`epl.theme = "pl-light"`, `laliga.theme = "laliga-light"`); output masuk folder tema tersebut.
+- Varian dark: tambahkan `-p THEME_OVERRIDE pl-dark` / `laliga-dark` → otomatis masuk folder dark (nama file tanpa sufiks).
 - `OUTPUT_SUFFIX` (opsional) menambah sufiks nama file untuk percobaan/preview tanpa menimpa file utama.
+- Multiseason LaLiga memakai grid 3×6 (`-p NCOLS 3 -p NROWS 6`): 31 klub → 2 halaman (18 + 13 klub); lebar kolom sama dengan EPL agar label musim tidak sempit. EPL memakai default 3×5 (30 klub → 2 halaman @15).
 
 ```bash
 # dari src/2-processing/rolling-xg
-papermill xg_rolling.ipynb out.ipynb -p SEASON 2026/2027
-papermill xg_rolling.ipynb out_dark.ipynb -p SEASON 2026/2027 -p THEME_OVERRIDE pl-dark
-papermill xg_rolling_multiseason.ipynb out_ms.ipynb
-papermill xg_rolling_multiseason.ipynb out_ms_dark.ipynb -p THEME_OVERRIDE pl-dark
+papermill xg_rolling.ipynb out.ipynb -p LEAGUE laliga -p SEASON 2026/2027
+papermill xg_rolling.ipynb out_dark.ipynb -p LEAGUE laliga -p SEASON 2026/2027 -p THEME_OVERRIDE laliga-dark
+papermill xg_rolling_multiseason.ipynb out_ms.ipynb -p LEAGUE laliga -p NCOLS 3 -p NROWS 6
+papermill xg_rolling_multiseason.ipynb out_ms_dark.ipynb -p LEAGUE laliga -p NCOLS 3 -p NROWS 6 -p THEME_OVERRIDE laliga-dark
 ```
 
 ## Isi visual
 
-- **per-season**: rolling 10 gameweek, sumbu Y seragam 0–4, tick `GW` seragam untuk semua kartu (`GW1/GW19/GW38` untuk season 38 match, `GW1/GW8/GW15` untuk 2026/27 yang baru 15 match), shaded + garis putus-putus `partial avg`, pill `Ongoing season` + kalender progres untuk `2026_2027`, kartu `How to read` + `Source: FotMob match xG` di slot kosong.
-- **multiseason**: 30 klub (2 halaman × 15 klub), rolling kontinu antar season berurutan, gap musim tanpa klub berlabel `relegated` / `not in PL`, rolling reset setelah gap; catatan `*26/27 ongoing`.
-- Font Premier Sans diunduh otomatis ke `assets/fonts/` (gitignored); token warna/spacing ada di `config/themes.json`.
+- **per-season**: rolling 10 gameweek, sumbu Y seragam 0–4, tick `GW` seragam untuk semua kartu (mis. `GW1/GW19/GW38` untuk 38 match per tim, `GW1/GW9/GW17` untuk 2026/27 yang sudah 16–17 match per tim), shaded + garis putus-putus `partial avg`, pill `Ongoing season` + kalender progres untuk `2026_2027`, kartu `How to read` + `Source: FotMob match xG` di slot kosong.
+- **multiseason**: rolling kontinu antar season berurutan, gap musim tanpa klub berlabel `relegated` / `not in <liga>`, rolling reset setelah gap; catatan `*26/27 ongoing`.
+- Font Premier Sans untuk tema PL (diunduh otomatis ke `assets/fonts/`, gitignored); tema LaLiga memakai font resmi LaLiga Text + LaLiga Headline yang juga diunduh otomatis dari `assets.laliga.com` (gitignored). Token warna/spacing ada di `config/themes.json`.

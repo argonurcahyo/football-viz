@@ -15,15 +15,15 @@ Single source of truth untuk liga football yang dipakai scraper xG (`src/1-acqui
 
 ## Tema (`config/themes.json`)
 
-Registry token desain per brand liga: `base` (spacing, radius, skala tipografi) + token warna/logo/font per tema. Tema `pl-light` dan `pl-dark` diambil dari token resmi premierleague.com (light & dark theme). Notebook `xg_rolling.ipynb` membaca `cfg["theme"]`; bisa dioverride saat run untuk preview tanpa mengubah config:
+Registry token desain per brand liga: `base` (spacing, radius, skala tipografi) + token warna/logo/font per tema. Tema `pl-light` dan `pl-dark` diambil dari token resmi premierleague.com (light & dark theme). Tema `laliga-light` dan `laliga-dark` diadopsi dari token desain resmi laliga.com: brand red `#FF4B44`, blue `#0077C8`, light blue `#84D4FA`, ink navy `#00001B`, netral `#FAFAFA`–`#00000A`, ocean dark `#0C1B23`/`#293D45`, accent gradient kuning/oranye/hijau/cyan/purple situs. Notebook `xg_rolling.ipynb` membaca `cfg["theme"]`; bisa dioverride saat run untuk preview tanpa mengubah config:
 
 ```bash
 papermill xg_rolling.ipynb out.ipynb -p SEASON 2026/2027 -p THEME_OVERRIDE pl-dark -p OUTPUT_SUFFIX _dark
 ```
 
-Semua output EPL tersedia dalam dua tema: versi utama (`pl-light`) dan versi `_dark.png` (`pl-dark`). Token dark mencakup `plot_bg` (`#37003C`), `tick`, `tick_bold`, `grid_lw`, `line_width`, `fill_alpha`, `badge_for_fg`/`badge_against_fg`, `logo_chip`/`club_logo_chip`, `gap_fill`.
+Output EPL tersedia dalam `pl-light` (utama) dan `pl-dark`; output LaLiga tersedia dalam `laliga-light` (utama) dan `laliga-dark`. Token dark mencakup `plot_bg`, `tick`, `tick_bold`, `grid_lw`, `line_width`, `fill_alpha`, `badge_for_fg`/`badge_against_fg`, `logo_chip`/`club_logo_chip`, `gap_fill`.
 
-Font Premier Sans diunduh otomatis ke `assets/fonts/` (gitignored, proprietary) oleh tema dengan `"font_source": "pl"`; tema lain memakai Arial fallback.
+Font Premier Sans diunduh otomatis ke `assets/fonts/` (gitignored, proprietary) oleh tema `"font_source": "pl"`; tema LaLiga memakai `"font_source": "laliga"` yang mengunduh LaLiga Text (regular/bold) dan LaLiga Headline (untuk judul) dari `assets.laliga.com` ke folder yang sama (gitignored).
 
 ## Konvensi turunan
 
