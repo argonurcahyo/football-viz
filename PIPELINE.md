@@ -51,12 +51,12 @@ TAHAP 1: AKUISISI            TAHAP 2: PROCESSING            TAHAP 3: OUTPUT
 
 ```bash
 # 1) akuisisi (dari folder src/1-acquisition)
-papermill fotmob_xg_scraper.ipynb out.ipynb -p LEAGUES '["mls"]' -p SEASONS '["2025/2026"]'
+papermill fotmob_xg_scraper.ipynb out.ipynb -p LEAGUES '["mls"]' -p SEASONS '["2025/2026"]' --log-output
 # 2) viz (dari folder src/2-processing/rolling-xg)
 papermill xg_rolling.ipynb out.ipynb -p LEAGUE mls -p SEASON 2025/2026
 ```
 
-Atau lewat Jupyter/VSCode: ubah cell **Parameters** bertag `parameters` di kedua notebook lalu *Run All*.
+Di terminal, tambahkan `--log-output` pada papermill agar print progress scraper (`PROGRESS_EVERY`, elapsed, ETA) tampil live. Atau lewat Jupyter/VSCode: ubah cell **Parameters** bertag `parameters` di kedua notebook lalu *Run All*.
 
 **Update season baru** — jalankan scraper dengan `SEASONS = "auto"`: semua season di `allAvailableSeasons` FotMob yang belum punya file akan di-scrape; season yang sudah ada dilewati, dan scrape bisa di-resume jika terputus. Setelah itu jalankan notebook viz dengan `SEASON` baru.
 
@@ -64,11 +64,11 @@ Atau lewat Jupyter/VSCode: ubah cell **Parameters** bertag `parameters` di kedua
 
 | Bucket | Isi | Dipakai oleh viz |
 |---|---|---|
-| `match-xg/` | xG long-format per liga-season: EPL 2022/23–2025/26 & LaLiga 2022/23–2025/26 (baru, lengkap; LaLiga 2023/24 379 match) + season berjalan EPL 2026/27 & LaLiga 2026/27 (snapshot) + dataset lama 2020/21-2022/23 untuk Serie A, Bundesliga, Ligue 1, Eredivisie, Liga Portugal & LaLiga 2020/21-2021/22 | rolling-xg, xg-comparison |
+| `match-xg/` | xG long-format per liga-season: baru & lengkap EPL 2020/21–2025/26, LaLiga 2022/23–2025/26 (LaLiga 2023/24 379 match), Serie A 2022/23–2025/26, Bundesliga 2022/23–2025/26; snapshot season berjalan EPL 2026/27, LaLiga 2026/27, Serie A 2026/27, Bundesliga 2026/27; dataset lama 2020/21–2022/23 untuk Serie A 2020/21–2021/22, Bundesliga 2020/21–2021/22, Ligue 1, Eredivisie, Liga Portugal & LaLiga 2020/21–2021/22 | rolling-xg, xg-comparison |
 | `xg-comparison/` | pendukung viz xg-comparison: `epl_2021_2022_brier_score`, `expected_points_2022_2023`, `league_one_2022_2023_xg_xgot`, `league_two_2022_2023_xg` | xg-comparison |
 | `shots/` | shot-level per pemain/pertandingan: `epl_shots_2022_2023`, `serie-a_shots_2021_2022`, `serie-a_shots_2022_2023`, `ligue-1_shots_2022_2023_round1`, `liga-mx_shots`, `belgian_pro_league_shots`, `efl_championship_shots` | shot-maps, shot-timeline |
 | `events/` | event/touch/pass: `brighton_vs_leicester_2022_09_04.json`, `fa_cup_solar_2023_01_27`, `man_derby_touches`, `serie-a_touches_2021_2022`, `epl_long_balls` | heatmaps, pass-solar, xg-comparison |
-| `teams/` | companion warna klub `<slug>_<season>_teams.csv` (7 season EPL + 7 season LaLiga) + `epl_2021_2022_team_colors.csv` | rolling-xg, xg-comparison |
+| `teams/` | companion warna klub `<slug>_<season>_teams.csv` (7 season EPL + 7 season LaLiga + 7 season Serie A + 5 season Bundesliga) + `epl_2021_2022_team_colors.csv` | rolling-xg, xg-comparison |
 | `world-cup/` | `world_cup_editions.xlsx` (sheet per edisi), `wc22_team.xlsx`, `wc22_squad.xlsx`, `wc22_club.xlsx` | world-cup |
 | `tables/` | tabel FBref Real Madrid `real-madrid_2020_2021.csv`, `real-madrid_2021_2022.csv` | tables |
 

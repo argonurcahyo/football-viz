@@ -1,0 +1,473 @@
+,match_id,date,variable,value,venue,team_id,team_name,league_name,round
+0,5881143,2026-08-28,xG_ag,4.06,A,10269,VfB Stuttgart,Bundesliga,1
+1,5881143,2026-08-28,xG_for,0.79,A,10269,VfB Stuttgart,Bundesliga,1
+2,5881143,2026-08-28,xG_ag,0.79,H,9823,Bayern München,Bundesliga,1
+3,5881143,2026-08-28,xG_for,4.06,H,9823,Bayern München,Bundesliga,1
+4,5881145,2026-08-29,xG_ag,0.91,H,9789,Borussia Dortmund,Bundesliga,1
+5,5881145,2026-08-29,xG_for,1.51,H,9789,Borussia Dortmund,Bundesliga,1
+6,5881145,2026-08-29,xG_ag,1.51,A,9790,Hamburger SV,Bundesliga,1
+7,5881145,2026-08-29,xG_for,0.91,A,9790,Hamburger SV,Bundesliga,1
+8,5881146,2026-08-29,xG_ag,1.27,A,8178,Bayer Leverkusen,Bundesliga,1
+9,5881146,2026-08-29,xG_for,1.88,A,8178,Bayer Leverkusen,Bundesliga,1
+10,5881146,2026-08-29,xG_ag,1.88,H,8232,Elversberg,Bundesliga,1
+11,5881146,2026-08-29,xG_for,1.27,H,8232,Elversberg,Bundesliga,1
+12,5881147,2026-08-29,xG_ag,1.95,A,8226,Hoffenheim,Bundesliga,1
+13,5881147,2026-08-29,xG_for,1.88,A,8226,Hoffenheim,Bundesliga,1
+14,5881147,2026-08-29,xG_ag,1.88,H,8722,1. FC Köln,Bundesliga,1
+15,5881147,2026-08-29,xG_for,1.95,H,8722,1. FC Köln,Bundesliga,1
+16,5881149,2026-08-29,xG_ag,1.23,A,8460,Paderborn,Bundesliga,1
+17,5881149,2026-08-29,xG_for,0.73,A,8460,Paderborn,Bundesliga,1
+18,5881149,2026-08-29,xG_ag,0.73,H,9905,Mainz 05,Bundesliga,1
+19,5881149,2026-08-29,xG_for,1.23,H,9905,Mainz 05,Bundesliga,1
+20,5881150,2026-08-29,xG_ag,1.09,H,178475,RB Leipzig,Bundesliga,1
+21,5881150,2026-08-29,xG_for,3.96,H,178475,RB Leipzig,Bundesliga,1
+22,5881150,2026-08-29,xG_ag,3.96,A,9788,Borussia Mönchengladbach,Bundesliga,1
+23,5881150,2026-08-29,xG_for,1.09,A,9788,Borussia Mönchengladbach,Bundesliga,1
+24,5881151,2026-08-29,xG_ag,1.47,H,8149,Union Berlin,Bundesliga,1
+25,5881151,2026-08-29,xG_for,1.84,H,8149,Union Berlin,Bundesliga,1
+26,5881151,2026-08-29,xG_ag,1.84,A,9810,Eintracht Frankfurt,Bundesliga,1
+27,5881151,2026-08-29,xG_for,1.47,A,9810,Eintracht Frankfurt,Bundesliga,1
+28,5881144,2026-08-30,xG_ag,3.72,A,10189,Schalke 04,Bundesliga,1
+29,5881144,2026-08-30,xG_for,2.1,A,10189,Schalke 04,Bundesliga,1
+30,5881144,2026-08-30,xG_ag,2.1,H,8406,Augsburg,Bundesliga,1
+31,5881144,2026-08-30,xG_for,3.72,H,8406,Augsburg,Bundesliga,1
+32,5881148,2026-08-30,xG_ag,0.54,H,8358,Freiburg,Bundesliga,1
+33,5881148,2026-08-30,xG_for,2.37,H,8358,Freiburg,Bundesliga,1
+34,5881148,2026-08-30,xG_ag,2.37,A,8697,Werder Bremen,Bundesliga,1
+35,5881148,2026-08-30,xG_for,0.54,A,8697,Werder Bremen,Bundesliga,1
+36,5881159,2026-09-04,xG_ag,2.79,H,10269,VfB Stuttgart,Bundesliga,2
+37,5881159,2026-09-04,xG_for,3.47,H,10269,VfB Stuttgart,Bundesliga,2
+38,5881159,2026-09-04,xG_ag,3.47,A,8722,1. FC Köln,Bundesliga,2
+39,5881159,2026-09-04,xG_for,2.79,A,8722,1. FC Köln,Bundesliga,2
+40,5881152,2026-09-05,xG_ag,3.11,A,8149,Union Berlin,Bundesliga,2
+41,5881152,2026-09-05,xG_for,0.39,A,8149,Union Berlin,Bundesliga,2
+42,5881152,2026-09-05,xG_ag,0.39,H,8178,Bayer Leverkusen,Bundesliga,2
+43,5881152,2026-09-05,xG_for,3.11,H,8178,Bayer Leverkusen,Bundesliga,2
+44,5881153,2026-09-05,xG_ag,2.36,A,8232,Elversberg,Bundesliga,2
+45,5881153,2026-09-05,xG_for,2.31,A,8232,Elversberg,Bundesliga,2
+46,5881153,2026-09-05,xG_ag,2.31,H,9788,Borussia Mönchengladbach,Bundesliga,2
+47,5881153,2026-09-05,xG_for,2.36,H,9788,Borussia Mönchengladbach,Bundesliga,2
+48,5881156,2026-09-05,xG_ag,2.04,H,8226,Hoffenheim,Bundesliga,2
+49,5881156,2026-09-05,xG_for,1.76,H,8226,Hoffenheim,Bundesliga,2
+50,5881156,2026-09-05,xG_ag,1.76,A,9789,Borussia Dortmund,Bundesliga,2
+51,5881156,2026-09-05,xG_for,2.04,A,9789,Borussia Dortmund,Bundesliga,2
+52,5881157,2026-09-05,xG_ag,0.77,A,8358,Freiburg,Bundesliga,2
+53,5881157,2026-09-05,xG_for,1.24,A,8358,Freiburg,Bundesliga,2
+54,5881157,2026-09-05,xG_ag,1.24,H,8460,Paderborn,Bundesliga,2
+55,5881157,2026-09-05,xG_for,0.77,H,8460,Paderborn,Bundesliga,2
+56,5881158,2026-09-05,xG_ag,1.94,H,10189,Schalke 04,Bundesliga,2
+57,5881158,2026-09-05,xG_for,0.21,H,10189,Schalke 04,Bundesliga,2
+58,5881158,2026-09-05,xG_ag,0.21,A,9823,Bayern München,Bundesliga,2
+59,5881158,2026-09-05,xG_for,1.94,A,9823,Bayern München,Bundesliga,2
+60,5881160,2026-09-05,xG_ag,0.95,A,178475,RB Leipzig,Bundesliga,2
+61,5881160,2026-09-05,xG_for,1.5,A,178475,RB Leipzig,Bundesliga,2
+62,5881160,2026-09-05,xG_ag,1.5,H,8697,Werder Bremen,Bundesliga,2
+63,5881160,2026-09-05,xG_for,0.95,H,8697,Werder Bremen,Bundesliga,2
+64,5881154,2026-09-06,xG_ag,2.22,A,8406,Augsburg,Bundesliga,2
+65,5881154,2026-09-06,xG_for,1.13,A,8406,Augsburg,Bundesliga,2
+66,5881154,2026-09-06,xG_ag,1.13,H,9810,Eintracht Frankfurt,Bundesliga,2
+67,5881154,2026-09-06,xG_for,2.22,H,9810,Eintracht Frankfurt,Bundesliga,2
+68,5881155,2026-09-06,xG_ag,2.77,H,9790,Hamburger SV,Bundesliga,2
+69,5881155,2026-09-06,xG_for,0.19,H,9790,Hamburger SV,Bundesliga,2
+70,5881155,2026-09-06,xG_ag,0.19,A,9905,Mainz 05,Bundesliga,2
+71,5881155,2026-09-06,xG_for,2.77,A,9905,Mainz 05,Bundesliga,2
+72,5881169,2026-09-11,xG_ag,1.95,A,10189,Schalke 04,Bundesliga,3
+73,5881169,2026-09-11,xG_for,2.52,A,10189,Schalke 04,Bundesliga,3
+74,5881169,2026-09-11,xG_ag,2.52,H,8149,Union Berlin,Bundesliga,3
+75,5881169,2026-09-11,xG_for,1.95,H,8149,Union Berlin,Bundesliga,3
+76,5881161,2026-09-12,xG_ag,1.11,A,8178,Bayer Leverkusen,Bundesliga,3
+77,5881161,2026-09-12,xG_for,2.64,A,8178,Bayer Leverkusen,Bundesliga,3
+78,5881161,2026-09-12,xG_ag,2.64,H,8406,Augsburg,Bundesliga,3
+79,5881161,2026-09-12,xG_for,1.11,H,8406,Augsburg,Bundesliga,3
+80,5881162,2026-09-12,xG_ag,1.76,A,8460,Paderborn,Bundesliga,3
+81,5881162,2026-09-12,xG_for,0.49,A,8460,Paderborn,Bundesliga,3
+82,5881162,2026-09-12,xG_ag,0.49,H,9789,Borussia Dortmund,Bundesliga,3
+83,5881162,2026-09-12,xG_for,1.76,H,9789,Borussia Dortmund,Bundesliga,3
+84,5881164,2026-09-12,xG_ag,1.65,A,8697,Werder Bremen,Bundesliga,3
+85,5881164,2026-09-12,xG_for,1.12,A,8697,Werder Bremen,Bundesliga,3
+86,5881164,2026-09-12,xG_ag,1.12,H,8722,1. FC Köln,Bundesliga,3
+87,5881164,2026-09-12,xG_for,1.65,H,8722,1. FC Köln,Bundesliga,3
+88,5881165,2026-09-12,xG_ag,0.19,H,8358,Freiburg,Bundesliga,3
+89,5881165,2026-09-12,xG_for,2.6,H,8358,Freiburg,Bundesliga,3
+90,5881165,2026-09-12,xG_ag,2.6,A,9788,Borussia Mönchengladbach,Bundesliga,3
+91,5881165,2026-09-12,xG_for,0.19,A,9788,Borussia Mönchengladbach,Bundesliga,3
+92,5881166,2026-09-12,xG_ag,2.76,A,10269,VfB Stuttgart,Bundesliga,3
+93,5881166,2026-09-12,xG_for,2.16,A,10269,VfB Stuttgart,Bundesliga,3
+94,5881166,2026-09-12,xG_ag,2.16,H,8226,Hoffenheim,Bundesliga,3
+95,5881166,2026-09-12,xG_for,2.76,H,8226,Hoffenheim,Bundesliga,3
+96,5881167,2026-09-12,xG_ag,2.12,A,9810,Eintracht Frankfurt,Bundesliga,3
+97,5881167,2026-09-12,xG_for,2.04,A,9810,Eintracht Frankfurt,Bundesliga,3
+98,5881167,2026-09-12,xG_ag,2.04,H,9905,Mainz 05,Bundesliga,3
+99,5881167,2026-09-12,xG_for,2.12,H,9905,Mainz 05,Bundesliga,3
+100,5881163,2026-09-13,xG_ag,2.83,H,8232,Elversberg,Bundesliga,3
+101,5881163,2026-09-13,xG_for,0.94,H,8232,Elversberg,Bundesliga,3
+102,5881163,2026-09-13,xG_ag,0.94,A,9823,Bayern München,Bundesliga,3
+103,5881163,2026-09-13,xG_for,2.83,A,9823,Bayern München,Bundesliga,3
+104,5881168,2026-09-13,xG_ag,1.1,H,178475,RB Leipzig,Bundesliga,3
+105,5881168,2026-09-13,xG_for,2.43,H,178475,RB Leipzig,Bundesliga,3
+106,5881168,2026-09-13,xG_ag,2.43,A,9790,Hamburger SV,Bundesliga,3
+107,5881168,2026-09-13,xG_for,1.1,A,9790,Hamburger SV,Bundesliga,3
+108,5881171,2026-09-18,xG_ag,3.71,A,8149,Union Berlin,Bundesliga,4
+109,5881171,2026-09-18,xG_for,0.34,A,8149,Union Berlin,Bundesliga,4
+110,5881171,2026-09-18,xG_ag,0.34,H,9823,Bayern München,Bundesliga,4
+111,5881171,2026-09-18,xG_for,3.71,H,9823,Bayern München,Bundesliga,4
+112,5881172,2026-09-19,xG_ag,2.82,H,9788,Borussia Mönchengladbach,Bundesliga,4
+113,5881172,2026-09-19,xG_for,3.24,H,9788,Borussia Mönchengladbach,Bundesliga,4
+114,5881172,2026-09-19,xG_ag,3.24,A,9905,Mainz 05,Bundesliga,4
+115,5881172,2026-09-19,xG_for,2.82,A,9905,Mainz 05,Bundesliga,4
+116,5881173,2026-09-19,xG_ag,2.18,A,8358,Freiburg,Bundesliga,4
+117,5881173,2026-09-19,xG_for,3.09,A,8358,Freiburg,Bundesliga,4
+118,5881173,2026-09-19,xG_ag,3.09,H,9810,Eintracht Frankfurt,Bundesliga,4
+119,5881173,2026-09-19,xG_for,2.18,H,9810,Eintracht Frankfurt,Bundesliga,4
+120,5881174,2026-09-19,xG_ag,1.45,A,8722,1. FC Köln,Bundesliga,4
+121,5881174,2026-09-19,xG_for,1.41,A,8722,1. FC Köln,Bundesliga,4
+122,5881174,2026-09-19,xG_ag,1.41,H,9790,Hamburger SV,Bundesliga,4
+123,5881174,2026-09-19,xG_for,1.45,H,9790,Hamburger SV,Bundesliga,4
+124,5881177,2026-09-19,xG_ag,1.33,H,10269,VfB Stuttgart,Bundesliga,4
+125,5881177,2026-09-19,xG_for,1.15,H,10269,VfB Stuttgart,Bundesliga,4
+126,5881177,2026-09-19,xG_ag,1.15,A,9789,Borussia Dortmund,Bundesliga,4
+127,5881177,2026-09-19,xG_for,1.33,A,9789,Borussia Dortmund,Bundesliga,4
+128,5881178,2026-09-19,xG_ag,2.78,A,8406,Augsburg,Bundesliga,4
+129,5881178,2026-09-19,xG_for,1.12,A,8406,Augsburg,Bundesliga,4
+130,5881178,2026-09-19,xG_ag,1.12,H,8697,Werder Bremen,Bundesliga,4
+131,5881178,2026-09-19,xG_for,2.78,H,8697,Werder Bremen,Bundesliga,4
+132,5881170,2026-09-20,xG_ag,2.27,A,178475,RB Leipzig,Bundesliga,4
+133,5881170,2026-09-20,xG_for,0.97,A,178475,RB Leipzig,Bundesliga,4
+134,5881170,2026-09-20,xG_ag,0.97,H,8178,Bayer Leverkusen,Bundesliga,4
+135,5881170,2026-09-20,xG_for,2.27,H,8178,Bayer Leverkusen,Bundesliga,4
+136,5881175,2026-09-20,xG_ag,0.68,A,8226,Hoffenheim,Bundesliga,4
+137,5881175,2026-09-20,xG_for,1.5,A,8226,Hoffenheim,Bundesliga,4
+138,5881175,2026-09-20,xG_ag,1.5,H,8460,Paderborn,Bundesliga,4
+139,5881175,2026-09-20,xG_for,0.68,H,8460,Paderborn,Bundesliga,4
+140,5881176,2026-09-20,xG_ag,1.01,H,10189,Schalke 04,Bundesliga,4
+141,5881176,2026-09-20,xG_for,1.01,H,10189,Schalke 04,Bundesliga,4
+142,5881176,2026-09-20,xG_ag,1.01,A,8232,Elversberg,Bundesliga,4
+143,5881176,2026-09-20,xG_for,1.01,A,8232,Elversberg,Bundesliga,4
+144,5881180,2026-10-09,xG_ag,2.31,A,8697,Werder Bremen,Bundesliga,5
+145,5881180,2026-10-09,xG_for,1.31,A,8697,Werder Bremen,Bundesliga,5
+146,5881180,2026-10-09,xG_ag,1.31,H,9789,Borussia Dortmund,Bundesliga,5
+147,5881180,2026-10-09,xG_for,2.31,H,9789,Borussia Dortmund,Bundesliga,5
+148,5881179,2026-10-10,xG_ag,4.96,H,8406,Augsburg,Bundesliga,5
+149,5881179,2026-10-10,xG_for,2.37,H,8406,Augsburg,Bundesliga,5
+150,5881179,2026-10-10,xG_ag,2.37,A,9823,Bayern München,Bundesliga,5
+151,5881179,2026-10-10,xG_for,4.96,A,9823,Bayern München,Bundesliga,5
+152,5881183,2026-10-10,xG_ag,1.28,H,8226,Hoffenheim,Bundesliga,5
+153,5881183,2026-10-10,xG_for,0.93,H,8226,Hoffenheim,Bundesliga,5
+154,5881183,2026-10-10,xG_ag,0.93,A,9790,Hamburger SV,Bundesliga,5
+155,5881183,2026-10-10,xG_for,1.28,A,9790,Hamburger SV,Bundesliga,5
+156,5881184,2026-10-10,xG_ag,3.13,A,8178,Bayer Leverkusen,Bundesliga,5
+157,5881184,2026-10-10,xG_for,2.09,A,8178,Bayer Leverkusen,Bundesliga,5
+158,5881184,2026-10-10,xG_ag,2.09,H,9905,Mainz 05,Bundesliga,5
+159,5881184,2026-10-10,xG_for,3.13,H,9905,Mainz 05,Bundesliga,5
+160,5881185,2026-10-10,xG_ag,1.96,A,10269,VfB Stuttgart,Bundesliga,5
+161,5881185,2026-10-10,xG_for,2.47,A,10269,VfB Stuttgart,Bundesliga,5
+162,5881185,2026-10-10,xG_ag,2.47,H,8460,Paderborn,Bundesliga,5
+163,5881185,2026-10-10,xG_for,1.96,H,8460,Paderborn,Bundesliga,5
+164,5881186,2026-10-10,xG_ag,1.46,H,178475,RB Leipzig,Bundesliga,5
+165,5881186,2026-10-10,xG_for,4.03,H,178475,RB Leipzig,Bundesliga,5
+166,5881186,2026-10-10,xG_ag,4.03,A,9810,Eintracht Frankfurt,Bundesliga,5
+167,5881186,2026-10-10,xG_for,1.46,A,9810,Eintracht Frankfurt,Bundesliga,5
+168,5881187,2026-10-10,xG_ag,0.24,H,8149,Union Berlin,Bundesliga,5
+169,5881187,2026-10-10,xG_for,1.13,H,8149,Union Berlin,Bundesliga,5
+170,5881187,2026-10-10,xG_ag,1.13,A,8232,Elversberg,Bundesliga,5
+171,5881187,2026-10-10,xG_for,0.24,A,8232,Elversberg,Bundesliga,5
+172,5881181,2026-10-11,xG_ag,1.17,H,8722,1. FC Köln,Bundesliga,5
+173,5881181,2026-10-11,xG_for,1.32,H,8722,1. FC Köln,Bundesliga,5
+174,5881181,2026-10-11,xG_ag,1.32,A,9788,Borussia Mönchengladbach,Bundesliga,5
+175,5881181,2026-10-11,xG_for,1.17,A,9788,Borussia Mönchengladbach,Bundesliga,5
+176,5881182,2026-10-11,xG_ag,1.15,A,10189,Schalke 04,Bundesliga,5
+177,5881182,2026-10-11,xG_for,0.32,A,10189,Schalke 04,Bundesliga,5
+178,5881182,2026-10-11,xG_ag,0.32,H,8358,Freiburg,Bundesliga,5
+179,5881182,2026-10-11,xG_for,1.15,H,8358,Freiburg,Bundesliga,5
+180,5881191,2026-10-16,xG_ag,1.8,A,8722,1. FC Köln,Bundesliga,6
+181,5881191,2026-10-16,xG_for,0.8,A,8722,1. FC Köln,Bundesliga,6
+182,5881191,2026-10-16,xG_ag,0.8,H,9810,Eintracht Frankfurt,Bundesliga,6
+183,5881191,2026-10-16,xG_for,1.8,H,9810,Eintracht Frankfurt,Bundesliga,6
+184,5881189,2026-10-17,xG_ag,3.4,A,178475,RB Leipzig,Bundesliga,6
+185,5881189,2026-10-17,xG_for,0.84,A,178475,RB Leipzig,Bundesliga,6
+186,5881189,2026-10-17,xG_ag,0.84,H,9823,Bayern München,Bundesliga,6
+187,5881189,2026-10-17,xG_for,3.4,H,9823,Bayern München,Bundesliga,6
+188,5881192,2026-10-17,xG_ag,3.92,H,8232,Elversberg,Bundesliga,6
+189,5881192,2026-10-17,xG_for,3.78,H,8232,Elversberg,Bundesliga,6
+190,5881192,2026-10-17,xG_ag,3.78,A,8406,Augsburg,Bundesliga,6
+191,5881192,2026-10-17,xG_for,3.92,A,8406,Augsburg,Bundesliga,6
+192,5881193,2026-10-17,xG_ag,1.5,A,10269,VfB Stuttgart,Bundesliga,6
+193,5881193,2026-10-17,xG_for,2.28,A,10269,VfB Stuttgart,Bundesliga,6
+194,5881193,2026-10-17,xG_ag,2.28,H,9790,Hamburger SV,Bundesliga,6
+195,5881193,2026-10-17,xG_for,1.5,H,9790,Hamburger SV,Bundesliga,6
+196,5881194,2026-10-17,xG_ag,1.94,H,10189,Schalke 04,Bundesliga,6
+197,5881194,2026-10-17,xG_for,0.43,H,10189,Schalke 04,Bundesliga,6
+198,5881194,2026-10-17,xG_ag,0.43,A,9905,Mainz 05,Bundesliga,6
+199,5881194,2026-10-17,xG_for,1.94,A,9905,Mainz 05,Bundesliga,6
+200,5881195,2026-10-17,xG_ag,1.09,H,8149,Union Berlin,Bundesliga,6
+201,5881195,2026-10-17,xG_for,0.8,H,8149,Union Berlin,Bundesliga,6
+202,5881195,2026-10-17,xG_ag,0.8,A,9789,Borussia Dortmund,Bundesliga,6
+203,5881195,2026-10-17,xG_for,1.09,A,9789,Borussia Dortmund,Bundesliga,6
+204,5881196,2026-10-17,xG_ag,3.21,A,8460,Paderborn,Bundesliga,6
+205,5881196,2026-10-17,xG_for,1.15,A,8460,Paderborn,Bundesliga,6
+206,5881196,2026-10-17,xG_ag,1.15,H,8697,Werder Bremen,Bundesliga,6
+207,5881196,2026-10-17,xG_for,3.21,H,8697,Werder Bremen,Bundesliga,6
+208,5881188,2026-10-18,xG_ag,1.21,H,8178,Bayer Leverkusen,Bundesliga,6
+209,5881188,2026-10-18,xG_for,1.64,H,8178,Bayer Leverkusen,Bundesliga,6
+210,5881188,2026-10-18,xG_ag,1.64,A,8358,Freiburg,Bundesliga,6
+211,5881188,2026-10-18,xG_for,1.21,A,8358,Freiburg,Bundesliga,6
+212,5881190,2026-10-18,xG_ag,0.47,A,8226,Hoffenheim,Bundesliga,6
+213,5881190,2026-10-18,xG_for,1.8,A,8226,Hoffenheim,Bundesliga,6
+214,5881190,2026-10-18,xG_ag,1.8,H,9788,Borussia Mönchengladbach,Bundesliga,6
+215,5881190,2026-10-18,xG_for,0.47,H,9788,Borussia Mönchengladbach,Bundesliga,6
+216,5881205,2026-10-23,xG_ag,3.08,H,10269,VfB Stuttgart,Bundesliga,7
+217,5881205,2026-10-23,xG_for,1.53,H,10269,VfB Stuttgart,Bundesliga,7
+218,5881205,2026-10-23,xG_ag,1.53,A,9788,Borussia Mönchengladbach,Bundesliga,7
+219,5881205,2026-10-23,xG_for,3.08,A,9788,Borussia Mönchengladbach,Bundesliga,7
+220,5881197,2026-10-24,xG_ag,1.92,A,8149,Union Berlin,Bundesliga,7
+221,5881197,2026-10-24,xG_for,1.16,A,8149,Union Berlin,Bundesliga,7
+222,5881197,2026-10-24,xG_ag,1.16,H,8406,Augsburg,Bundesliga,7
+223,5881197,2026-10-24,xG_for,1.92,H,8406,Augsburg,Bundesliga,7
+224,5881198,2026-10-24,xG_ag,0.85,H,9789,Borussia Dortmund,Bundesliga,7
+225,5881198,2026-10-24,xG_for,1.48,H,9789,Borussia Dortmund,Bundesliga,7
+226,5881198,2026-10-24,xG_ag,1.48,A,9810,Eintracht Frankfurt,Bundesliga,7
+227,5881198,2026-10-24,xG_for,0.85,A,9810,Eintracht Frankfurt,Bundesliga,7
+228,5881199,2026-10-24,xG_ag,1.24,A,10189,Schalke 04,Bundesliga,7
+229,5881199,2026-10-24,xG_for,0.61,A,10189,Schalke 04,Bundesliga,7
+230,5881199,2026-10-24,xG_ag,0.61,H,8722,1. FC Köln,Bundesliga,7
+231,5881199,2026-10-24,xG_for,1.24,H,8722,1. FC Köln,Bundesliga,7
+232,5881202,2026-10-24,xG_ag,1.7,A,8697,Werder Bremen,Bundesliga,7
+233,5881202,2026-10-24,xG_for,2.69,A,8697,Werder Bremen,Bundesliga,7
+234,5881202,2026-10-24,xG_ag,2.69,H,9905,Mainz 05,Bundesliga,7
+235,5881202,2026-10-24,xG_for,1.7,H,9905,Mainz 05,Bundesliga,7
+236,5881203,2026-10-24,xG_ag,0.46,H,8460,Paderborn,Bundesliga,7
+237,5881203,2026-10-24,xG_for,1.37,H,8460,Paderborn,Bundesliga,7
+238,5881203,2026-10-24,xG_ag,1.37,A,9790,Hamburger SV,Bundesliga,7
+239,5881203,2026-10-24,xG_for,0.46,A,9790,Hamburger SV,Bundesliga,7
+240,5881204,2026-10-24,xG_ag,0.8,H,178475,RB Leipzig,Bundesliga,7
+241,5881204,2026-10-24,xG_for,2.87,H,178475,RB Leipzig,Bundesliga,7
+242,5881204,2026-10-24,xG_ag,2.87,A,8232,Elversberg,Bundesliga,7
+243,5881204,2026-10-24,xG_for,0.8,A,8232,Elversberg,Bundesliga,7
+244,5881200,2026-10-25,xG_ag,2.91,H,8358,Freiburg,Bundesliga,7
+245,5881200,2026-10-25,xG_for,1.01,H,8358,Freiburg,Bundesliga,7
+246,5881200,2026-10-25,xG_ag,1.01,A,9823,Bayern München,Bundesliga,7
+247,5881200,2026-10-25,xG_for,2.91,A,9823,Bayern München,Bundesliga,7
+248,5881201,2026-10-25,xG_ag,3.46,A,8178,Bayer Leverkusen,Bundesliga,7
+249,5881201,2026-10-25,xG_for,0.57,A,8178,Bayer Leverkusen,Bundesliga,7
+250,5881201,2026-10-25,xG_ag,0.57,H,8226,Hoffenheim,Bundesliga,7
+251,5881201,2026-10-25,xG_for,3.46,H,8226,Hoffenheim,Bundesliga,7
+252,5881211,2026-10-30,xG_ag,1.17,H,8232,Elversberg,Bundesliga,8
+253,5881211,2026-10-30,xG_for,0.94,H,8232,Elversberg,Bundesliga,8
+254,5881211,2026-10-30,xG_ag,0.94,A,9905,Mainz 05,Bundesliga,8
+255,5881211,2026-10-30,xG_for,1.17,A,9905,Mainz 05,Bundesliga,8
+256,5881206,2026-10-31,xG_ag,1.19,A,8358,Freiburg,Bundesliga,8
+257,5881206,2026-10-31,xG_for,1.19,A,8358,Freiburg,Bundesliga,8
+258,5881206,2026-10-31,xG_ag,1.19,H,8406,Augsburg,Bundesliga,8
+259,5881206,2026-10-31,xG_for,1.19,H,8406,Augsburg,Bundesliga,8
+260,5881207,2026-10-31,xG_ag,1.79,A,10269,VfB Stuttgart,Bundesliga,8
+261,5881207,2026-10-31,xG_for,2.61,A,10269,VfB Stuttgart,Bundesliga,8
+262,5881207,2026-10-31,xG_ag,2.61,H,8178,Bayer Leverkusen,Bundesliga,8
+263,5881207,2026-10-31,xG_for,1.79,H,8178,Bayer Leverkusen,Bundesliga,8
+264,5881208,2026-10-31,xG_ag,4.48,A,9789,Borussia Dortmund,Bundesliga,8
+265,5881208,2026-10-31,xG_for,0.74,A,9789,Borussia Dortmund,Bundesliga,8
+266,5881208,2026-10-31,xG_ag,0.74,H,9823,Bayern München,Bundesliga,8
+267,5881208,2026-10-31,xG_for,4.48,H,9823,Bayern München,Bundesliga,8
+268,5881209,2026-10-31,xG_ag,1.32,A,8460,Paderborn,Bundesliga,8
+269,5881209,2026-10-31,xG_for,0.99,A,8460,Paderborn,Bundesliga,8
+270,5881209,2026-10-31,xG_ag,0.99,H,9788,Borussia Mönchengladbach,Bundesliga,8
+271,5881209,2026-10-31,xG_for,1.32,H,9788,Borussia Mönchengladbach,Bundesliga,8
+272,5881212,2026-10-31,xG_ag,3.66,H,10189,Schalke 04,Bundesliga,8
+273,5881212,2026-10-31,xG_for,0.49,H,10189,Schalke 04,Bundesliga,8
+274,5881212,2026-10-31,xG_ag,0.49,A,178475,RB Leipzig,Bundesliga,8
+275,5881212,2026-10-31,xG_for,3.66,A,178475,RB Leipzig,Bundesliga,8
+276,5881214,2026-10-31,xG_ag,1.29,A,8226,Hoffenheim,Bundesliga,8
+277,5881214,2026-10-31,xG_for,1.06,A,8226,Hoffenheim,Bundesliga,8
+278,5881214,2026-10-31,xG_ag,1.06,H,8697,Werder Bremen,Bundesliga,8
+279,5881214,2026-10-31,xG_for,1.29,H,8697,Werder Bremen,Bundesliga,8
+280,5881210,2026-11-01,xG_ag,1.95,A,9790,Hamburger SV,Bundesliga,8
+281,5881210,2026-11-01,xG_for,1.16,A,9790,Hamburger SV,Bundesliga,8
+282,5881210,2026-11-01,xG_ag,1.16,H,9810,Eintracht Frankfurt,Bundesliga,8
+283,5881210,2026-11-01,xG_for,1.95,H,9810,Eintracht Frankfurt,Bundesliga,8
+284,5881213,2026-11-01,xG_ag,1.18,H,8149,Union Berlin,Bundesliga,8
+285,5881213,2026-11-01,xG_for,0.68,H,8149,Union Berlin,Bundesliga,8
+286,5881213,2026-11-01,xG_ag,0.68,A,8722,1. FC Köln,Bundesliga,8
+287,5881213,2026-11-01,xG_for,1.18,A,8722,1. FC Köln,Bundesliga,8
+288,5881218,2026-11-06,xG_ag,2.27,A,9788,Borussia Mönchengladbach,Bundesliga,9
+289,5881218,2026-11-06,xG_for,2.22,A,9788,Borussia Mönchengladbach,Bundesliga,9
+290,5881218,2026-11-06,xG_ag,2.22,H,9790,Hamburger SV,Bundesliga,9
+291,5881218,2026-11-06,xG_for,2.27,H,9790,Hamburger SV,Bundesliga,9
+292,5881215,2026-11-07,xG_ag,1.57,A,8232,Elversberg,Bundesliga,9
+293,5881215,2026-11-07,xG_for,1.22,A,8232,Elversberg,Bundesliga,9
+294,5881215,2026-11-07,xG_ag,1.22,H,9789,Borussia Dortmund,Bundesliga,9
+295,5881215,2026-11-07,xG_for,1.57,H,9789,Borussia Dortmund,Bundesliga,9
+296,5881220,2026-11-07,xG_ag,0.54,A,9823,Bayern München,Bundesliga,9
+297,5881220,2026-11-07,xG_for,2.78,A,9823,Bayern München,Bundesliga,9
+298,5881220,2026-11-07,xG_ag,2.78,H,9905,Mainz 05,Bundesliga,9
+299,5881220,2026-11-07,xG_for,0.54,H,9905,Mainz 05,Bundesliga,9
+300,5881221,2026-11-07,xG_ag,1.75,H,8460,Paderborn,Bundesliga,9
+301,5881221,2026-11-07,xG_for,2.23,H,8460,Paderborn,Bundesliga,9
+302,5881221,2026-11-07,xG_ag,2.23,A,9810,Eintracht Frankfurt,Bundesliga,9
+303,5881221,2026-11-07,xG_for,1.75,A,9810,Eintracht Frankfurt,Bundesliga,9
+304,5881222,2026-11-07,xG_ag,2.03,H,178475,RB Leipzig,Bundesliga,9
+305,5881222,2026-11-07,xG_for,2.23,H,178475,RB Leipzig,Bundesliga,9
+306,5881222,2026-11-07,xG_ag,2.23,A,8406,Augsburg,Bundesliga,9
+307,5881222,2026-11-07,xG_for,2.03,A,8406,Augsburg,Bundesliga,9
+308,5881223,2026-11-07,xG_ag,1.4,H,10269,VfB Stuttgart,Bundesliga,9
+309,5881223,2026-11-07,xG_for,0.71,H,10269,VfB Stuttgart,Bundesliga,9
+310,5881223,2026-11-07,xG_ag,0.71,A,8697,Werder Bremen,Bundesliga,9
+311,5881223,2026-11-07,xG_for,1.4,A,8697,Werder Bremen,Bundesliga,9
+312,5881216,2026-11-08,xG_ag,1.61,A,8178,Bayer Leverkusen,Bundesliga,9
+313,5881216,2026-11-08,xG_for,1.87,A,8178,Bayer Leverkusen,Bundesliga,9
+314,5881216,2026-11-08,xG_ag,1.87,H,8722,1. FC Köln,Bundesliga,9
+315,5881216,2026-11-08,xG_for,1.61,H,8722,1. FC Köln,Bundesliga,9
+316,5881217,2026-11-08,xG_ag,2.58,A,8149,Union Berlin,Bundesliga,9
+317,5881217,2026-11-08,xG_for,0.34,A,8149,Union Berlin,Bundesliga,9
+318,5881217,2026-11-08,xG_ag,0.34,H,8358,Freiburg,Bundesliga,9
+319,5881217,2026-11-08,xG_for,2.58,H,8358,Freiburg,Bundesliga,9
+320,5881219,2026-11-08,xG_ag,2.23,A,10189,Schalke 04,Bundesliga,9
+321,5881219,2026-11-08,xG_for,2.6,A,10189,Schalke 04,Bundesliga,9
+322,5881219,2026-11-08,xG_ag,2.6,H,8226,Hoffenheim,Bundesliga,9
+323,5881219,2026-11-08,xG_for,2.23,H,8226,Hoffenheim,Bundesliga,9
+324,5881226,2026-11-20,xG_ag,1.21,A,8722,1. FC Köln,Bundesliga,10
+325,5881226,2026-11-20,xG_for,1.99,A,8722,1. FC Köln,Bundesliga,10
+326,5881226,2026-11-20,xG_ag,1.99,H,9823,Bayern München,Bundesliga,10
+327,5881226,2026-11-20,xG_for,1.21,H,9823,Bayern München,Bundesliga,10
+328,5881225,2026-11-21,xG_ag,0.5,H,8178,Bayer Leverkusen,Bundesliga,10
+329,5881225,2026-11-21,xG_for,4.37,H,8178,Bayer Leverkusen,Bundesliga,10
+330,5881225,2026-11-21,xG_ag,4.37,A,8460,Paderborn,Bundesliga,10
+331,5881225,2026-11-21,xG_for,0.5,A,8460,Paderborn,Bundesliga,10
+332,5881227,2026-11-21,xG_ag,1.61,H,9788,Borussia Mönchengladbach,Bundesliga,10
+333,5881227,2026-11-21,xG_for,0.47,H,9788,Borussia Mönchengladbach,Bundesliga,10
+334,5881227,2026-11-21,xG_ag,0.47,A,9789,Borussia Dortmund,Bundesliga,10
+335,5881227,2026-11-21,xG_for,1.61,A,9789,Borussia Dortmund,Bundesliga,10
+336,5881228,2026-11-21,xG_ag,2.32,A,8226,Hoffenheim,Bundesliga,10
+337,5881228,2026-11-21,xG_for,2.18,A,8226,Hoffenheim,Bundesliga,10
+338,5881228,2026-11-21,xG_ag,2.18,H,9810,Eintracht Frankfurt,Bundesliga,10
+339,5881228,2026-11-21,xG_for,2.32,H,9810,Eintracht Frankfurt,Bundesliga,10
+340,5881229,2026-11-21,xG_ag,0.87,H,8232,Elversberg,Bundesliga,10
+341,5881229,2026-11-21,xG_for,1.15,H,8232,Elversberg,Bundesliga,10
+342,5881229,2026-11-21,xG_ag,1.15,A,8358,Freiburg,Bundesliga,10
+343,5881229,2026-11-21,xG_for,0.87,A,8358,Freiburg,Bundesliga,10
+344,5881230,2026-11-21,xG_ag,2.46,H,10189,Schalke 04,Bundesliga,10
+345,5881230,2026-11-21,xG_for,1.83,H,10189,Schalke 04,Bundesliga,10
+346,5881230,2026-11-21,xG_ag,1.83,A,10269,VfB Stuttgart,Bundesliga,10
+347,5881230,2026-11-21,xG_for,2.46,A,10269,VfB Stuttgart,Bundesliga,10
+348,5881231,2026-11-21,xG_ag,0.86,A,178475,RB Leipzig,Bundesliga,10
+349,5881231,2026-11-21,xG_for,5.94,A,178475,RB Leipzig,Bundesliga,10
+350,5881231,2026-11-21,xG_ag,5.94,H,8149,Union Berlin,Bundesliga,10
+351,5881231,2026-11-21,xG_for,0.86,H,8149,Union Berlin,Bundesliga,10
+352,5881224,2026-11-22,xG_ag,1.2,H,8406,Augsburg,Bundesliga,10
+353,5881224,2026-11-22,xG_for,4.04,H,8406,Augsburg,Bundesliga,10
+354,5881224,2026-11-22,xG_ag,4.04,A,9905,Mainz 05,Bundesliga,10
+355,5881224,2026-11-22,xG_for,1.2,A,9905,Mainz 05,Bundesliga,10
+356,5881232,2026-11-22,xG_ag,1.54,H,8697,Werder Bremen,Bundesliga,10
+357,5881232,2026-11-22,xG_for,1.51,H,8697,Werder Bremen,Bundesliga,10
+358,5881232,2026-11-22,xG_ag,1.51,A,9790,Hamburger SV,Bundesliga,10
+359,5881232,2026-11-22,xG_for,1.54,A,9790,Hamburger SV,Bundesliga,10
+360,5881241,2026-11-27,xG_ag,2.83,H,8697,Werder Bremen,Bundesliga,11
+361,5881241,2026-11-27,xG_for,1.47,H,8697,Werder Bremen,Bundesliga,11
+362,5881241,2026-11-27,xG_ag,1.47,A,9788,Borussia Mönchengladbach,Bundesliga,11
+363,5881241,2026-11-27,xG_for,2.83,A,9788,Borussia Mönchengladbach,Bundesliga,11
+364,5881234,2026-11-28,xG_ag,2.88,A,8232,Elversberg,Bundesliga,11
+365,5881234,2026-11-28,xG_for,2.16,A,8232,Elversberg,Bundesliga,11
+366,5881234,2026-11-28,xG_ag,2.16,H,8722,1. FC Köln,Bundesliga,11
+367,5881234,2026-11-28,xG_for,2.88,H,8722,1. FC Köln,Bundesliga,11
+368,5881236,2026-11-28,xG_ag,0.47,H,9790,Hamburger SV,Bundesliga,11
+369,5881236,2026-11-28,xG_for,0.55,H,9790,Hamburger SV,Bundesliga,11
+370,5881236,2026-11-28,xG_ag,0.55,A,9823,Bayern München,Bundesliga,11
+371,5881236,2026-11-28,xG_for,0.47,A,9823,Bayern München,Bundesliga,11
+372,5881238,2026-11-28,xG_ag,1.63,A,8149,Union Berlin,Bundesliga,11
+373,5881238,2026-11-28,xG_for,0.65,A,8149,Union Berlin,Bundesliga,11
+374,5881238,2026-11-28,xG_ag,0.65,H,9905,Mainz 05,Bundesliga,11
+375,5881238,2026-11-28,xG_for,1.63,H,9905,Mainz 05,Bundesliga,11
+376,5881239,2026-11-28,xG_ag,4.93,A,10189,Schalke 04,Bundesliga,11
+377,5881239,2026-11-28,xG_for,1.29,A,10189,Schalke 04,Bundesliga,11
+378,5881239,2026-11-28,xG_ag,1.29,H,8460,Paderborn,Bundesliga,11
+379,5881239,2026-11-28,xG_for,4.93,H,8460,Paderborn,Bundesliga,11
+380,5881240,2026-11-28,xG_ag,1.09,H,10269,VfB Stuttgart,Bundesliga,11
+381,5881240,2026-11-28,xG_for,2.21,H,10269,VfB Stuttgart,Bundesliga,11
+382,5881240,2026-11-28,xG_ag,2.21,A,9810,Eintracht Frankfurt,Bundesliga,11
+383,5881240,2026-11-28,xG_for,1.09,A,9810,Eintracht Frankfurt,Bundesliga,11
+384,5881233,2026-11-29,xG_ag,1.02,A,8178,Bayer Leverkusen,Bundesliga,11
+385,5881233,2026-11-29,xG_for,2.89,A,8178,Bayer Leverkusen,Bundesliga,11
+386,5881233,2026-11-29,xG_ag,2.89,H,9789,Borussia Dortmund,Bundesliga,11
+387,5881233,2026-11-29,xG_for,1.02,H,9789,Borussia Dortmund,Bundesliga,11
+388,5881235,2026-11-29,xG_ag,1.99,A,178475,RB Leipzig,Bundesliga,11
+389,5881235,2026-11-29,xG_for,1.77,A,178475,RB Leipzig,Bundesliga,11
+390,5881235,2026-11-29,xG_ag,1.77,H,8358,Freiburg,Bundesliga,11
+391,5881235,2026-11-29,xG_for,1.99,H,8358,Freiburg,Bundesliga,11
+392,5881237,2026-11-29,xG_ag,2.03,H,8226,Hoffenheim,Bundesliga,11
+393,5881237,2026-11-29,xG_for,1.14,H,8226,Hoffenheim,Bundesliga,11
+394,5881237,2026-11-29,xG_ag,1.14,A,8406,Augsburg,Bundesliga,11
+395,5881237,2026-11-29,xG_for,2.03,A,8406,Augsburg,Bundesliga,11
+396,5881244,2026-12-04,xG_ag,2.89,A,8460,Paderborn,Bundesliga,12
+397,5881244,2026-12-04,xG_for,2.37,A,8460,Paderborn,Bundesliga,12
+398,5881244,2026-12-04,xG_ag,2.37,H,9823,Bayern München,Bundesliga,12
+399,5881244,2026-12-04,xG_for,2.89,H,9823,Bayern München,Bundesliga,12
+400,5881242,2026-12-05,xG_ag,1.18,H,8406,Augsburg,Bundesliga,12
+401,5881242,2026-12-05,xG_for,1.26,H,8406,Augsburg,Bundesliga,12
+402,5881242,2026-12-05,xG_ag,1.26,A,8722,1. FC Köln,Bundesliga,12
+403,5881242,2026-12-05,xG_for,1.18,A,8722,1. FC Köln,Bundesliga,12
+404,5881243,2026-12-05,xG_ag,1.09,H,8178,Bayer Leverkusen,Bundesliga,12
+405,5881243,2026-12-05,xG_for,4.58,H,8178,Bayer Leverkusen,Bundesliga,12
+406,5881243,2026-12-05,xG_ag,4.58,A,9788,Borussia Mönchengladbach,Bundesliga,12
+407,5881243,2026-12-05,xG_for,1.09,A,9788,Borussia Mönchengladbach,Bundesliga,12
+408,5881245,2026-12-05,xG_ag,2.34,A,8697,Werder Bremen,Bundesliga,12
+409,5881245,2026-12-05,xG_for,1.06,A,8697,Werder Bremen,Bundesliga,12
+410,5881245,2026-12-05,xG_ag,1.06,H,9810,Eintracht Frankfurt,Bundesliga,12
+411,5881245,2026-12-05,xG_for,2.34,H,9810,Eintracht Frankfurt,Bundesliga,12
+412,5881247,2026-12-05,xG_ag,1.98,A,8226,Hoffenheim,Bundesliga,12
+413,5881247,2026-12-05,xG_for,1.49,A,8226,Hoffenheim,Bundesliga,12
+414,5881247,2026-12-05,xG_ag,1.49,H,8358,Freiburg,Bundesliga,12
+415,5881247,2026-12-05,xG_for,1.98,H,8358,Freiburg,Bundesliga,12
+416,5881248,2026-12-05,xG_ag,2.27,H,178475,RB Leipzig,Bundesliga,12
+417,5881248,2026-12-05,xG_for,1.26,H,178475,RB Leipzig,Bundesliga,12
+418,5881248,2026-12-05,xG_ag,1.26,A,9905,Mainz 05,Bundesliga,12
+419,5881248,2026-12-05,xG_for,2.27,A,9905,Mainz 05,Bundesliga,12
+420,5881250,2026-12-05,xG_ag,3.5,H,8149,Union Berlin,Bundesliga,12
+421,5881250,2026-12-05,xG_for,2.3,H,8149,Union Berlin,Bundesliga,12
+422,5881250,2026-12-05,xG_ag,2.3,A,9790,Hamburger SV,Bundesliga,12
+423,5881250,2026-12-05,xG_for,3.5,A,9790,Hamburger SV,Bundesliga,12
+424,5881246,2026-12-06,xG_ag,4.58,A,10269,VfB Stuttgart,Bundesliga,12
+425,5881246,2026-12-06,xG_for,3.28,A,10269,VfB Stuttgart,Bundesliga,12
+426,5881246,2026-12-06,xG_ag,3.28,H,8232,Elversberg,Bundesliga,12
+427,5881246,2026-12-06,xG_for,4.58,H,8232,Elversberg,Bundesliga,12
+428,5881249,2026-12-06,xG_ag,2.18,H,10189,Schalke 04,Bundesliga,12
+429,5881249,2026-12-06,xG_for,1.42,H,10189,Schalke 04,Bundesliga,12
+430,5881249,2026-12-06,xG_ag,1.42,A,9789,Borussia Dortmund,Bundesliga,12
+431,5881249,2026-12-06,xG_for,2.18,A,9789,Borussia Dortmund,Bundesliga,12
+432,5881254,2026-12-11,xG_ag,1.1,A,10189,Schalke 04,Bundesliga,13
+433,5881254,2026-12-11,xG_for,1.72,A,10189,Schalke 04,Bundesliga,13
+434,5881254,2026-12-11,xG_ag,1.72,H,9790,Hamburger SV,Bundesliga,13
+435,5881254,2026-12-11,xG_for,1.1,H,9790,Hamburger SV,Bundesliga,13
+436,5881251,2026-12-12,xG_ag,2.2,H,9788,Borussia Mönchengladbach,Bundesliga,13
+437,5881251,2026-12-12,xG_for,1.05,H,9788,Borussia Mönchengladbach,Bundesliga,13
+438,5881251,2026-12-12,xG_ag,1.05,A,9810,Eintracht Frankfurt,Bundesliga,13
+439,5881251,2026-12-12,xG_for,2.2,A,9810,Eintracht Frankfurt,Bundesliga,13
+440,5881252,2026-12-12,xG_ag,1.21,A,8406,Augsburg,Bundesliga,13
+441,5881252,2026-12-12,xG_for,1.54,A,8406,Augsburg,Bundesliga,13
+442,5881252,2026-12-12,xG_ag,1.54,H,9789,Borussia Dortmund,Bundesliga,13
+443,5881252,2026-12-12,xG_for,1.21,H,9789,Borussia Dortmund,Bundesliga,13
+444,5881253,2026-12-12,xG_ag,4.36,A,178475,RB Leipzig,Bundesliga,13
+445,5881253,2026-12-12,xG_for,2.73,A,178475,RB Leipzig,Bundesliga,13
+446,5881253,2026-12-12,xG_ag,2.73,H,8722,1. FC Köln,Bundesliga,13
+447,5881253,2026-12-12,xG_for,4.36,H,8722,1. FC Köln,Bundesliga,13
+448,5881257,2026-12-12,xG_ag,0.8,A,8232,Elversberg,Bundesliga,13
+449,5881257,2026-12-12,xG_for,2.31,A,8232,Elversberg,Bundesliga,13
+450,5881257,2026-12-12,xG_ag,2.31,H,8460,Paderborn,Bundesliga,13
+451,5881257,2026-12-12,xG_for,0.8,H,8460,Paderborn,Bundesliga,13
+452,5881258,2026-12-12,xG_ag,0.39,H,10269,VfB Stuttgart,Bundesliga,13
+453,5881258,2026-12-12,xG_for,1.79,H,10269,VfB Stuttgart,Bundesliga,13
+454,5881258,2026-12-12,xG_ag,1.79,A,8149,Union Berlin,Bundesliga,13
+455,5881258,2026-12-12,xG_for,0.39,A,8149,Union Berlin,Bundesliga,13
+456,5881255,2026-12-13,xG_ag,1.12,H,8226,Hoffenheim,Bundesliga,13
+457,5881255,2026-12-13,xG_for,4.29,H,8226,Hoffenheim,Bundesliga,13
+458,5881255,2026-12-13,xG_ag,4.29,A,9823,Bayern München,Bundesliga,13
+459,5881255,2026-12-13,xG_for,1.12,A,9823,Bayern München,Bundesliga,13
+460,5881256,2026-12-13,xG_ag,0.8,A,8358,Freiburg,Bundesliga,13
+461,5881256,2026-12-13,xG_for,1.87,A,8358,Freiburg,Bundesliga,13
+462,5881256,2026-12-13,xG_ag,1.87,H,9905,Mainz 05,Bundesliga,13
+463,5881256,2026-12-13,xG_for,0.8,H,9905,Mainz 05,Bundesliga,13
+464,5881259,2026-12-13,xG_ag,0.94,A,8178,Bayer Leverkusen,Bundesliga,13
+465,5881259,2026-12-13,xG_for,2.41,A,8178,Bayer Leverkusen,Bundesliga,13
+466,5881259,2026-12-13,xG_ag,2.41,H,8697,Werder Bremen,Bundesliga,13
+467,5881259,2026-12-13,xG_for,0.94,H,8697,Werder Bremen,Bundesliga,13
+468,5881262,2026-12-18,xG_ag,2.22,A,8697,Werder Bremen,Bundesliga,14
+469,5881262,2026-12-18,xG_for,0.99,A,8697,Werder Bremen,Bundesliga,14
+470,5881262,2026-12-18,xG_ag,0.99,H,9823,Bayern München,Bundesliga,14
+471,5881262,2026-12-18,xG_for,2.22,H,9823,Bayern München,Bundesliga,14

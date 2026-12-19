@@ -39,7 +39,7 @@ football-viz/
   src/
     README.md
     1-acquisition/                # scraper & API football
-      fotmob_xg_scraper.ipynb     # config-driven, parameter cell (LEAGUES, SEASONS, OVERWRITE, DELAY)
+      fotmob_xg_scraper.ipynb     # config-driven, parameter cell (LEAGUES, SEASONS, OVERWRITE, DELAY, PROGRESS_EVERY)
       fotmob_shots_scraper.ipynb
       fotmob_stat.ipynb
       whoscored_events_scraper.ipynb
@@ -61,12 +61,12 @@ Tidak ada lagi comment/uncomment blok liga. Tambah liga di `config/leagues.json`
 
 ```bash
 # dari src/1-acquisition
-papermill fotmob_xg_scraper.ipynb out.ipynb -p LEAGUES '["serie-a"]' -p SEASONS '["2025/2026"]'
+papermill fotmob_xg_scraper.ipynb out.ipynb -p LEAGUES '["serie-a"]' -p SEASONS '["2025/2026"]' --log-output
 # dari src/2-processing/rolling-xg
 papermill xg_rolling.ipynb out.ipynb -p LEAGUE serie-a -p SEASON 2025/2026
 ```
 
-Di Jupyter/VSCode cukup ubah cell **Parameters** lalu *Run All*. `SEASONS = "auto"` di scraper akan mengambil season yang tersedia di FotMob dan belum punya file. Detail: `config/README.md` dan `PIPELINE.md`.
+Di Jupyter/VSCode cukup ubah cell **Parameters** lalu *Run All*. `SEASONS = "auto"` di scraper akan mengambil season yang tersedia di FotMob dan belum punya file. Tambahkan `--log-output` saat menjalankan papermill di terminal untuk melihat progress scraping live (`PROGRESS_EVERY`, elapsed, ETA). Detail: `config/README.md` dan `PIPELINE.md`.
 
 ## Konvensi Path
 
