@@ -1,98 +1,161 @@
-# Football Data Visualization & Acquisition Workspace
+# ⚽ Football Data Visualization & Acquisition
 
-Workspace ini fokus pada dua hal:
-- **akuisisi/scraping data football**
-- **visualisasi data football**
+Workspace untuk **scrape data football → olah → bikin visualisasi siap posting**. Fokus utamanya adalah **rolling xG per klub** untuk liga top Eropa dengan tema brand resmi masing-masing liga (light & dark), ditambah beberapa jenis visualisasi football lain.
 
-Struktur folder mengikuti alur pipeline: **akuisisi → processing → output**, dengan nama jenis viz (`<slug>`) yang sama di tahap processing dan output. Peta lengkapnya ada di [`PIPELINE.md`](PIPELINE.md).
+> Snapshot data & figure: **19 Desember 2026**
 
-Materi di luar fungsi utama (komik, admin BPS, geospatial, pembelajaran Python, sandbox) diparkir di `_to-relocate/` — lihat `_to-relocate/README.md`.
+## Preview: Rolling xG
 
-## Struktur
+### Per-season — light & dark
+
+<img src="figures/rolling-xg/pl-light/per-season/epl_2026_2027.png" width="360" alt="Rolling xG EPL 2026/27 light"> <img src="figures/rolling-xg/pl-dark/per-season/epl_2026_2027.png" width="360" alt="Rolling xG EPL 2026/27 dark">
+
+Rolling 10 game untuk semua klub dalam satu liga-season: **xG for vs xG against**, area gradasi = selisih rolling xG, sumbu Y seragam 0–4, tick `GW`, area `partial avg` untuk awal window, plus kalender progres untuk season yang masih berjalan. Tersedia untuk **EPL, LaLiga, Serie A, dan Bundesliga** season **2020/2021–2026/2027**.
+
+### Multiseason — siap IG story & post
+
+<table>
+<tr>
+<td align="center" width="25%"><img src="figures/rolling-xg/pl-light/multiseason/epl_multiseason_2020_2027_post_1.png" width="190" alt="EPL multiseason"><br><sub><b>Premier League</b></sub></td>
+<td align="center" width="25%"><img src="figures/rolling-xg/laliga-light/multiseason/laliga_multiseason_2020_2027_post_1.png" width="190" alt="LaLiga multiseason"><br><sub><b>LaLiga</b></sub></td>
+<td align="center" width="25%"><img src="figures/rolling-xg/serie-a-light/multiseason/serie-a_multiseason_2020_2027_post_1.png" width="190" alt="Serie A multiseason"><br><sub><b>Serie A</b></sub></td>
+<td align="center" width="25%"><img src="figures/rolling-xg/bundesliga-light/multiseason/bundesliga_multiseason_2020_2027_post_1.png" width="190" alt="Bundesliga multiseason"><br><sub><b>Bundesliga</b></sub></td>
+</tr>
+</table>
+
+Rolling 10 match kontinu lintas season untuk semua klub dalam rentang 2020/21–2026/27. Klub yang promosi/degradasi mendapat **gap kosong** berlabel `relegated` / `not in <liga>` dan rolling di-reset setelah gap. Output tersedia dalam dua ukuran sosmed:
+
+- **Story** 1080×1920
+- **Post/carousel** 1080×1350
+- 2 halaman per liga (kecuali LaLiga pakai grid 3×6: 18 + 13 klub)
+
+### Liga & tema
+
+| Liga | Season rolling xG | Tema light / dark | Font brand | Folder output |
+|---|---|---|---|---|
+| Premier League | 2020/21–2026/27 | `pl-light` / `pl-dark` | Premier Sans | `figures/rolling-xg/pl-{light,dark}/` |
+| LaLiga | 2020/21–2026/27 | `laliga-light` / `laliga-dark` | LaLiga Text, LaLiga Headline | `figures/rolling-xg/laliga-{light,dark}/` |
+| Serie A | 2020/21–2026/27 | `serie-a-light` / `serie-a-dark` | Poppins, Bai Jamjuree | `figures/rolling-xg/serie-a-{light,dark}/` |
+| Bundesliga | 2020/21–2026/27 | `bundesliga-light` / `bundesliga-dark` | DFL Web, DFL Display | `figures/rolling-xg/bundesliga-{light,dark}/` |
+
+Tema light/dark diadopsi dari token warna & font resmi masing-masing liga (`config/themes.json`). Font proprietary/open brand diunduh otomatis ke `assets/fonts/` (gitignored). Detail isi folder: [`figures/rolling-xg/README.md`](figures/rolling-xg/README.md).
+
+## Jenis visualisasi lain
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="figures/shot-maps/epl_shots_2223.png" width="260" alt="Shot maps"><br><b>Shot maps</b><br><sub>Hexbin shot map per pemain / lokasi tembakan (EPL, Serie A, Liga MX, Jupiler)</sub></td>
+<td align="center" width="33%"><img src="figures/xg-comparison/epl_predictable.png" width="260" alt="xG comparison"><br><b>xG comparison</b><br><sub>xG vs hasil aktual, prediksi, League One/Two</sub></td>
+<td align="center" width="33%"><img src="figures/tables/real-madrid-most-playing-21-22.png" width="260" alt="Tables"><br><b>Tables & playing time</b><br><sub>Tabel klasemen / menit bermain Real Madrid</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="figures/shot-timeline/ligue1_round1.png" width="260" alt="Shot timeline"><br><b>Shot timeline</b><br><sub>Lollipop chart shot per match (Ligue 1 round 1)</sub></td>
+<td align="center" width="33%"><img src="figures/world-cup/wc22_players_market_value.png" width="260" alt="World Cup 2022"><br><b>World Cup 2022</b><br><sub>Joyplot market value pemain squad WC22</sub></td>
+<td align="center" width="33%"><img src="figures/xg-comparison/league_two_xG.png" width="260" alt="League Two xG"><br><b>League Two xG</b><br><sub>Perbandingan xG vs xGA League Two</sub></td>
+</tr>
+</table>
+
+Jenis viz yang sudah punya notebook processing tetapi belum ada figure tersimpan: **heatmaps** (touch/event zones) dan **pass-solar** (diagram passing). Peta lengkap tiap jenis viz ada di [`PIPELINE.md`](PIPELINE.md); daftar file di [`figures/README.md`](figures/README.md).
+
+## Data yang di-scrape
+
+- **FotMob match xG** — scraper config-driven (`src/1-acquisition/fotmob_xg_scraper.ipynb`) membaca `__NEXT_DATA__` halaman publik, tanpa Selenium/API key. Output: `data/1-raw/match-xg/<slug>_<season>.csv` + `data/1-raw/teams/<slug>_<season>_teams.csv`.
+- Liga tersedia di [`config/leagues.json`](config/leagues.json): `epl`, `serie-a`, `bundesliga`, `laliga`, `ligue-1`, `eredivisie`.
+- Snapshot season berjalan per 19 Des 2026: EPL 150/380 match, LaLiga 162/380, Serie A 152/380, Bundesliga 118/306 — bisa di-resume dengan scraper.
+- Dataset lain: shots FotMob/WhoScored, events/touches, tabel FBref, dan squad/market value World Cup 2022 via Transfermarkt. Detail & catatan kualitas data: [`data/README.md`](data/README.md).
+
+## Alur pipeline
+
+```text
+config/leagues.json + config/themes.json
+        │
+        ▼
+src/1-acquisition/ ──▶ data/1-raw/<bucket>/ ──▶ src/2-processing/<slug>/ ──▶ figures/<slug>/
+        (scraper)              (data mentah)              (notebook viz)              (output)
+```
+
+- `src/1-acquisition/` — scraper & API football (`fotmob_xg_scraper.ipynb`, `fotmob_shots_scraper.ipynb`, `whoscored_events_scraper.ipynb`, `transfermarkt_wc22.ipynb`, dll).
+- `data/1-raw/` — bucket `match-xg/`, `shots/`, `events/`, `teams/`, `xg-comparison/`, `tables/`, `world-cup/`.
+- `src/2-processing/<slug>/` — notebook olah data per jenis viz; nama `<slug>` sama dengan folder output di `figures/`.
+- `figures/<slug>/` — figure siap pakai; khusus `rolling-xg/` disusun per tema (`<theme>/per-season/`, `<theme>/multiseason/`).
+
+## Cara run
+
+Semua command dijalankan lewat papermill dari folder notebook masing-masing.
+
+**1) Scrape / update data xG** — dari `src/1-acquisition/`:
+
+```powershell
+# semua season di config; progress tampil live di terminal
+..\..\.venv\Scripts\python.exe -m papermill fotmob_xg_scraper.ipynb out.ipynb -p LEAGUES '["serie-a"]' --log-output
+
+# season spesifik + overwrite
+..\..\.venv\Scripts\python.exe -m papermill fotmob_xg_scraper.ipynb out.ipynb -p LEAGUES '["serie-a"]' -p SEASONS '["2022/2023"]' -p OVERWRITE True --log-output
+```
+
+`PROGRESS_EVERY=10` mengatur seberapa sering print progress/elapsed/ETA. `SEASONS="auto"` mengambil season yang tersedia di FotMob dan belum punya file.
+
+**2) Render rolling xG per-season** — dari `src/2-processing/rolling-xg/`:
+
+```powershell
+# light (default theme dari config liga)
+..\..\..\.venv\Scripts\python.exe -m papermill xg_rolling.ipynb out.ipynb -p LEAGUE serie-a -p SEASON 2026/2027
+
+# dark override
+..\..\..\.venv\Scripts\python.exe -m papermill xg_rolling.ipynb out_dark.ipynb -p LEAGUE serie-a -p SEASON 2026/2027 -p THEME_OVERRIDE serie-a-dark
+```
+
+**3) Render rolling xG multiseason**:
+
+```powershell
+..\..\..\.venv\Scripts\python.exe -m papermill xg_rolling_multiseason.ipynb out_ms.ipynb -p LEAGUE serie-a
+..\..\..\.venv\Scripts\python.exe -m papermill xg_rolling_multiseason.ipynb out_ms_dark.ipynb -p LEAGUE serie-a -p THEME_OVERRIDE serie-a-dark
+```
+
+Untuk LaLiga tambahkan `-p NCOLS 3 -p NROWS 6`; EPL, Serie A, dan Bundesliga memakai default 3×5. Di Jupyter/VSCode cukup ubah cell **Parameters** lalu *Run All*. Output bisa diarahkan ke nama file lain untuk preview dengan `-p OUTPUT_SUFFIX _preview`.
+
+**4) Tambah liga baru**: tambah entri di `config/leagues.json` (`"slug": {"fotmob_id": ...}`) + tema di `config/themes.json`; tidak perlu mengubah sel kode notebook. Langkah lengkap ada di [`PIPELINE.md`](PIPELINE.md#mekanisme-dinamis-rolling-xg) dan [`config/README.md`](config/README.md).
+
+## Struktur repo (ringkas)
 
 ```text
 football-viz/
-  PIPELINE.md                     # peta alur: akuisisi -> data -> processing -> output per jenis viz
+  README.md                  # preview project ini
+  PIPELINE.md                # peta lengkap akuisisi → data → processing → output
   config/
-    leagues.json                  # single source of truth liga & season (fotmob_id, nama, seasons, theme)
-    themes.json                   # token desain per brand liga (pl-light/dark, laliga-light/dark, serie-a-light/dark, bundesliga-light/dark; base spacing/radius/tipografi)
+    leagues.json             # liga, season, fotmob_id, theme default
+    themes.json              # token desain per brand liga (light & dark)
   assets/
-    fonts/README.md               # Premier Sans diunduh otomatis, *.ttf gitignored
-    stylesheets/soc_base.mplstyle
-    stylesheets/pl_base.mplstyle  # dokumentasi base tema PL
+    fonts/README.md          # font brand diunduh otomatis (gitignored)
+    stylesheets/             # base style matplotlib
   data/
-    README.md
-    1-raw/
-      match-xg/                   # xG long-format per liga-season (<slug>_<season>.csv)
-      xg-comparison/              # data pendukung viz xg-comparison
-      shots/                      # data shot-level (<slug>_shots_<season>.csv)
-      events/                     # event/touch/pass
-      teams/                      # warna klub (<slug>_<season>_teams.csv + epl_2021_2022_team_colors.csv)
-      tables/                     # tabel FBREF (Real Madrid)
-      world-cup/                  # world_cup_editions.xlsx + wc22_*.xlsx
-    2-processed/
-      wc22_squad_clean.xlsx
-    legacy/                       # arsip data lama/tidak dipakai pipeline aktif (lihat README)
+    README.md                # konvensi & status data
+    1-raw/                   # match-xg, shots, events, teams, xg-comparison, tables, world-cup
+    2-processed/             # data olahan lintas tahap (wc22_squad_clean.xlsx)
+    legacy/                  # arsip data lama
   figures/
-    README.md
-    shot-maps/  rolling-xg/  xg-comparison/  tables/  shot-timeline/  world-cup/
+    README.md                # katalog figure
+    rolling-xg/<theme>/{per-season,multiseason}/
+    shot-maps/  xg-comparison/  tables/  shot-timeline/  world-cup/  legacy/
   src/
-    README.md
-    1-acquisition/                # scraper & API football
-      fotmob_xg_scraper.ipynb     # config-driven, parameter cell (LEAGUES, SEASONS, OVERWRITE, DELAY, PROGRESS_EVERY)
-      fotmob_shots_scraper.ipynb
-      fotmob_stat.ipynb
-      whoscored_events_scraper.ipynb
-      transfermarkt_wc22.ipynb
-      fcpy.scraper.transfermarkt.ipynb
-      statsbomb.ipynb
-    2-processing/                 # notebook per jenis viz (<slug>)
-      shot-maps/  heatmaps/  rolling-xg/  xg-comparison/
-      tables/     shot-timeline/  pass-solar/  world-cup/
-      rolling-xg/
-        xg_rolling.ipynb          # 1 liga x 1 season, parameter cell (LEAGUE, SEASON, WINDOW, NCOLS)
-        legacy/                   # arsip 2 notebook lama
-  _to-relocate/                   # materi non-football, siap dipindah
+    1-acquisition/           # scraper & API football
+    2-processing/<slug>/     # notebook olah data per jenis viz
+  _to-relocate/              # materi non-football
 ```
 
-## Rolling xG: dinamis per liga & season
+## Dokumentasi lanjutan
 
-Tidak ada lagi comment/uncomment blok liga. Tambah liga di `config/leagues.json` (`"slug": {"fotmob_id": ...}`), lalu:
-
-```bash
-# dari src/1-acquisition
-papermill fotmob_xg_scraper.ipynb out.ipynb -p LEAGUES '["serie-a"]' -p SEASONS '["2025/2026"]' --log-output
-# dari src/2-processing/rolling-xg
-papermill xg_rolling.ipynb out.ipynb -p LEAGUE serie-a -p SEASON 2025/2026
-```
-
-Di Jupyter/VSCode cukup ubah cell **Parameters** lalu *Run All*. `SEASONS = "auto"` di scraper akan mengambil season yang tersedia di FotMob dan belum punya file. Tambahkan `--log-output` saat menjalankan papermill di terminal untuk melihat progress scraping live (`PROGRESS_EVERY`, elapsed, ETA). Detail: `config/README.md` dan `PIPELINE.md`.
-
-## Konvensi Path
-
-Path di notebook selalu relatif terhadap **folder notebook**:
-
-| Lokasi notebook | Prefix ke root |
-|---|---|
-| `src/1-acquisition/*.ipynb` | `../../` |
-| `src/2-processing/<slug>/*.ipynb` | `../../../` |
-
-Contoh dari `src/2-processing/rolling-xg/`:
-- config: `../../../config/leagues.json`
-- data: `../../../data/1-raw/match-xg/epl_2025_2026.csv`
-- output: `../../../figures/rolling-xg/pl-light/per-season/epl_2025_2026.png`
+- [`PIPELINE.md`](PIPELINE.md) — alur & peta lengkap tiap jenis viz
+- [`config/README.md`](config/README.md) — schema config liga, tema, dan cara menambah liga
+- [`data/README.md`](data/README.md) — isi, konvensi, dan catatan kualitas data
+- [`figures/README.md`](figures/README.md) — katalog output figure
+- [`figures/rolling-xg/README.md`](figures/rolling-xg/README.md) — struktur output & cara render rolling xG
+- [`assets/fonts/README.md`](assets/fonts/README.md) — sumber font tiap tema
+- [`src/README.md`](src/README.md) — panduan notebook akuisisi & processing
 
 ## Catatan
 
-- Notebook di `_to-relocate/` dan `src/2-processing/rolling-xg/legacy/` sengaja tidak diperbaiki path-nya (arsip).
-- `src/1-acquisition/fotmob_xg_scraper.ipynb` sudah ditulis ulang tanpa Selenium (membaca `__NEXT_DATA__` halaman publik FotMob). Scraper lain (`fotmob_shots_scraper`, `fotmob_stat`) masih memakai selector/endpoint lama yang belum diperbarui.
-- Tahap processing+output joyplot WC22 masih menyatu di `src/1-acquisition/transfermarkt_wc22.ipynb`.
-
-## Workflow
-
-1. Tambah/ubah liga di `config/leagues.json`.
-2. Akuisisi di `src/1-acquisition/`, simpan data mentah ke `data/1-raw/<bucket>/` sesuai konvensi `<slug>_<season>` (`2025_2026`).
-3. Olah di `src/2-processing/<slug>/`; data olahan lintas-tahap ke `data/2-processed/`.
-4. Simpan figure ke `figures/<slug>/`.
-5. Jenis viz baru: buat folder `<slug>` di `2-processing/` dan `figures/`, lalu tambahkan baris di `PIPELINE.md`.
-6. Jangan menambah file non-football di pohon utama; letakkan di `_to-relocate/`.
+- Path di notebook relatif terhadap folder notebook: `src/1-acquisition/*` pakai `../../`, `src/2-processing/<slug>/*` pakai `../../../`.
+- Notebook di `src/2-processing/rolling-xg/legacy/` dan `_to-relocate/` adalah arsip; path-nya sengaja tidak diperbarui.
+- `fotmob_shots_scraper.ipynb` dan `fotmob_stat.ipynb` masih memakai selector/endpoint lama; scraper xG sudah versi `__NEXT_DATA__` tanpa Selenium.
+- Playoff non-round numerik (mis. relegation playoff Serie A 2022/23) difilter scraper agar data match liga reguler konsisten.
