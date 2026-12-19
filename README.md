@@ -15,7 +15,7 @@ football-viz/
   PIPELINE.md                     # peta alur: akuisisi -> data -> processing -> output per jenis viz
   config/
     leagues.json                  # single source of truth liga & season (fotmob_id, nama, seasons, theme)
-    themes.json                   # token desain per brand liga (pl-light, pl-dark; base spacing/radius/tipografi)
+    themes.json                   # token desain per brand liga (pl-light/dark, laliga-light/dark, serie-a-light/dark, bundesliga-light/dark; base spacing/radius/tipografi)
   assets/
     fonts/README.md               # Premier Sans diunduh otomatis, *.ttf gitignored
     stylesheets/soc_base.mplstyle

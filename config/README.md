@@ -11,19 +11,19 @@ Single source of truth untuk liga football yang dipakai scraper xG (`src/1-acqui
 | `matches_per_season` | tidak | Jumlah match per season (info saja) |
 | `colors` | tidak | Palet viz rolling-xG: `[warna xG against, warna xG for]` (untuk EPL `["#37003C", "#EF297C"]`) |
 | `seasons` | tidak | Daftar season default yang di-scrape saat `SEASONS = None` di notebook scraper |
-| `theme` | tidak | Nama tema di `config/themes.json` (mis. `pl-light`, `pl-dark`). Tanpa `theme`, notebook memakai gaya lama (`soc_base.mplstyle`). |
+| `theme` | tidak | Nama tema di `config/themes.json` (mis. `pl-light`/`pl-dark`, `laliga-light`/`laliga-dark`, `serie-a-light`/`serie-a-dark`, `bundesliga-light`/`bundesliga-dark`). Tanpa `theme`, notebook memakai gaya lama (`soc_base.mplstyle`). |
 
 ## Tema (`config/themes.json`)
 
-Registry token desain per brand liga: `base` (spacing, radius, skala tipografi) + token warna/logo/font per tema. Tema `pl-light` dan `pl-dark` diambil dari token resmi premierleague.com (light & dark theme). Tema `laliga-light` dan `laliga-dark` diadopsi dari token desain resmi laliga.com: brand red `#FF4B44`, blue `#0077C8`, light blue `#84D4FA`, ink navy `#00001B`, netral `#FAFAFA`–`#00000A`, ocean dark `#0C1B23`/`#293D45`, accent gradient kuning/oranye/hijau/cyan/purple situs. Notebook `xg_rolling.ipynb` membaca `cfg["theme"]`; bisa dioverride saat run untuk preview tanpa mengubah config:
+Registry token desain per brand liga: `base` (spacing, radius, skala tipografi) + token warna/logo/font per tema. Tema `pl-light` dan `pl-dark` diambil dari token resmi premierleague.com (light & dark theme). Tema `laliga-light` dan `laliga-dark` diadopsi dari token desain resmi laliga.com: brand red `#FF4B44`, blue `#0077C8`, light blue `#84D4FA`, ink navy `#00001B`, netral `#FAFAFA`–`#00000A`, ocean dark `#0C1B23`/`#293D45`, accent gradient kuning/oranye/hijau/cyan/purple situs. Tema Serie A (`serie-a-light`/`serie-a-dark`) memakai token resmi en.legaseriea.it: navy `#02235C`, blue `#0D8EFE`, cyan `#00E8DA`, off-white `#F8F4F1`, dark `#09131A`/`#14242F`. Tema Bundesliga (`bundesliga-light`/`bundesliga-dark`) memakai token resmi bundesliga.com: red `#D20515`/`#EA0B18`, ink `#000E14`, grey `#64686C`, silver `#C9CCCF`. Notebook `xg_rolling.ipynb` membaca `cfg["theme"]`; bisa dioverride saat run untuk preview tanpa mengubah config:
 
 ```bash
 papermill xg_rolling.ipynb out.ipynb -p SEASON 2026/2027 -p THEME_OVERRIDE pl-dark -p OUTPUT_SUFFIX _dark
 ```
 
-Output EPL tersedia dalam `pl-light` (utama) dan `pl-dark`; output LaLiga tersedia dalam `laliga-light` (utama) dan `laliga-dark`. Token dark mencakup `plot_bg`, `tick`, `tick_bold`, `grid_lw`, `line_width`, `fill_alpha`, `badge_for_fg`/`badge_against_fg`, `logo_chip`/`club_logo_chip`, `gap_fill`.
+Output tiap liga tersedia dalam tema light (utama) & dark: EPL `pl-light`/`pl-dark`, LaLiga `laliga-light`/`laliga-dark`, Serie A `serie-a-light`/`serie-a-dark`, Bundesliga `bundesliga-light`/`bundesliga-dark`. Token dark mencakup `plot_bg`, `tick`, `tick_bold`, `grid_lw`, `line_width`, `fill_alpha`, `badge_for_fg`/`badge_against_fg`, `logo_chip`/`club_logo_chip`, `gap_fill`.
 
-Font Premier Sans diunduh otomatis ke `assets/fonts/` (gitignored, proprietary) oleh tema `"font_source": "pl"`; tema LaLiga memakai `"font_source": "laliga"` yang mengunduh LaLiga Text (regular/bold) dan LaLiga Headline (untuk judul) dari `assets.laliga.com` ke folder yang sama (gitignored).
+Font Premier Sans diunduh otomatis ke `assets/fonts/` (gitignored, proprietary) oleh tema `"font_source": "pl"`; tema LaLiga memakai `"font_source": "laliga"` yang mengunduh LaLiga Text (regular/bold) dan LaLiga Headline (untuk judul) dari `assets.laliga.com` ke folder yang sama (gitignored). Tema Serie A (`"font_source": "serie-a"`) memakai Poppins + Bai Jamjuree, dan tema Bundesliga (`"font_source": "bundesliga"`) memakai DFL Web + DFL Display yang dikonversi dari WOFF.
 
 ## Konvensi turunan
 

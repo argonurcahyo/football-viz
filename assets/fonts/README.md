@@ -20,3 +20,19 @@ Font resmi **LaLiga Text** & **LaLiga Headline** diunduh otomatis oleh tema `lal
 - `LALIGAHeadlineVF.ttf` → `LaLigaHeadline.ttf` (variable font di-instance ke `wght=700`, family `LaLiga Headline`)
 
 Font diunduh lokal saat pertama kali dipakai, lalu didaftarkan ke matplotlib. Jangan redistribusikan file fontnya.
+
+## Serie A (`font_source: "serie-a"`)
+
+Font **Poppins** (body; SemiBold untuk bold) & **Bai Jamjuree** (display) dari Google Fonts (`github.com/google/fonts/ofl/`):
+
+- `Poppins-Regular.ttf` → `SerieAText-Regular.ttf` (family `Serie A Text`)
+- `Poppins-SemiBold.ttf` → `SerieAText-Bold.ttf` (family `Serie A Text Bold`)
+- `BaiJamjuree-Bold.ttf` → `SerieADisplay.ttf` (family `Serie A Display`)
+
+## Bundesliga (`font_source: "bundesliga"`)
+
+Font resmi **DFL Web** & **DFL Display** diunduh dari `https://www.bundesliga.com/assets/fonts/` (format WOFF dikonversi ke TTF lokal):
+
+- `DFLWeb-Rg.woff` → `DFLWeb-Regular.ttf` (family `DFL Web`)
+- `DFLWeb-Bd.woff` → `DFLWeb-Bold.ttf` (family `DFL Web Bold`)
+- `DFLDisplayWeb-Bl.woff` → `DFLDisplay-Black.ttf` (family `DFL Display`)
